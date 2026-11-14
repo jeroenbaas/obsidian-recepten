@@ -10,6 +10,7 @@ const RECEPTEN_DIR = path.resolve(__dirname, '../Recepten');
 const PUBLIC_DIR = path.resolve(__dirname, 'public');
 const RECIPES_PUBLIC_DIR = path.join(PUBLIC_DIR, 'recipes');
 const INDEX_FILE = path.join(PUBLIC_DIR, 'recipes_index.json');
+const BUILD_INFO_FILE = path.join(PUBLIC_DIR, 'build_info.json');
 
 // Ensure public/recipes directory exists
 if (!fs.existsSync(RECIPES_PUBLIC_DIR)) {
@@ -103,6 +104,14 @@ function generateIndex() {
 
   // Write the index to public/recipes_index.json
   fs.writeFileSync(INDEX_FILE, JSON.stringify(recipesIndex, null, 2));
+
+  // Write build info to public/build_info.json
+  const buildInfo = {
+    buildTime: new Date().toISOString(),
+    recipeCount: recipesIndex.length
+  };
+  fs.writeFileSync(BUILD_INFO_FILE, JSON.stringify(buildInfo, null, 2));
+
   console.log(`Successfully generated index with ${recipesIndex.length} recipes.`);
 }
 

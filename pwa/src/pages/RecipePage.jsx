@@ -1,9 +1,10 @@
 import React, { useState, useMemo } from 'react';
 import { useParams, useNavigate } from 'react-router-dom';
-import { ChevronLeft, Moon, Sun, Share, ChefHat, Clock, Utensils, Users } from 'lucide-react';
+import { ChevronLeft, Moon, Sun, Share, ChefHat, Clock, Users, RotateCw } from 'lucide-react';
 import MarkdownRenderer from '../components/MarkdownRenderer';
+import { formatBuildTime } from '../utils/pwa';
 
-export default function RecipePage({ recipes }) {
+export default function RecipePage({ recipes, onRefresh, isRefreshing, buildTime }) {
   const params = useParams();
   const navigate = useNavigate();
   const [wakeLock, setWakeLock] = useState(null);
@@ -151,10 +152,26 @@ export default function RecipePage({ recipes }) {
               <Share size={18} />
               Delen
             </button>
+            {onRefresh && (
+              <button
+                className="btn-action"
+                onClick={onRefresh}
+                disabled={isRefreshing}
+                title="App vernieuwen"
+              >
+                <RotateCw size={18} className={isRefreshing ? 'spin' : ''} />
+                {isRefreshing ? 'Laden...' : 'Vernieuwen'}
+              </button>
+            )}
           </div>
         </div>
 
         <MarkdownRenderer content={recipe.content} />
+
+        <footer className="recipe-footer">
+          <span className="footer-label">Laatste build:</span>
+          <span className="footer-time" title={buildTime || ''}>{formatBuildTime(buildTime)}</span>
+        </footer>
       </div>
     </div>
   );

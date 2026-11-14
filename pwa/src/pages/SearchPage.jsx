@@ -1,12 +1,12 @@
-import React, { useState, useEffect, useMemo } from 'react';
-import { Search, ChefHat } from 'lucide-react';
+import React, { useState, useMemo } from 'react';
+import { Search, ChefHat, RotateCw } from 'lucide-react';
 import { useLocation } from 'react-router-dom';
 import Fuse from 'fuse.js';
 import RecipeCard from '../components/RecipeCard';
+import { formatBuildTime } from '../utils/pwa';
 
-export default function SearchPage({ recipes }) {
+export default function SearchPage({ recipes, onRefresh, isRefreshing, buildTime }) {
   const [query, setQuery] = useState('');
-  const [results, setResults] = useState([]);
   const location = useLocation();
 
   // Extract active recipe ID from current URL
@@ -30,28 +30,41 @@ export default function SearchPage({ recipes }) {
     });
   }, [recipes]);
 
-  // Handle search
-  useEffect(() => {
-    if (!query) {
-      setResults(recipes);
-      return;
+  // Derive search results directly
+  const results = useMemo(() => {
+    if (!query.trim()) {
+      return recipes;
     }
-    const searchResults = fuse.search(query).map(result => result.item);
-    setResults(searchResults);
+    return fuse.search(query).map(result => result.item);
   }, [query, fuse, recipes]);
 
+  const formattedBuildTime = useMemo(() => {
+    return formatBuildTime(buildTime);
+  }, [buildTime]);
+
   return (
-    <div className="sidebar">
+    <div className="sidebar-pane">
       <div className="search-header">
-        <div className="search-input-wrapper">
-          <Search className="search-icon" size={20} />
-          <input
-            type="text"
-            className="search-input"
-            placeholder="Zoek recepten of ingrediënten..."
-            value={query}
-            onChange={(e) => setQuery(e.target.value)}
-          />
+        <div className="search-row">
+          <div className="search-input-wrapper">
+            <Search className="search-icon" size={20} />
+            <input
+              type="text"
+              className="search-input"
+              placeholder="Zoek recepten of ingrediënten..."
+              value={query}
+              onChange={(e) => setQuery(e.target.value)}
+            />
+          </div>
+          <button
+            className="btn-refresh-header"
+            onClick={onRefresh}
+            disabled={isRefreshing}
+            title="App vernieuwen"
+            aria-label="App vernieuwen"
+          >
+            <RotateCw size={18} className={isRefreshing ? 'spin' : ''} />
+          </button>
         </div>
       </div>
       
@@ -75,6 +88,23 @@ export default function SearchPage({ recipes }) {
           </div>
         )}
       </div>
+
+      <footer className="sidebar-footer">
+        <div className="footer-info">
+          <span className="footer-label">Laatste build</span>
+          <span className="footer-time" title={buildTime || ''}>{formattedBuildTime}</span>
+        </div>
+        <button
+          className="btn-refresh-footer"
+          onClick={onRefresh}
+          disabled={isRefreshing}
+          title="App vernieuwen"
+          aria-label="App vernieuwen"
+        >
+          <RotateCw size={14} className={isRefreshing ? 'spin' : ''} />
+          <span>{isRefreshing ? 'Laden...' : 'Vernieuwen'}</span>
+        </button>
+      </footer>
     </div>
   );
 }

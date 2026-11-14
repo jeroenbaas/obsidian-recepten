@@ -3,11 +3,20 @@ import { HashRouter as Router, Routes, Route } from 'react-router-dom';
 import SearchPage from './pages/SearchPage';
 import RecipePage from './pages/RecipePage';
 import { ChefHat, PanelLeftClose, PanelLeftOpen } from 'lucide-react';
+import { refreshApp } from './utils/pwa';
 
 function AppContent() {
   const [sidebarOpen, setSidebarOpen] = useState(true);
   const [recipes, setRecipes] = useState([]);
   const [loading, setLoading] = useState(true);
+  const [isRefreshing, setIsRefreshing] = useState(false);
+  const buildTime = import.meta.env.BUILD_TIME;
+
+  const handleRefresh = async () => {
+    if (isRefreshing) return;
+    setIsRefreshing(true);
+    await refreshApp();
+  };
 
   useEffect(() => {
     // Fetch the generated recipes index
@@ -35,10 +44,15 @@ function AppContent() {
   return (
     <div className="app-container">
       <div className="main-content">
-        {/* Left Sidebar: Search & List */}
+        {/* Left Sidebar: Search, List & Footer */}
         <div className={`sidebar${sidebarOpen ? '' : ' sidebar-collapsed'}`}>
           <div className="sidebar-inner">
-            <SearchPage recipes={recipes} />
+            <SearchPage
+              recipes={recipes}
+              onRefresh={handleRefresh}
+              isRefreshing={isRefreshing}
+              buildTime={buildTime}
+            />
           </div>
           <button
             className="sidebar-toggle"
@@ -61,13 +75,28 @@ function AppContent() {
             </div>
           } />
           <Route path="/recipe/*" element={
-            <RecipePage recipes={recipes} />
+            <RecipePage
+              recipes={recipes}
+              onRefresh={handleRefresh}
+              isRefreshing={isRefreshing}
+              buildTime={buildTime}
+            />
           } />
           <Route path="/recipes/*" element={
-            <RecipePage recipes={recipes} />
+            <RecipePage
+              recipes={recipes}
+              onRefresh={handleRefresh}
+              isRefreshing={isRefreshing}
+              buildTime={buildTime}
+            />
           } />
           <Route path="/*" element={
-            <RecipePage recipes={recipes} />
+            <RecipePage
+              recipes={recipes}
+              onRefresh={handleRefresh}
+              isRefreshing={isRefreshing}
+              buildTime={buildTime}
+            />
           } />
         </Routes>
       </div>
