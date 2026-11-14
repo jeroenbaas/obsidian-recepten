@@ -1,5 +1,25 @@
 [
   {
+    "id": "Bakken/Appelcake",
+    "slug": "Bakken/Appelcake",
+    "title": "Appelcake",
+    "category": "Bakken",
+    "cuisine": "Nederlands",
+    "difficulty": "Makkelijk",
+    "time": "1 uur 15 min",
+    "portions": 12,
+    "dietary": [
+      "vegetarisch"
+    ],
+    "tags": [
+      "#recept/bakken",
+      "#recept/appel",
+      "#recept/cake"
+    ],
+    "url": "/recipes/Bakken/Appelcake.md",
+    "content": "\n# Appelcake\n\n**Personen:** 12 porties (cakevorm 25 cm)\n**Bereidingstijd:** 10 min voorbereiden + 65-70 min bakken (totaal ca. 1 uur 15 min)\n**Type:** Cake\n\nEen heerlijke appelcake met stukjes appel door het beslag en schijfjes appel bovenop ter decoratie. Een prachtige en ontzettend lekkere cake.\n\n## 🥘 Ingrediënten\n\n| Ingrediënt | Hoeveelheid | Opmerking |\n|------------|-------------|-----------|\n| Ongezouten roomboter | 200 g | |\n| Fijne kristalsuiker | 200 g | |\n| Vanille-extract | 2 tl | |\n| Eieren | 4 stuks | |\n| Zelfrijzend bakmeel | 200 g | |\n| Zout | snufje | |\n| Appel (Jonagold of Goudreinet) | 1,5 stuks | 1 in blokjes, 1/2 in plakjes |\n\n**Benodigdheden:** cake bakvorm 25 cm\n\n## 👨‍🍳 Bereiding\n\n1. Verwarm de oven voor op 175 °C (boven- en onderwarmte). Vet de cakevorm in en bestuif met bloem.\n2. Mix boter en suiker in enkele minuten romig. Voeg het vanille-extract en de eieren één voor één toe en meng tot een glad beslag.\n3. Voeg het zelfrijzend bakmeel en zout toe, mix tot de droge ingrediënten zijn opgenomen.\n4. Schil één appel, verwijder het klokhuis en snijd in blokjes. Meng deze in een kom met wat bloem — zo zakken de stukjes tijdens het bakken niet naar de bodem.\n5. Meng met een spatel de stukjes appel door het beslag. Stort het beslag in de bakvorm.\n6. Snijd de halve appel in plakjes en leg deze bovenop de cake, duw ze een klein beetje in het beslag.\n7. Bak de cake in ongeveer 65-70 minuten gaar en goudbruin op 175 °C.\n8. Steek na het bakken een satéprikker in het midden van de cake; komt deze er schoon uit, dan is de cake gaar. Laat kort afkoelen in de vorm, stort daarna op een rooster en laat verder afkoelen.\n\n## 💡 Tips & Variaties\n\n- De halve appel voor de bovenkant kun je ook weglaten; de cake is dan na ~60 minuten al goed.\n- Jonagold of Goudreinet zijn qua smaak en textuur het beste om mee te bakken.\n- Bewaren: goed verpakt 5-6 dagen houdbaar (buiten de koelkast). In te snijden plakjes of als geheel tot 3 maanden in de vriezer.\n\n## 🗒️ Maaltijdlog\n\n| Datum | Personen | Aanpassingen | Rating |\n|-------|----------|--------------|--------|\n| | | | |\n\n---\n\n*Bron: [Laura's Bakery - Appelcake](https://www.laurasbakery.nl/appelcake/)*\n*Toegevoegd: 2026-10-21*\n"
+  },
+  {
     "id": "Bakken/Best Oatmeal Cookies",
     "slug": "Bakken/Best Oatmeal Cookies",
     "title": "Best Oatmeal Cookies",
@@ -240,6 +260,28 @@
     ],
     "url": "/recipes/Desserts/Appeltaart.md",
     "content": "\n# Appeltaart\n\n> De klassieker! Met custardpoeder in de vulling, dat maakt 'm extra romig.\n\n## 🥘 Ingrediënten\n\n### Deeg\n| Ingrediënt | Hoeveelheid | Opmerking |\n|------------|-------------|-----------|\n| Bloem | 300 g |  |\n| Boter of margarine | 210 g |  |\n| Suiker | 150 g |  |\n| Vanillesuiker |  |  |\n| Ei | 1 stuk |  |\n\n### Vulling\n| Ingrediënt | Hoeveelheid | Opmerking |\n|------------|-------------|-----------|\n| Appels | 1 kg |  |\n| Kaneel |  |  |\n| Rozijnen of krenten |  |  |\n| Custardpoeder |  |  |\n\n## 👨‍🍳 Bereiding\n\n1. Bereid het deeg met bloem, boter, suiker, vanillesuiker en ei.\n\n2. Schil en snijd de appels, meng met kaneel, rozijnen/krenten en custardpoeder.\n\n3. Bekleed de springvorm (26 cm) met deeg, vul met het appelmengsel.\n\n4. Dek af met de rest van het deeg (strips of geheel).\n\n5. Bak op 175°C (boven- en onderwarmte) in 60-70 minuten goudbruin.\n\n## 💡 Tips & Variaties\n\n- Het custardpoeder bindt het vocht van de appels, waardoor de vulling romiger wordt\n- De volgende dag smaakt de taart vaak nog lekkerder\n\n## 🗒️ Maaltijdlog\n\n| Datum | Gelegenheid | Opmerking |\n|-------|-------------|-----------|\n\n---\n\n*Toegevoegd: 2026-02-08*\n*Notities: Boven- en onderwarmte (geen hetelucht)*\n"
+  },
+  {
+    "id": "Desserts/Brownie Bites met Zwarte Bonen",
+    "slug": "Desserts/Brownie Bites met Zwarte Bonen",
+    "title": "Brownie Bites met Zwarte Bonen",
+    "category": "Desserts",
+    "cuisine": "Amerikaans/Modern",
+    "difficulty": "Makkelijk",
+    "time": "30 min + 3 uur koelen",
+    "portions": "9 stuks",
+    "dietary": [
+      "vegetarisch",
+      "vegan (optie)"
+    ],
+    "tags": [
+      "#recept/desserts",
+      "#recept/vegan",
+      "#brownie",
+      "#highprotein"
+    ],
+    "url": "/recipes/Desserts/Brownie Bites met Zwarte Bonen.md",
+    "content": "\n# Brownie Bites met Zwarte Bonen\n\n**Personen:** 9 stuks  \n**Bereidingstijd:** 30 minuten + minimaal 3 uur koelen  \n**Type:** Dessert / Gezonde snack  \n**Dieet:** Vegetarisch, vegan optie\n\nGezonde brownieballetjes met zwarte bonen en silken tofu — veel eiwitten en vezels, en je hebt geen oven nodig. Verassend lekker; je proeft de bonen niet!\n\n## 🥘 Ingrediënten\n\n### Browniebeslag\n| Ingrediënt | Hoeveelheid | Opmerking |\n|------------|-------------|-----------|\n| Zwarte bonen | ½ blik (ca. 120 g) | Uitgelekt en afgespoeld |\n| Zijden tofu | 150 g | ½ blok |\n| Havermout | ½ cup (ca. 45 g) | |\n| Amandelmeel | ¼ cup (ca. 25 g) | Of vanille-eiwitpoeder |\n| Cacaopoeder | 2 el | |\n| Medjool dadels | 4 stuks | Ontpit |\n| Pindakaas | 1 el | |\n| Vanille-extract | 1 tl | |\n| Zout | snufje | |\n| Melk | scheutje | Optioneel, alleen als blenden niet lukt |\n| Pure chocoladechips | 80 g | |\n\n### Coating\n| Ingrediënt | Hoeveelheid | Opmerking |\n|------------|-------------|-----------|\n| Pure chocolade | 120 g | |\n| Kokosolie | ½ tl | |\n| Soja crispies | ⅓ cup (ca. 15 g) | |\n\n## 👨‍🍳 Bereiding\n\n1. Week de dadels 5 minuten in heet water en giet af.\n2. Doe alle ingrediënten voor het browniebeslag (behalve de chocoladechips) in een keukenmachine en blend tot een glad beslag. Voeg alleen een scheutje melk toe als het echt niet lukt — probeer eerst zonder.\n3. Schep het beslag over in een kom en roer de chocoladechips erdoor.\n4. Zet het beslag minimaal 1 uur in de koelkast.\n5. Bekleed een bord met bakpapier en rol balletjes van het beslag. Het recept maakt er 9, afhankelijk van hoe groot je ze rolt.\n6. Smelt de chocolade met de kokosolie in de magnetron of au bain-marie. Laat iets afkoelen en roer de soja crispies erdoor.\n7. Dip de balletjes een voor een in de chocolade tot ze helemaal bedekt zijn en leg ze op het bakpapier.\n8. Laat minimaal 2-3 uur opstijven in de koelkast — het liefst een nacht.\n\n## 💡 Tips & Variaties\n\n- **Vegan:** Gebruik vegan chocolade(chips) en plantaardige melk — dan is het recept 100% vegan.\n- **Bewaren:** In de koelkast houdbaar; ze blijven het lekkerst koud.\n- **Variatie:** Geen soja crispies? Gebruik gepofte quinoa of gehakte noten voor de crunch.\n\n## 🗒️ Maaltijdlog\n\n| Datum | Personen | Aanpassingen | Rating |\n|-------|----------|--------------|--------|\n| | | | |\n\n---\n\n*Bron: Screenshot social media, opgeslagen door Jeroen*  \n*Toegevoegd: 2026-10-10*\n"
   },
   {
     "id": "Desserts/Chocoladetaart met Kokos & Chiazaad",
@@ -1159,7 +1201,7 @@
       "#recept/vega"
     ],
     "url": "/recipes/Hoofdgerechten/Roti met aardappel boontjes en ei.md",
-    "content": "\n# Roti met aardappel, boontjes en ei\n\n**Personen:** 4  \n**Bereidingstijd:** 35 minuten (25 min bereiden)  \n**Type:** Hoofdgerecht\n\nRollen of dippen, het mag allebei! Vega roti om je vingers bij af te likken.\n\n## 🥘 Ingrediënten\n\n| Ingrediënt | Hoeveelheid | Opmerking |\n|------------|-------------|-----------|\n| Vastkokende aardappelen | 800 g | Geschild |\n| Eieren | 4 stuks | |\n| Trostomaten | 500 g | |\n| Rotivellen | 4 stuks | |\n| Masala-specerijen | 3 el | |\n| Gesnipperde ui | 175 g | |\n| Sperziebonen (diepvries) | 400 g | |\n| Maggiblokjes | 4 stuks | |\n| Kristalsuiker | 1 tl | |\n| Knoflook | 4 teentjes | |\n| Zwarte peper | Naar smaak | |\n| Zout | Naar smaak | |\n| Zonnebloemolie | 3 el | |\n\n## 👨‍🍳 Bereiding\n\n1. Snijd de geschilde aardappelen in gelijke stukken en kook ze in water met 2 maggiblokjes in ca. 15 minuten gaar. Giet af en laat uitstomen.\n2. Kook de eieren in ca. 8 minuten hard. Laat schrikken onder koud water, pel ze en snijd doormidden.\n3. Verhit de zonnebloemolie in een hapjespan en fruit de ui met de knoflook (fijngehakt) ca. 3 minuten.\n4. Voeg de masala-specerijen toe en bak 1 minuut mee tot het geurig is.\n5. Voeg de trostomaten (in stukken gesneden) toe samen met de overige 2 maggiblokjes en de kristalsuiker. Laat ca. 5 minuten zachtjes pruttelen.\n6. Voeg de sperziebonen toe en laat ca. 8 minuten meegaren tot de bonen beetgaar zijn.\n7. Voeg de gekookte aardappelen toe en roer voorzichtig om. Breng op smaak met zout en zwarte peper. Laat nog 2-3 minuten doorwarmen.\n8. Verwarm de rotivellen volgens de verpakking.\n9. Serveer de roti met het aardappel-boontjesmengsel en de gehalveerde eieren erop. Rollen of dippen!\n\n## 💡 Tips & Variaties\n\n- Lekker met een schepje sambal of sriracha voor extra pit\n- Verse sperziebonen kunnen ook; kook ze dan eerst ca. 5 minuten voor\n- Extra groente? Voeg wat spinazie toe op het einde\n\n## 🗒️ Maaltijdlog\n\n| Datum | Personen | Aanpassingen | Rating |\n|-------|----------|--------------|--------|\n| | | | |\n\n---\n\n*Bron: [Picnic - Roti met aardappel, boontjes en ei](https://picnic.app/nl/recepten/6399c3479781752e542076f1/roti-met-aardappel-boontjes-en-ei)*  \n*Toegevoegd: 2026-09-20*\n"
+    "content": "\n# Roti met aardappel, boontjes en ei\n\n**Personen:** 4  \n**Bereidingstijd:** 35 minuten (25 min bereiden)  \n**Type:** Hoofdgerecht\n\nRollen of dippen, het mag allebei! Vega roti om je vingers bij af te likken.\n\n## 🥘 Ingrediënten\n\n| Ingrediënt | Hoeveelheid | Opmerking |\n|------------|-------------|-----------|\n| Voorgekookte aardappelen | 800 g | |\n| Eieren | 4 stuks | |\n| Trostomaten | 500 g | In blokjes |\n| Rotivellen | 4 stuks | |\n| Masala-specerijen | 3 el | |\n| Gesnipperde ui | 175 g | |\n| Sperziebonen (diepvries) | 400 g | |\n| Maggiblokjes | 4 stuks | |\n| Kristalsuiker | 1 tl | |\n| Knoflook | 4 teentjes | Fijngesneden |\n| Zwarte peper | Naar smaak | |\n| Zout | Naar smaak | Eventueel |\n| Zonnebloemolie | 3 el | |\n| Water | 500 ml | |\n\n## 👨‍🍳 Bereiding\n\n1. Haal 400 g diepvries sperziebonen alvast uit de vriezer. Snijd 500 g trostomaten in blokjes. Snijd 4 teentjes knoflook fijn.\n2. Verhit 3 el zonnebloemolie in een ruime hapjespan op middelhoog vuur en bak de knoflook en 175 g gesnipperde ui ca. 2 minuten tot glazig.\n3. Voeg 3 el masala-specerijen toe en bak 1 minuut mee. Voeg de tomatenblokjes toe en bak het geheel zacht in ca. 8 minuten.\n4. Halveer ondertussen 800 g voorgekookte aardappelen.\n5. Voeg de aardappelen toe aan de hapjespan en roer goed door. Voeg 4 maggiblokjes en 500 ml water toe. Breng aan de kook en laat ca. 20 minuten sudderen op middelhoog vuur.\n6. Voeg na 10 minuten de sperziebonen toe. Roer af en toe.\n7. Breng ondertussen een pan water aan de kook. Voeg 4 eieren toe en kook de eieren in 8-10 minuten hard. Laat schrikken onder koud water en pel ze.\n8. Leg de eieren vervolgens in de rotisaus en laat ze 1 minuut doorwarmen.\n9. Breng de saus op smaak met 1 tl suiker en peper en eventueel een snuf zout.\n10. Verwarm 4 rotivellen volgens de aanwijzing op de verpakking en serveer deze bij het rotigerecht.\n\n## 💡 Tips & Variaties\n\n- Lekker met een schepje sambal of sriracha voor extra pit\n- Verse sperziebonen kunnen ook; kook ze dan eerst ca. 5 minuten voor\n- Extra groente? Voeg wat spinazie toe op het einde\n\n## 🗒️ Maaltijdlog\n\n| Datum | Personen | Aanpassingen | Rating |\n|-------|----------|--------------|--------|\n| | | | |\n\n---\n\n*Bron: [Picnic - Roti met aardappel, boontjes en ei](https://picnic.app/nl/recepten/6399c3479781752e542076f1/roti-met-aardappel-boontjes-en-ei)*  \n*Toegevoegd: 2026-09-20*\n"
   },
   {
     "id": "Hoofdgerechten/Shakshuka",
@@ -1244,6 +1286,30 @@
     ],
     "url": "/recipes/Hoofdgerechten/Stamppot met zuurkool noten en gebakken appel.md",
     "content": "\n# Stamppot met zuurkool, noten en gebakken appel\n\n**Personen:** 4  \n**Bereidingstijd:** ca. 50 min  \n**Type:** Hoofdgerecht\n\nEen verrassende stamppot met zoete aardappel, zuurkool en een zoetje van gebakken appel. De noten geven een lekkere crunch en de kruiden maken het helemaal af.\n\n## 🥘 Ingrediënten\n\n| Ingrediënt | Hoeveelheid | Opmerking |\n|------------|-------------|-----------|\n| Kruimige aardappels | 500 g | geschild en in stukken |\n| Zoete aardappels | 500 g | geschild en in stukken |\n| Crème fraîche | 125 g | |\n| Boter | 25 g | |\n| Kaneelpoeder | ½ tl | |\n| Chilivlokken | 1 tl | |\n| Rode ui | 2 stuks | in dunne halve ringen |\n| Venkelzaad | 1 tl | |\n| Gedroogde tijm | 1 tl | |\n| Knoflookpoeder | 1 tl | |\n| Zuurkool | 400 g | uitgelekt |\n| Ongezouten notenmix | 50 g | geroosterd, grofgehakt |\n| Zout en peper | | naar smaak |\n\n### Voor de gebakken appel\n\n| Ingrediënt | Hoeveelheid | Opmerking |\n|------------|-------------|-----------|\n| Rode appel | 1 stuk | klokhuis verwijderd, in partjes |\n| Citroensap | 1 el | |\n| Boter | 1 el | |\n| Honing | 1 el | |\n\n## 👨‍🍳 Bereiding\n\n1. **Kook de aardappels:** Doe de kruimige aardappels in een pan met koud water en ½ tl zout en breng aan de kook. Voeg na 10 minuten de zoete aardappel toe en breng opnieuw aan de kook. Kook ca. 10 minuten verder tot alle aardappels gaar zijn. Giet de aardappels af en doe ze terug in de pan. Stamp de aardappels met de crème fraîche en de boter tot een grove puree. Breng de puree op smaak met het kaneelpoeder, de chilivlokken en zout en peper.\n\n2. **Bereid de gebakken appel:** Meng voor de gebakken appel het citroensap door de appel. Verhit de boter in een koekenpan en bak er de appel in tot hij zacht begint te worden. Schenk de honing erbij en bak de appel verder tot hij lichtbruin en gekaramelliseerd is. Haal de appel uit de pan en houd apart op een bord.\n\n3. **Bereid de zuurkool:** Voeg een scheutje olie toe aan de koekenpan en fruit er de rode ui ca. 5 minuten in. Voeg het venkelzaad, de tijm, het knoflookpoeder en de zuurkool toe en bak ca. 2 minuten verder. Voeg 2 el water toe, leg een deksel op de pan en laat ca. 5 minuten stoven.\n\n4. **Meng en serveer:** Stamp het zuurkoolmengsel door de aardappelpuree en verwarm de stamppot op laag vuur. Serveer de stamppot met de gebakken appel en bestrooi royaal met de geroosterde noten.\n\n## 🍽️ Voedingswaarden\n\nPer portie:\n• **Energie:** ca. 561 kcal\n• **Eiwit:** 8 g\n• **Vet:** 29 g\n• **Koolhydraten:** 62 g\n\n## 💡 Tips & Variaties\n\n- **Extra smaak:** Voeg een beetje gerookt paprikapoeder toe voor een rokerige touch.\n- **Noten:** Gebruik pecannoten of walnoten voor een extra rijke smaak.\n- **Vegan optie:** Vervang de crème fraîche door plantaardige room en de boter door olie.\n\n## 🗒️ Maaltijdlog\n\n| Datum | Personen | Aanpassingen | Rating |\n|-------|----------|--------------|--------|\n| | | | |\n\n---\n\n*Bron: Foodies Magazine*  \n*Toegevoegd: 2025-01-20*\n"
+  },
+  {
+    "id": "Hoofdgerechten/Sticky kikkererwten met bimi en edamame",
+    "slug": "Hoofdgerechten/Sticky kikkererwten met bimi en edamame",
+    "title": "Sticky kikkererwten met bimi en edamame",
+    "category": "Hoofdgerechten",
+    "cuisine": "Aziatisch",
+    "difficulty": "Makkelijk",
+    "time": "20 min",
+    "portions": 2,
+    "dietary": [
+      "vegan",
+      "vegetarisch",
+      "glutenvrij",
+      "lactosevrij"
+    ],
+    "tags": [
+      "#recept/hoofdgerechten",
+      "#recept/kikkererwten",
+      "#recept/vegan",
+      "#recept/snel"
+    ],
+    "url": "/recipes/Hoofdgerechten/Sticky kikkererwten met bimi en edamame.md",
+    "content": "\n# Sticky kikkererwten met bimi en edamame\n\n**Personen:** 2\n**Bereidingstijd:** 20 minuten (5 min voorbereiden + 15 min bereiden)\n**Type:** Hoofdgerecht\n\nEen makkie om te maken én ontzettend lekker. In 20 minuten een heerlijke, smaakvolle maaltijd met veel groenten en peulvruchten.\n\n## 🥘 Ingrediënten\n\n### Basis\n| Ingrediënt | Hoeveelheid | Opmerking |\n|------------|-------------|-----------|\n| Rijst | 150 g | |\n| Bimi | 250 g | |\n| Edamamebonen | 250 g | |\n| Raapzaadolie | scheutje | voor de bimi |\n| Knoflook | 1 teentje | geraspt, voor de bimi |\n| Sojasaus | scheutje | voor de bimi |\n| Rijst(wijn)azijn | scheutje | voor de bimi |\n| Sesamolie | scheutje | voor de bimi |\n\n### Sticky kikkererwten\n| Ingrediënt | Hoeveelheid | Opmerking |\n|------------|-------------|-----------|\n| Kikkererwten | 300 g | uit blik, uitlekgewicht |\n| Milde harissa | 2 el | |\n| Sojasaus | 2 el | |\n| Olijfolie | 1 el | |\n| Ahorn- of agavesiroop | 1 el | |\n| Sesamolie | 1 el | |\n| Maïzena | 1 el | als papje (met beetje water) |\n| Verse gember | 1 tl | gesneden |\n| Crispy chili-olie of sambal | 1 tl | |\n| Rijstazijn | ½ tl | |\n| Sesampitten | 1 el | |\n\n## 👨‍🍳 Bereiding\n\n1. Kook de rijst volgens de aanwijzingen op de verpakking. Kook de edamamebonen beetgaar.\n2. **Bimi (aangepaste werkwijze):** bak de bimi eerst op heet vuur in de koekenpan met raapzaadolie. Stoom daarna kort door de deksel op de pan te leggen met een beetje water erbij. Sprenkel er tot slot een mengsel van sojasaus, geraspte knoflook, rijst(wijn)azijn en sesamolie over.\n3. **Sticky kikkererwten:** maak eerst een apart kruiden-/sausmengsel van harissa, sojasaus, ahorn-/agavesiroop, sesamolie, gember, crispy chili-olie/sambal en rijstazijn (dus niet één voor één in de pan).\n4. Verwarm de kikkererwten 1 minuut in een koekenpan met olijfolie op hoog vuur. Schroef het vuur terug naar middelhoog en voeg het sausmengsel toe. Verwarm ca. 3 minuten en roer regelmatig door.\n5. Maak van de maïzena een papje met een beetje water en voeg dat iets later toe. Verwarm nog ca. 2 minuten tot de saus goed is ingedikt. Schenk er zo nodig wat olijfolie bij als de kikkererwten té hard gaan.\n6. Giet de rijst en groenten af en serveer met de sticky kikkererwten. Garneer met sesampitjes en eventueel extra crispy chili-olie.\n\n## 💡 Tips & Variaties\n\n- **Eigen aanpassingen:** bimi apart gebakken + gestoomd met smaakmengsel (ipv gekookt); sausmengsel vooraf apart maken; maïzena als papje toevoegen. Het origineel kookt de bimi en voegt alle kikkererwt-ingrediënten los toe.\n- Lekker met extra crispy chili-olie als je van pit houdt.\n- Met 2 porties heb je met z'n drieën (incl. grote eter) ruim genoeg, volgens reacties op het origineel.\n\n## 🗒️ Maaltijdlog\n\n| Datum | Personen | Aanpassingen | Rating |\n|-------|----------|--------------|--------|\n| | | | |\n\n---\n\n*Bron: [Vaker Vrolijk - Sticky kikkererwten met harissa](https://www.vakervrolijk.nl/sticky-kikkererwten-met-harissa/)*\n*Toegevoegd: 2026-10-21*\n"
   },
   {
     "id": "Hoofdgerechten/Sticky tofu-aubergine met sperziebonen",
@@ -1463,6 +1529,28 @@
     ],
     "url": "/recipes/Hoofdgerechten/Vega Tacos.md",
     "content": "\n# Vega Tacos\n\n> Snelle, smaakvolle vegetarische tacos met zwarte bonen en een pittig sausje. Perfect voor een Mexicaanse avond!\n\n## 🥘 Ingrediënten\n\n### Basis\n\n| Ingrediënt | Hoeveelheid | Opmerking |\n|------------|-------------|-----------|\n| Tortillas | 8 stuks |  |\n\n### Vulling\n\n| Ingrediënt | Hoeveelheid | Opmerking |\n|------------|-------------|-----------|\n| Zwarte bonen | 2×400g blik | Uitgelekt |\n| Ui | 1 stuk |  |\n| Knoflook | 2 tenen |  |\n| Tomatenpuree | 1 el |  |\n| Paprikapoeder |  | Naar smaak |\n| Komijnpoeder |  | Naar smaak |\n| Korianderpoeder |  | Naar smaak |\n| Chilipeper | snuf |  |\n\n### Garnering in de vulling\n\n| Ingrediënt | Hoeveelheid | Opmerking |\n|------------|-------------|-----------|\n| Jalapeños |  |  |\n| Augurk |  |  |\n| Ijsbergsla |  |  |\n| Kaas |  | Geraspt |\n| Koriander |  | Vers |\n\n### Sausje\n\n| Ingrediënt | Hoeveelheid | Opmerking |\n|------------|-------------|-----------|\n| Haverspread |  |  |\n| Uienpoeder |  |  |\n| Knoflookpoeder |  |  |\n| Paprika |  |  |\n| Ketchup |  |  |\n| Limoen |  | Sap, zure kick moet te proeven zijn |\n\n## 👨‍🍳 Bereiding\n\n1. Fruit ui en knoflook aan in een pan.\n\n2. Voeg kruiden (paprika, komijn, koriander, chilipeper) en tomatenpuree toe, even bakken.\n\n3. Voeg de gelekte bonen toe, kneuzen/stampen (niet te veel) en opwarmen.\n\n4. **Tacos maken:** Houd de pan geolied (niet droog):\n   - Taco in de pan, helft vullen met de vulling\n   - Garnering erbij\n   - Taco dubbelvouwen en iets aanduwen\n   - Halverwege omkeren\n\n5. Maak het sausje door alle ingrediënten te mengen. Serveer bij de tacos.\n\n## 💡 Tips & Variaties\n\n- Gebruik maistortillas voor een authentieke smaak\n- Voeg verse salsa of guacamole toe\n- Vervang zwarte bonen door kidneybonen of linzen\n\n## 🗒️ Maaltijdlog\n\n| Datum | Gelegenheid | Opmerking |\n|-------|-------------|-----------|\n| | | |\n\n---\n\n*Toegevoegd: 2026-02-09*\n"
+  },
+  {
+    "id": "Hoofdgerechten/Vegan Tjap Tjoy",
+    "slug": "Hoofdgerechten/Vegan Tjap Tjoy",
+    "title": "Vegan Tjap Tjoy",
+    "category": "Hoofdgerechten",
+    "cuisine": "Indonesisch/Chinees",
+    "difficulty": "Makkelijk",
+    "time": "25 min",
+    "portions": "2-3 personen",
+    "dietary": [
+      "vegan",
+      "vegetarisch"
+    ],
+    "tags": [
+      "#recept/hoofdgerechten",
+      "#recept/vegan",
+      "#tofu",
+      "#wok"
+    ],
+    "url": "/recipes/Hoofdgerechten/Vegan Tjap Tjoy.md",
+    "content": "\n# Vegan Tjap Tjoy\n\n**Personen:** 2 tot 3  \n**Bereidingstijd:** ca. 25 minuten  \n**Type:** Hoofdgerecht  \n**Dieet:** Vegan\n\nDe klassieker van de Chinese afhaal, maar dan zelfgemaakt en vegan: met tofu in plaats van kip en lekker veel groenten. Snel, makkelijk en boordevol groente.\n\n## 🥘 Ingrediënten\n\n| Ingrediënt | Hoeveelheid | Opmerking |\n|------------|-------------|-----------|\n| Plantaardige olie | scheut | Om te wokken |\n| Tofu | 1 blok | In blokjes |\n| Rode peper | 1 | In dunne ringetjes |\n| Knoflook | 1 teen | Zo fijn mogelijk |\n| Verse gember | naar smaak | Geraspt |\n| Sojasaus | 3 el | |\n| Groentebouillon | 250 ml | |\n| Maizena | 1-2 tl | Alleen als het te vochtig blijft |\n| Broccoliroosjes | 100 g | Diepvries |\n| Franse sperzieboontjes | 100 g | Diepvries |\n| Kastanjechampignons | 1 bakje | |\n| Rode paprika | 1 | |\n| Komkommer | ¾ | |\n| Taugé | 100 g | |\n| Sesamzaadjes | naar smaak | Ter garnering |\n| Rijst | naar keuze | Om te serveren |\n\n## 👨‍🍳 Bereiding\n\n1. Snijd de tofu in blokjes en de rode peper in dunne ringetjes. Snijd de knoflook zo fijn mogelijk. Rasp een klein stukje verse gember.\n2. Verwarm wat olie in een wok, voeg de knoflook, rode peper en blokjes tofu toe. Bak tot de tofu een beetje bruinig wordt. Haal de wok leeg, maar maak hem niet schoon!\n3. Maak ondertussen 250 ml groentebouillon en zet apart. Snijd de champignons, paprika, komkommer en broccoliroosjes.\n4. Verwarm eventueel een beetje extra olie in de pan en voeg alle groenten en de champignons met de sojasaus toe.\n5. Voeg tijdens het wokken steeds een scheutje groentebouillon toe, en eventueel een beetje maizena als de mix te vochtig blijft.\n6. Kook de rijst en serveer in een grote kom met de groenten erop. Voeg tot slot de tofu (die je apart had gezet) toe en strooi er sesamzaadjes over.\n\n## 💡 Tips & Variaties\n\n- De tofu apart bakken en pas op het eind toevoegen houdt hem lekker stevig.\n- Diepvriesgroenten zijn net zo gezond als verse — handig om standaard in huis te hebben voor snelle wokgerechten.\n- Varieer vrij met groenten: alles wat in de vriezer of groentela ligt kan erdoor.\n\n## 🗒️ Maaltijdlog\n\n| Datum | Personen | Aanpassingen | Rating |\n|-------|----------|--------------|--------|\n| | | | |\n\n---\n\n*Bron: [De Groene Meisjes — Vegan Tjap Tjoy](https://www.degroenemeisjes.nl/vegan-tjap-tjoy/)*  \n*Toegevoegd: 2026-11-14*\n"
   },
   {
     "id": "Hoofdgerechten/Vegan ratatouille uit de oven met aardappelpartjes",
@@ -1848,6 +1936,29 @@
     ],
     "url": "/recipes/Soepen/Pompoensoep met Spekjes.md",
     "content": "\n# Pompoensoep met Spekjes\n\n> Een hartverwarmende soep van verse pompoen met spekjes, bleekselderij en een vleugje rozemarijn. Perfect als voorgerecht.\n\n## 🥘 Ingrediënten\n\n| Ingrediënt | Hoeveelheid | Opmerking |\n|------------|-------------|-----------|\n| Rode uien | 2 | |\n| Bleekselderij | 8 stengels | |\n| Knoflook | 2 tenen | |\n| Olijfolie (traditioneel) | 2 el | |\n| Magere gerookte spekreepjes | 2 plakjes | In reepjes |\n| Rozemarijn | 5 takjes | |\n| Pompoen | 1 verse | |\n| Chilivlokken | ¼ tl | |\n| Paprikapoeder | ¼ tl | |\n| Groentebouillon | 1½ liter | Van tablet |\n| Olijfolie extra vierge | 4 tl | Voor serveren |\n\n## 👨‍🍳 Bereiding\n\n1. Snipper de ui, snijd de bleekselderij in boogjes en de knoflook fijn. Verwarm een grote soeppan op middelhoog vuur. Giet er een scheut olijfolie in en voeg het spek, de ui, bleekselderij, knoflook en rozemarijn toe. Doe de deksel op de pan en bak alles onder af en toe roeren in 5 minuten zacht.\n\n2. Schil ondertussen de pompoen, verwijder de zaadjes en zaadlijsten en snijd het vruchtvlees in blokjes van 2 cm.\n\n3. Doe de pompoen samen met de chilivlokken en paprikapoeder in de pan. Doe de deksel terug op de pan en bak het geheel nog 25 minuten onder af en toe roeren, of tot de pompoen zacht en bijna gaar is.\n\n4. Giet de bouillon in de pan, breng aan de kook en laat 10 minuten zachtjes koken tot de pompoen helemaal gaar is.\n\n5. Pureer met een staafmixer tot een gladde soep. Proef de soep en breng op smaak met peper en zout.\n\n6. Verdeel de soep over kommen en serveer met een streepje extra vierge olijfolie.\n\n## 💡 Tips & Variaties\n\n- Voeg een halve theelepel paprikapoeder toe voor extra diepte\n- Strooi wat uitgebakken chorizokruimels over vlak voor serveren\n- Vervang spek door vegetarische spekreepjes voor een vegatarische variant\n\n## 🗒️ Maaltijdlog\n\n| Datum | Gelegenheid | Opmerking |\n|-------|-------------|-----------|\n| | | |\n\n---\n\n*Toegevoegd: 2025-02-09*\n"
+  },
+  {
+    "id": "Soepen/Soep van Gegrilde Groenten",
+    "slug": "Soepen/Soep van Gegrilde Groenten",
+    "title": "Soep van Gegrilde Groenten",
+    "category": "Soepen",
+    "cuisine": "Mediterraans",
+    "difficulty": "Gemiddeld",
+    "time": "ca. 75 min",
+    "portions": "4 personen",
+    "dietary": [
+      "vegetarisch",
+      "vegan (optie)"
+    ],
+    "tags": [
+      "#recept/soepen",
+      "#recept/vegetarisch",
+      "#aubergine",
+      "#paprika",
+      "#boterbonen"
+    ],
+    "url": "/recipes/Soepen/Soep van Gegrilde Groenten.md",
+    "content": "\n# Soep van Gegrilde Groenten\n\n**Personen:** 4  \n**Bereidingstijd:** ca. 75 minuten  \n**Type:** Soep  \n**Dieet:** Vegetarisch (vegan met citroen i.p.v. yoghurt)\n\nDoor de groenten eerst te grillen krijgt de soep een heel diepe smaak. Je kunt hem goed bewaren — maak daarom gerust een dubbele hoeveelheid.\n\n## 🥘 Ingrediënten\n\n| Ingrediënt | Hoeveelheid | Opmerking |\n|------------|-------------|-----------|\n| Aubergines | 3 middelgrote | |\n| Rode paprika's | 2 stuks | Steel verwijderd, zaadjes eruit |\n| Tomaten | 3 middelgrote | Heel |\n| Rode uien | 2 stuks | In fijne blokjes |\n| Olijfolie | 2 el | |\n| Basilicumblad | 20 g | Gesnipperd |\n| Oregano | blaadjes van 4 takjes | |\n| Knoflook | 10 tenen | Gepeld |\n| Groentebouillon | 1 liter | |\n| Boterbonen | 600 g | Versgekookt; uit blik is ook prima |\n| Griekse yoghurt | 4 el | Of 4 partjes citroen (vegan optie) |\n| Zout en zwarte peper | naar smaak | |\n\n## 👨‍🍳 Bereiding\n\n1. Verhit de grill op hoog. Bekleed een kleine braadslee met aluminiumfolie. Prik de aubergines met een puntig mes op een paar plaatsen in en leg ze in de braadslee. Gril ze 30 minuten.\n2. Zet de paprika's in een andere kleine met folie beklede braadslee onder de grill naast de aubergines. Keer de aubergines met een tang. Gril de paprika's 15 minuten en keer ze halverwege. Het is niet erg als de aubergineschil openbarst en de paprika's donker worden.\n3. Leg de hele tomaten in een kleine schaal en zet ze onder de andere groenten. Rooster alles nog 15 minuten. Haal alles uit de grill.\n4. Dek de paprika's af met aluminiumfolie en laat ze afkoelen. Ontvel de paprika's zodra je ze kunt vastpakken en scheur het vruchtvlees in stukjes. Kerf de aubergines overlangs in, schep het vruchtvlees uit de schil (laat de geblakerde schil weg), hak het en zet het opzij.\n5. Bak terwijl de groenten grillen de uien in een grote pan circa 20 minuten op laag vuur in de olie tot ze gaar en goudbruin zijn.\n6. Voeg de aubergine, paprika, gegrilde tomaten, de helft van het basilicum, de oregano, knoflook, bouillon en wat zout en peper toe. Breng aan de kook en laat de soep 15 minuten zachtjes pruttelen.\n7. Pureer de soep kort met een staafmixer of in een blender. Roer de boterbonen erdoor, verwarm de soep en breng op smaak met zout en peper.\n8. Dien op met een dot Griekse yoghurt (of een citroenpartje) en bestrooi met het achtergehouden basilicum.\n\n## 💡 Tips & Variaties\n\n- **Vegan:** gebruik citroenpartjes in plaats van Griekse yoghurt.\n- **Bewaren:** deze soep is goed te bewaren — maak gerust een dubbele portie en vries in.\n- De 10 teentjes knoflook gaan rauw mee in de soep (stap 6) en garen mee; dat geeft een zachte, zoete knoflooksmaak.\n\n## 🗒️ Maaltijdlog\n\n| Datum | Personen | Aanpassingen | Rating |\n|-------|----------|--------------|--------|\n| | | | |\n\n---\n\n*Bron: Kookboek pagina 60 (foto via WhatsApp)*  \n*Toegevoegd: 2026-11-05*\n"
   },
   {
     "id": "Soepen/Soep van voorjaarsgroenten en bonen",
