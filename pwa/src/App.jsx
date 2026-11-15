@@ -3,7 +3,7 @@ import { HashRouter as Router, Routes, Route } from 'react-router-dom';
 import SearchPage from './pages/SearchPage';
 import RecipePage from './pages/RecipePage';
 import { ChefHat, PanelLeftClose, PanelLeftOpen } from 'lucide-react';
-import { refreshApp } from './utils/pwa';
+import { refreshApp, formatBuildTime } from './utils/pwa';
 
 function AppContent() {
   const [sidebarOpen, setSidebarOpen] = useState(true);
@@ -44,14 +44,13 @@ function AppContent() {
   return (
     <div className="app-container">
       <div className="main-content">
-        {/* Left Sidebar: Search, List & Footer */}
+        {/* Left Sidebar: Search & List */}
         <div className={`sidebar${sidebarOpen ? '' : ' sidebar-collapsed'}`}>
           <div className="sidebar-inner">
             <SearchPage
               recipes={recipes}
               onRefresh={handleRefresh}
               isRefreshing={isRefreshing}
-              buildTime={buildTime}
             />
           </div>
           <button
@@ -71,6 +70,11 @@ function AppContent() {
                 <ChefHat size={64} />
                 <h2>Selecteer een recept</h2>
                 <p>Kies een recept uit de lijst of zoek naar ingrediënten.</p>
+                {buildTime && (
+                  <p className="text-muted" style={{ marginTop: '2rem', fontSize: '0.8rem' }}>
+                    Laatste build: {formatBuildTime(buildTime)}
+                  </p>
+                )}
               </div>
             </div>
           } />

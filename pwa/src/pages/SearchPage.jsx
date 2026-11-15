@@ -3,9 +3,8 @@ import { Search, ChefHat, RotateCw } from 'lucide-react';
 import { useLocation } from 'react-router-dom';
 import Fuse from 'fuse.js';
 import RecipeCard from '../components/RecipeCard';
-import { formatBuildTime } from '../utils/pwa';
 
-export default function SearchPage({ recipes, onRefresh, isRefreshing, buildTime }) {
+export default function SearchPage({ recipes, onRefresh, isRefreshing }) {
   const [query, setQuery] = useState('');
   const location = useLocation();
 
@@ -37,10 +36,6 @@ export default function SearchPage({ recipes, onRefresh, isRefreshing, buildTime
     }
     return fuse.search(query).map(result => result.item);
   }, [query, fuse, recipes]);
-
-  const formattedBuildTime = useMemo(() => {
-    return formatBuildTime(buildTime);
-  }, [buildTime]);
 
   return (
     <div className="sidebar-pane">
@@ -88,23 +83,6 @@ export default function SearchPage({ recipes, onRefresh, isRefreshing, buildTime
           </div>
         )}
       </div>
-
-      <footer className="sidebar-footer">
-        <div className="footer-info">
-          <span className="footer-label">Laatste build</span>
-          <span className="footer-time" title={buildTime || ''}>{formattedBuildTime}</span>
-        </div>
-        <button
-          className="btn-refresh-footer"
-          onClick={onRefresh}
-          disabled={isRefreshing}
-          title="App vernieuwen"
-          aria-label="App vernieuwen"
-        >
-          <RotateCw size={14} className={isRefreshing ? 'spin' : ''} />
-          <span>{isRefreshing ? 'Laden...' : 'Vernieuwen'}</span>
-        </button>
-      </footer>
     </div>
   );
 }
