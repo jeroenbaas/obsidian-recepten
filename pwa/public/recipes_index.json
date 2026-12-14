@@ -14616,7 +14616,7 @@
     "category": "Hoofdgerechten",
     "cuisine": "Frans / Italiaans",
     "difficulty": "Gemiddeld",
-    "time": "~60 min",
+    "time": "± 1 uur 15 min",
     "portions": 4,
     "dietary": [
       "vegetarisch"
@@ -14628,118 +14628,86 @@
       "#recept/groente",
       "#recept/vegetarisch"
     ],
-    "source": "Trouw Tijd pagina 29",
+    "source": "Trouw Tijd pagina 29 - Koken met Karin Luiten",
     "url": "/recipes/Hoofdgerechten/Ratatouille-lasagne.cook",
     "format": "cook",
     "cook": {
       "ingredients": [
         {
-          "name": "Aubergine",
-          "section": "Groenten (ratatouille)",
-          "amount": "1-2",
-          "unit": null,
-          "note": "in plakken",
+          "name": "Courgette",
+          "section": "Groentesaus",
+          "amount": "1",
+          "unit": "stuks",
+          "note": null,
           "value": 1
         },
         {
-          "name": "Courgette",
-          "section": "Groenten (ratatouille)",
-          "amount": "2",
-          "unit": null,
-          "note": "in plakken",
-          "value": 2
+          "name": "Aubergine",
+          "section": "Groentesaus",
+          "amount": "1",
+          "unit": "stuks",
+          "note": null,
+          "value": 1
         },
         {
           "name": "Rode paprika",
-          "section": "Groenten (ratatouille)",
-          "amount": "2",
-          "unit": null,
-          "note": "in ringen of reepjes",
-          "value": 2
-        },
-        {
-          "name": "Tomaten",
-          "section": "Groenten (ratatouille)",
-          "amount": "4-5",
-          "unit": null,
-          "note": "vers of uit blik",
-          "value": 4
-        },
-        {
-          "name": "Rode ui",
-          "section": "Groenten (ratatouille)",
-          "amount": "2",
-          "unit": null,
-          "note": "in ringen",
-          "value": 2
-        },
-        {
-          "name": "Knoflook",
-          "section": "Groenten (ratatouille)",
-          "amount": "3-4",
-          "unit": "tenen",
-          "note": "geperst",
-          "value": 3
-        },
-        {
-          "name": "Olijfolie",
-          "section": "Groenten (ratatouille)",
-          "amount": "3",
-          "unit": "el",
-          "note": "voor roosteren",
-          "value": 3
-        },
-        {
-          "name": "Tijm",
-          "section": "Groenten (ratatouille)",
-          "amount": "2",
-          "unit": "takjes",
-          "note": "vers of gedroogd",
-          "value": 2
-        },
-        {
-          "name": "Rozemarijn",
-          "section": "Groenten (ratatouille)",
+          "section": "Groentesaus",
           "amount": "1",
-          "unit": "takje",
-          "note": "vers of gedroogd",
+          "unit": "stuks",
+          "note": null,
           "value": 1
         },
         {
-          "name": "Zout",
-          "section": "Groenten (ratatouille)",
-          "amount": null,
+          "name": "Gele paprika",
+          "section": "Groentesaus",
+          "amount": "1",
+          "unit": "stuks",
+          "note": null,
+          "value": 1
+        },
+        {
+          "name": "Uien",
+          "section": "Groentesaus",
+          "amount": "2",
+          "unit": "stuks",
+          "note": null,
+          "value": 2
+        },
+        {
+          "name": "Tomatenblokjes",
+          "section": "Groentesaus",
+          "amount": "1 pak/blik (400 g)",
           "unit": null,
-          "note": "naar smaak",
+          "note": null,
+          "value": 1
+        },
+        {
+          "name": "Rozemarijn & tijm",
+          "section": "Groentesaus",
+          "amount": "paar takken",
+          "unit": null,
+          "note": "vers",
           "value": null
         },
         {
-          "name": "Peper",
-          "section": "Groenten (ratatouille)",
-          "amount": null,
+          "name": "Knoflooktenen",
+          "section": "Groentesaus",
+          "amount": "2",
+          "unit": "stuks",
+          "note": null,
+          "value": 2
+        },
+        {
+          "name": "Olijfolie",
+          "section": "Groentesaus",
+          "amount": "scheut",
           "unit": null,
-          "note": "naar smaak",
+          "note": null,
           "value": null
-        },
-        {
-          "name": "Lasagnebladen",
-          "section": "Lasagne",
-          "amount": "12-15",
-          "unit": null,
-          "note": "gedroogd of vers",
-          "value": 12
-        },
-        {
-          "name": "Parmezaan",
-          "section": "Lasagne",
-          "amount": "100",
-          "unit": "g",
-          "note": "geraspt",
-          "value": 100
         },
         {
           "name": "Boter",
-          "section": "Béchamelsaus",
+          "section": "Bechamelsaus",
           "amount": "50",
           "unit": "g",
           "note": null,
@@ -14747,7 +14715,7 @@
         },
         {
           "name": "Bloem",
-          "section": "Béchamelsaus",
+          "section": "Bechamelsaus",
           "amount": "50",
           "unit": "g",
           "note": null,
@@ -14755,18 +14723,42 @@
         },
         {
           "name": "Melk",
-          "section": "Béchamelsaus",
-          "amount": "500",
+          "section": "Bechamelsaus",
+          "amount": "750",
           "unit": "ml",
-          "note": "warm",
-          "value": 500
+          "note": null,
+          "value": 750
         },
         {
-          "name": "Muskaatnoot",
-          "section": "Béchamelsaus",
-          "amount": "snuf",
+          "name": "Pittig belegen kaas en/of parmezaan",
+          "section": "Bechamelsaus",
+          "amount": "100",
+          "unit": "g",
+          "note": "geraspt",
+          "value": 100
+        },
+        {
+          "name": "Nootmuskaat",
+          "section": "Bechamelsaus",
+          "amount": "naar smaak",
           "unit": null,
           "note": "vers geraspt",
+          "value": null
+        },
+        {
+          "name": "Zout & peper",
+          "section": "Bechamelsaus",
+          "amount": "naar smaak",
+          "unit": null,
+          "note": "uit de molen",
+          "value": null
+        },
+        {
+          "name": "Lasagnevellen",
+          "section": "Verder",
+          "amount": "± 400 g",
+          "unit": null,
+          "note": null,
           "value": null
         }
       ],
@@ -14779,14 +14771,14 @@
           "steps": [],
           "notes": [
             "Personen: 4",
-            "Bereidingstijd: ~60 minuten",
+            "Bereidingstijd: ± 1 uur 15 minuten (excl. eventueel een uur laten staan)",
             "Type: Hoofdgerecht",
-            "Kenmerk: Extra veel groente",
-            "Een lasagne boordevol geroosterde groentes in ratatouille-stijl, afgewerkt met een romige béchamelsaus. Comfort food met een extra portie groente!"
+            "Kenmerk: Met extra veel groente",
+            "Lasagne met geroosterde ratatouille-groenten en een romige bechamelsaus. De helft van de groenten wordt tot grove puree gedraaid, de andere helft blijft in stukjes — zo krijg je een stevige, smaakvolle vulling."
           ]
         },
         {
-          "name": "Groenten (ratatouille)",
+          "name": "Groentesaus",
           "ingredients": [
             0,
             1,
@@ -14796,31 +14788,28 @@
             5,
             6,
             7,
-            8,
-            9,
-            10
+            8
           ],
           "steps": [],
           "notes": []
         },
         {
-          "name": "Lasagne",
+          "name": "Bechamelsaus",
           "ingredients": [
+            9,
+            10,
             11,
-            12
+            12,
+            13,
+            14
           ],
           "steps": [],
           "notes": []
         },
         {
-          "name": "Béchamelsaus",
+          "name": "Verder",
           "ingredients": [
-            13,
-            14,
-            15,
-            16,
-            9,
-            10
+            15
           ],
           "steps": [],
           "notes": []
@@ -14834,7 +14823,7 @@
               "tokens": [
                 {
                   "type": "text",
-                  "value": "Verwarm de oven voor op 200°C."
+                  "value": "Verwarm de oven voor op 200 °C."
                 }
               ]
             },
@@ -14843,7 +14832,7 @@
               "tokens": [
                 {
                   "type": "text",
-                  "value": "Snijd de aubergine, courgette en paprika in gelijke plakken."
+                  "value": "Groentesaus: snijd de courgette en aubergine eerst in vingerdikke plakken, daarna in vieren. De paprika mag in vierkantjes. Hak de knoflook en verse kruiden fijn."
                 }
               ]
             },
@@ -14852,7 +14841,7 @@
               "tokens": [
                 {
                   "type": "text",
-                  "value": "Snijd de uien in ringen en de knoflook fijn."
+                  "value": "Doe alles op een met bakpapier beklede bakplaat. Bestrooi met zout en peper, schenk er een flinke scheut olijfolie over en hussel. Rooster ± 30 minuten in de oven, tot alles geblakerde randjes heeft. Schep tussentijds een keer om."
                 }
               ]
             },
@@ -14861,7 +14850,7 @@
               "tokens": [
                 {
                   "type": "text",
-                  "value": "Leg alle groenten op een bakplaat met bakpapier."
+                  "value": "Snipper intussen de ui grof en fruit heel rustig eveneens 30 minuten in wat olie in een braadpan met deksel."
                 }
               ]
             },
@@ -14870,7 +14859,7 @@
               "tokens": [
                 {
                   "type": "text",
-                  "value": "Besprenkel royaal met olijfolie, tijm en rozemarijn."
+                  "value": "Pureer de helft van de ratatouille met de staafmixer tot grove puree. Doe de puree en de overige groente bij de uien en meng ook de (rauwe) tomatenblokjes erdoor."
                 }
               ]
             },
@@ -14879,7 +14868,7 @@
               "tokens": [
                 {
                   "type": "text",
-                  "value": "Breng op smaak met zout en peper."
+                  "value": "Bechamel: smelt de boter in een pan met dikke bodem. Doe de bloem erbij en klop 1 minuut met een garde. Giet in scheuten de melk erbij en blijf kloppen tot het een saus is. Laat op een sudderpitje 10 minuten garen. Voeg 2/3 van de kaas toe, plus peper, zout en versgeraspte nootmuskaat."
                 }
               ]
             },
@@ -14888,7 +14877,7 @@
               "tokens": [
                 {
                   "type": "text",
-                  "value": "Rooster 25-30 minuten tot de groenten zacht zijn en licht gekarameliseerd."
+                  "value": "Samenstellen: schep wat bechamelsaus in een ingevette lasagnevorm (± 18 x 28 cm). Bedek met even onder de kraan natgemaakte pastavellen, dan 1/3 groentesaus, bechamel, weer pasta, enzovoort."
                 }
               ]
             },
@@ -14897,7 +14886,7 @@
               "tokens": [
                 {
                   "type": "text",
-                  "value": "Snijd de tomaten in stukken (of gebruik tomaten uit blik)."
+                  "value": "Eindig met pasta en dek helemaal af met een laagje bechamel. Bestrooi met de rest van de kaas. Laat het liefst een uurtje staan."
                 }
               ]
             },
@@ -14906,205 +14895,7 @@
               "tokens": [
                 {
                   "type": "text",
-                  "value": "Fruit de knoflook kort in een el olijfolie."
-                }
-              ]
-            },
-            {
-              "number": 10,
-              "tokens": [
-                {
-                  "type": "text",
-                  "value": "Voeg de tomaten toe en prutsel 10-15 minuten tot een dikke saus."
-                }
-              ]
-            },
-            {
-              "number": 11,
-              "tokens": [
-                {
-                  "type": "text",
-                  "value": "Breng op smaak met zout, peper en eventueel een snuf suiker."
-                }
-              ]
-            },
-            {
-              "number": 12,
-              "tokens": [
-                {
-                  "type": "text",
-                  "value": "Smelt de boter in een steelpan op middelhoog vuur."
-                }
-              ]
-            },
-            {
-              "number": 13,
-              "tokens": [
-                {
-                  "type": "text",
-                  "value": "Voeg de bloem toe en roer 2-3 minuten tot een gladde roux (niet bruin laten worden)."
-                }
-              ]
-            },
-            {
-              "number": 14,
-              "tokens": [
-                {
-                  "type": "text",
-                  "value": "Voeg al roerend geleidelijk de warme melk toe."
-                }
-              ]
-            },
-            {
-              "number": 15,
-              "tokens": [
-                {
-                  "type": "text",
-                  "value": "Blijf roeren tot de saus dikker wordt en begint te borrelen."
-                }
-              ]
-            },
-            {
-              "number": 16,
-              "tokens": [
-                {
-                  "type": "text",
-                  "value": "Laat 3-5 minuten zachtjes pruttelen."
-                }
-              ]
-            },
-            {
-              "number": 17,
-              "tokens": [
-                {
-                  "type": "text",
-                  "value": "Breng op smaak met muskaatnoot, zout en peper."
-                }
-              ]
-            },
-            {
-              "number": 18,
-              "tokens": [
-                {
-                  "type": "text",
-                  "value": "Vet een ovenschotel (20x30 cm) in met wat olie of boter."
-                }
-              ]
-            },
-            {
-              "number": 19,
-              "tokens": [
-                {
-                  "type": "text",
-                  "value": "Begin met een laagje tomatensaus op de bodem."
-                }
-              ]
-            },
-            {
-              "number": 20,
-              "tokens": [
-                {
-                  "type": "text",
-                  "value": "Leg hierop een laag lasagnebladen."
-                }
-              ]
-            },
-            {
-              "number": 21,
-              "tokens": [
-                {
-                  "type": "text",
-                  "value": "Verdeel hierover een laag geroosterde groenten."
-                }
-              ]
-            },
-            {
-              "number": 22,
-              "tokens": [
-                {
-                  "type": "text",
-                  "value": "Schep hierover een laag béchamelsaus."
-                }
-              ]
-            },
-            {
-              "number": 23,
-              "tokens": [
-                {
-                  "type": "text",
-                  "value": "Herhaal de lagen (saus - pasta - groenten - bechamel) tot de ingrediënten op zijn."
-                }
-              ]
-            },
-            {
-              "number": 24,
-              "tokens": [
-                {
-                  "type": "text",
-                  "value": "Eindig met een laag béchamelsaus."
-                }
-              ]
-            },
-            {
-              "number": 25,
-              "tokens": [
-                {
-                  "type": "text",
-                  "value": "Strooi de geraspte parmezaan royaal over de bovenkant."
-                }
-              ]
-            },
-            {
-              "number": 26,
-              "tokens": [
-                {
-                  "type": "text",
-                  "value": "Dek de schotel af met aluminiumfolie."
-                }
-              ]
-            },
-            {
-              "number": 27,
-              "tokens": [
-                {
-                  "type": "text",
-                  "value": "Bak 25 minuten op 200°C."
-                }
-              ]
-            },
-            {
-              "number": 28,
-              "tokens": [
-                {
-                  "type": "text",
-                  "value": "Haal de folie eraf en bak nog 10-15 minuten tot de bovenkant goudbruin is."
-                }
-              ]
-            },
-            {
-              "number": 29,
-              "tokens": [
-                {
-                  "type": "text",
-                  "value": "Laat 10 minuten rusten voor het aansnijden."
-                }
-              ]
-            },
-            {
-              "number": 30,
-              "tokens": [
-                {
-                  "type": "text",
-                  "value": "Snijd de lasagne in 4-6 porties."
-                }
-              ]
-            },
-            {
-              "number": 31,
-              "tokens": [
-                {
-                  "type": "text",
-                  "value": "Serveer met een frisse groene salade."
+                  "value": "Bak afgedekt met aluminiumfolie ± 30 minuten in de oven. Verwijder halverwege de folie voor een mooi kleurtje."
                 }
               ]
             }
@@ -15116,11 +14907,9 @@
           "ingredients": [],
           "steps": [],
           "notes": [
-            "Groente voorbereiden: Je kunt de groenten een dag van tevoren roosteren en bewaren in de koelkast.",
-            "Snelle versie: Gebruik kant-en-klare pastasaus en bechamelsaus.",
-            "Vegan: Vervang de bechamelsaus door een plantaardige variant en laat de kaas weg of gebruik vegan kaas.",
-            "Extra proteïne: Voeg een laagje linzen of kikkererwten toe tussen de groenten.",
-            "Bewaren: 3 dagen in de koelkast, of invriezen (zonder de verse kaas erop)."
+            "Het uurtje laten staan voor het bakken laat de pasta vocht opnemen; sla je dit over, bak dan iets langer of gebruik iets meer bechamel.",
+            "De groenten kun je van tevoren roosteren en in de koelkast bewaren.",
+            "Restjes: 2-3 dagen in de koelkast houdbaar."
           ]
         },
         {
@@ -15128,31 +14917,30 @@
           "ingredients": [],
           "steps": [],
           "notes": [
-            "Bron: Trouw Tijd pagina 29 - \"Koken met Karin Luiten\" (gedeeld in WhatsApp groep) Toegevoegd: 2026-02-17"
+            "Bron: Trouw Tijd pagina 29 - \"Koken met Karin Luiten\" (foto gedeeld door Jeroen) Toegevoegd: 2026-02-17 · bijgewerkt: 2026-12-13"
           ]
         }
       ]
     },
     "ingredients": [
-      "Aubergine",
       "Courgette",
+      "Aubergine",
       "Rode paprika",
-      "Tomaten",
-      "Rode ui",
-      "Knoflook",
+      "Gele paprika",
+      "Uien",
+      "Tomatenblokjes",
+      "Rozemarijn & tijm",
+      "Knoflooktenen",
       "Olijfolie",
-      "Tijm",
-      "Rozemarijn",
-      "Zout",
-      "Peper",
-      "Lasagnebladen",
-      "Parmezaan",
       "Boter",
       "Bloem",
       "Melk",
-      "Muskaatnoot"
+      "Pittig belegen kaas en/of parmezaan",
+      "Nootmuskaat",
+      "Zout & peper",
+      "Lasagnevellen"
     ],
-    "content": "Aubergine\nCourgette\nRode paprika\nTomaten\nRode ui\nKnoflook\nOlijfolie\nTijm\nRozemarijn\nZout\nPeper\nLasagnebladen\nParmezaan\nBoter\nBloem\nMelk\nMuskaatnoot\nPersonen: 4\nBereidingstijd: ~60 minuten\nType: Hoofdgerecht\nKenmerk: Extra veel groente\nEen lasagne boordevol geroosterde groentes in ratatouille-stijl, afgewerkt met een romige béchamelsaus. Comfort food met een extra portie groente!\nGroenten (ratatouille)\nLasagne\nBéchamelsaus\nBereiding\nVerwarm de oven voor op 200°C.\nSnijd de aubergine, courgette en paprika in gelijke plakken.\nSnijd de uien in ringen en de knoflook fijn.\nLeg alle groenten op een bakplaat met bakpapier.\nBesprenkel royaal met olijfolie, tijm en rozemarijn.\nBreng op smaak met zout en peper.\nRooster 25-30 minuten tot de groenten zacht zijn en licht gekarameliseerd.\nSnijd de tomaten in stukken (of gebruik tomaten uit blik).\nFruit de knoflook kort in een el olijfolie.\nVoeg de tomaten toe en prutsel 10-15 minuten tot een dikke saus.\nBreng op smaak met zout, peper en eventueel een snuf suiker.\nSmelt de boter in een steelpan op middelhoog vuur.\nVoeg de bloem toe en roer 2-3 minuten tot een gladde roux (niet bruin laten worden).\nVoeg al roerend geleidelijk de warme melk toe.\nBlijf roeren tot de saus dikker wordt en begint te borrelen.\nLaat 3-5 minuten zachtjes pruttelen.\nBreng op smaak met muskaatnoot, zout en peper.\nVet een ovenschotel (20x30 cm) in met wat olie of boter.\nBegin met een laagje tomatensaus op de bodem.\nLeg hierop een laag lasagnebladen.\nVerdeel hierover een laag geroosterde groenten.\nSchep hierover een laag béchamelsaus.\nHerhaal de lagen (saus - pasta - groenten - bechamel) tot de ingrediënten op zijn.\nEindig met een laag béchamelsaus.\nStrooi de geraspte parmezaan royaal over de bovenkant.\nDek de schotel af met aluminiumfolie.\nBak 25 minuten op 200°C.\nHaal de folie eraf en bak nog 10-15 minuten tot de bovenkant goudbruin is.\nLaat 10 minuten rusten voor het aansnijden.\nSnijd de lasagne in 4-6 porties.\nServeer met een frisse groene salade.\nTips & Variaties\nGroente voorbereiden: Je kunt de groenten een dag van tevoren roosteren en bewaren in de koelkast.\nSnelle versie: Gebruik kant-en-klare pastasaus en bechamelsaus.\nVegan: Vervang de bechamelsaus door een plantaardige variant en laat de kaas weg of gebruik vegan kaas.\nExtra proteïne: Voeg een laagje linzen of kikkererwten toe tussen de groenten.\nBewaren: 3 dagen in de koelkast, of invriezen (zonder de verse kaas erop).\nMaaltijdlog\nBron: Trouw Tijd pagina 29 - \"Koken met Karin Luiten\" (gedeeld in WhatsApp groep) Toegevoegd: 2026-02-17"
+    "content": "Courgette\nAubergine\nRode paprika\nGele paprika\nUien\nTomatenblokjes\nRozemarijn & tijm\nKnoflooktenen\nOlijfolie\nBoter\nBloem\nMelk\nPittig belegen kaas en/of parmezaan\nNootmuskaat\nZout & peper\nLasagnevellen\nPersonen: 4\nBereidingstijd: ± 1 uur 15 minuten (excl. eventueel een uur laten staan)\nType: Hoofdgerecht\nKenmerk: Met extra veel groente\nLasagne met geroosterde ratatouille-groenten en een romige bechamelsaus. De helft van de groenten wordt tot grove puree gedraaid, de andere helft blijft in stukjes — zo krijg je een stevige, smaakvolle vulling.\nGroentesaus\nBechamelsaus\nVerder\nBereiding\nVerwarm de oven voor op 200 °C.\nGroentesaus: snijd de courgette en aubergine eerst in vingerdikke plakken, daarna in vieren. De paprika mag in vierkantjes. Hak de knoflook en verse kruiden fijn.\nDoe alles op een met bakpapier beklede bakplaat. Bestrooi met zout en peper, schenk er een flinke scheut olijfolie over en hussel. Rooster ± 30 minuten in de oven, tot alles geblakerde randjes heeft. Schep tussentijds een keer om.\nSnipper intussen de ui grof en fruit heel rustig eveneens 30 minuten in wat olie in een braadpan met deksel.\nPureer de helft van de ratatouille met de staafmixer tot grove puree. Doe de puree en de overige groente bij de uien en meng ook de (rauwe) tomatenblokjes erdoor.\nBechamel: smelt de boter in een pan met dikke bodem. Doe de bloem erbij en klop 1 minuut met een garde. Giet in scheuten de melk erbij en blijf kloppen tot het een saus is. Laat op een sudderpitje 10 minuten garen. Voeg 2/3 van de kaas toe, plus peper, zout en versgeraspte nootmuskaat.\nSamenstellen: schep wat bechamelsaus in een ingevette lasagnevorm (± 18 x 28 cm). Bedek met even onder de kraan natgemaakte pastavellen, dan 1/3 groentesaus, bechamel, weer pasta, enzovoort.\nEindig met pasta en dek helemaal af met een laagje bechamel. Bestrooi met de rest van de kaas. Laat het liefst een uurtje staan.\nBak afgedekt met aluminiumfolie ± 30 minuten in de oven. Verwijder halverwege de folie voor een mooi kleurtje.\nTips & Variaties\nHet uurtje laten staan voor het bakken laat de pasta vocht opnemen; sla je dit over, bak dan iets langer of gebruik iets meer bechamel.\nDe groenten kun je van tevoren roosteren en in de koelkast bewaren.\nRestjes: 2-3 dagen in de koelkast houdbaar.\nMaaltijdlog\nBron: Trouw Tijd pagina 29 - \"Koken met Karin Luiten\" (foto gedeeld door Jeroen) Toegevoegd: 2026-02-17 · bijgewerkt: 2026-12-13"
   },
   {
     "id": "Hoofdgerechten/Roergebakken spitskool met vegetarisch gehakt en rijst",
