@@ -182,6 +182,23 @@ export function parseCook(source) {
   };
 }
 
+// Extracts the fields we index from a recipe's frontmatter.
+// Shared by generate-index.js (.cook builds) so both source formats stay equal.
+export function readEntryFields(data) {
+  const d = data || {};
+  return {
+    title: d.title || '',
+    category: d.category || '',
+    cuisine: d.cuisine || '',
+    difficulty: d.difficulty || '',
+    time: d.time || '',
+    portions: d.portions || d.servings || d.personen || '',
+    dietary: d.dietary || [],
+    tags: d.tags || [],
+    source: d.source || '',
+  };
+}
+
 // Flattened plain text, used for full-text search in recipes_index.json.
 export function cookToText(cook) {
   const parts = [];

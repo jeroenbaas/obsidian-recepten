@@ -11,7 +11,7 @@ export default defineConfig({
     react(),
     VitePWA({
       registerType: 'autoUpdate',
-      includeAssets: ['favicon.ico', 'favicon.svg', 'apple-touch-icon.png', 'recipes_index.json', 'build_info.json', 'recipes/**/*.md'],
+      includeAssets: ['favicon.ico', 'favicon.svg', 'apple-touch-icon.png', 'recipes_index.json', 'build_info.json', 'recipes/**/*.md', 'recipes/**/*.cook'],
       manifest: {
         name: 'Obsidian Recipes',
         short_name: 'Recipes',

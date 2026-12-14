@@ -33,6 +33,10 @@ const FRACTIONS = {
   '⅔': '0.67', '¾': '0.75', '⅕': '0.2', '⅖': '0.4',
 };
 
+// Emoji (incl. variation selectors / ZWJ) found in template section headers.
+// eslint-disable-next-line no-misleading-character-class -- we intentionally strip the code points individually
+const EMOJI_RE = /[\u200d\uFE0F\u2600-\u27BF\u{1F000}-\u{1FAFF}]/gu;
+
 function normalizeAmount(raw) {
   let s = String(raw || '').trim();
   for (const [frac, dec] of Object.entries(FRACTIONS)) s = s.split(frac).join(dec);
@@ -66,7 +70,7 @@ function cleanInline(text) {
     .replace(/(^|\s)\*([^*\n]+)\*(?=\s|$)/g, '$1$2')
     .replace(/`([^`]*)`/g, '$1')
     .replace(/\[([^\]]+)\]\(([^)]+)\)/g, '$1 ($2)')
-    .replace(/[\p{Emoji_Presentation}\p{Extended_Pictographic}\u200d\uFE0F]/gu, '')
+    .replace(EMOJI_RE, '')
     .replace(/\s{2,}/g, ' ')
     .trim();
 }
@@ -101,7 +105,7 @@ function convertFile(filePath) {
     // the H1 title (if any) and the containing category folder.
     const h1 = raw.match(/^#\s+(.+)$/m);
     const title = (h1 ? h1[1] : path.basename(filePath, '.md'))
-      .replace(/[\p{Emoji_Presentation}\p{Extended_Pictographic}]/gu, '')
+      .replace(EMOJI_RE, '')
       .trim();
     frontmatter = `---\ntitle: "${title.replace(/"/g, '\\"')}"\ncategory: ${path.basename(path.dirname(filePath))}\n---\n\n`;
   }

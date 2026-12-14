@@ -2,6 +2,7 @@ import React, { useState, useMemo } from 'react';
 import { useParams, useNavigate } from 'react-router-dom';
 import { ChevronLeft, Moon, Sun, Share, ChefHat, Clock, Users, RotateCw } from 'lucide-react';
 import MarkdownRenderer from '../components/MarkdownRenderer';
+import CookRenderer from '../components/CookRenderer';
 import { formatBuildTime } from '../utils/pwa';
 
 export default function RecipePage({ recipes, onRefresh, isRefreshing, buildTime }) {
@@ -15,16 +16,16 @@ export default function RecipePage({ recipes, onRefresh, isRefreshing, buildTime
   const recipe = useMemo(() => {
     if (!recipes || recipes.length === 0 || !pathParam) return null;
 
+    const stripExt = (s) => s.replace(/\.(md|cook)$/, '');
     const decoded = decodeURIComponent(pathParam);
-    const normalized = decoded
-      .replace(/^\/?(recipe\/|recipes\/)?/, '')
-      .replace(/\.md$/, '')
-      .trim();
+    const normalized = stripExt(
+      decoded.replace(/^\/?(recipe\/|recipes\/)?/, '').trim()
+    );
 
     return recipes.find(r => {
-      const cleanId = (r.id || '').replace(/^\/?(recipe\/|recipes\/)?/, '').replace(/\.md$/, '').trim();
-      const cleanSlug = (r.slug || '').replace(/^\/?(recipe\/|recipes\/)?/, '').replace(/\.md$/, '').trim();
-      const cleanUrl = (r.url || '').replace(/^\/?(recipe\/|recipes\/)?/, '').replace(/\.md$/, '').trim();
+      const cleanId = stripExt((r.id || '').replace(/^\/?(recipe\/|recipes\/)?/, '')).trim();
+      const cleanSlug = stripExt((r.slug || '').replace(/^\/?(recipe\/|recipes\/)?/, '')).trim();
+      const cleanUrl = stripExt((r.url || '').replace(/^\/?(recipe\/|recipes\/)?/, '')).trim();
 
       return (
         cleanId === normalized ||
@@ -166,7 +167,11 @@ export default function RecipePage({ recipes, onRefresh, isRefreshing, buildTime
           </div>
         </div>
 
-        <MarkdownRenderer content={recipe.content} />
+        {recipe.format === 'cook' && recipe.cook ? (
+          <CookRenderer cook={recipe.cook} />
+        ) : (
+          <MarkdownRenderer content={recipe.content} />
+        )}
 
         <footer className="recipe-footer">
           <span className="footer-label">Laatste build:</span>

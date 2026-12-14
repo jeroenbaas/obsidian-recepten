@@ -14,7 +14,7 @@ export default function SearchPage({ recipes, onRefresh, isRefreshing }) {
     const decoded = decodeURIComponent(raw);
     return decoded
       .replace(/^\/?(recipe\/|recipes\/)?/, '')
-      .replace(/\.md$/, '')
+      .replace(/\.(md|cook)$/, '')
       .trim();
   }, [location.pathname]);
 
@@ -66,7 +66,7 @@ export default function SearchPage({ recipes, onRefresh, isRefreshing }) {
       <div className="recipe-list">
         {results.length > 0 ? (
           results.map(recipe => {
-            const cleanId = (recipe.id || '').replace(/^\/?(recipe\/|recipes\/)?/, '').replace(/\.md$/, '').trim();
+            const cleanId = (recipe.id || '').replace(/^\/?(recipe\/|recipes\/)?/, '').replace(/\.(md|cook)$/, '').trim();
             const isActive = !!activeRecipeId && cleanId === activeRecipeId;
             return (
               <RecipeCard 

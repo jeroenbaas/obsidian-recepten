@@ -10,10 +10,12 @@ Wanneer je een recept link deelt, wordt het **automatisch** opgeslagen in deze v
 
 ```
 📁 Recepten/
-├── 📄 Template.md              # Sjabloon voor nieuwe recepten
+├── 📄 Template.cook            # Sjabloon voor nieuwe recepten
 ├── 📁 Soepen/                  # Alle soepen
 ├── 📁 Hoofdgerechten/          # Hoofdmaaltijden
-├── 📁 Bijgerechten/            # Sides & bijgerechten  
+├── 📁 Bijgerechten/            # Sides & bijgerechten
+├── 📁 Bakken/                  # Cookies, cakes, brood
+├── 📁 Taarten/                 # Taarten
 ├── 📁 Desserts/                # Toetjes & desserts
 └── 📁 Overig/                  # Sauces, dressings, etc.
 
@@ -25,55 +27,49 @@ Wanneer je een recept link deelt, wordt het **automatisch** opgeslagen in deze v
 
 ## 📝 Recept Template
 
-Elk recept krijgt deze YAML frontmatter + structuur:
+Elk recept is een **`.cook` bestand** (Cooklang) met YAML frontmatter. Zie `Recepten/Template.cook`:
 
 ```markdown
 ---
 title: "[Naam van het gerecht]"
-category: "[Soep/Hoofdgerecht/Bijgerecht/Dessert/Overig]"
+category: "[Hoofdgerechten/Bijgerechten/Soepen/Desserts/etc]"
 cuisine: "[Italiaans/Nederlands/Frans/etc]"
 difficulty: "[Makkelijk/Gemiddeld/Moeilijk]"
 time: "[Bereidingstijd]"
 portions: "[Aantal personen]"
 source: "[URL of bron]"
 author: "[Jamie Oliver/etc]"
-dietary:
-  - "[vegetarisch/vegan/glutenvrij/etc]"
-tags:
-  - "[tag1]"
-  - "[tag2]"
-  - "[tag3]"
+dietary: ["vegetarisch", "vegan"]
+tags: ["#recept/hoofdgerechten", "#dieet/vegetarisch"]
 last_made: "[YYYY-MM-DD of null]"
 rating: "[1-5 of null]"
 ---
 
-# [Naam]
-
 > Korte beschrijving van het gerecht
 
-## 🥘 Ingrediënten
+@ui{2%tenen -- fijngesneden}
+@rijst{200%g}
 
-| Ingrediënt | Hoeveelheid | Opmerking |
-|------------|-------------|-----------|
-| ... | ... | ... |
+= Saus =
+@ketjap{2%el}
 
-## 👨‍🍳 Bereiding
+= Bereiding =
 
-1. Stap 1
-2. Stap 2
-3. ...
+Fruit de @ui in een #pan. Kook de @rijst ~{10%min}.
 
-## 💡 Tips & Variaties
+= Tips & Variaties =
 
-- ...
+> Tip of variatie.
 
-## 🗒️ Maaltijdlog
+= Maaltijdlog =
 
-| Datum | Gelegenheid | Opmerking |
-|-------|-------------|-----------|
-| ... | ... | ... |
-
+> 2026-02-08 — Avondeten — opmerking
 ```
+
+ Ingrediënten declareer je met `@naam{aantal%eenheid -- opmerking}`, groepen met `= Naam =`,
+wakkertijden met `~{15%min}`, en notities (beschrijving, tips, log) met `> `.
+Stapnummers zijn impliciet: elke alinea onder `= Bereiding =` is een stap.
+De PWA bouwt de weergave uit deze structuur (zie `pwa/cook-parser.js`).
 
 ---
 
