@@ -109,7 +109,20 @@ const escapeRe = (s) => s.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
 const cap = (s) => (s ? s[0].toUpperCase() + s.slice(1) : '');
 
 // Naamwoorden die nooit alleen als herkenningswoord deugen.
-const STOPWORDS = new Set(['of', 'en', 'de', 'het', 'een', 'voor', 'om', 'naar']);
+const STOPWORDS = new Set([
+  'of', 'en', 'de', 'het', 'een', 'voor', 'om', 'naar', 'aan', 'op', 'in',
+  'uit', 'bij', 'met', 'door', 'tot', 'van', 'dan', 'toe', 'al', 'nog',
+  'even', 'af', 'ter', 'per', 'vanaf',
+]);
+
+// Stonthoofd: "uien" bij "ui", "eieren" bij "ei", "aardappelen" bij
+// "aardappel". Alleen als begin-of-einde van het ingrediëntwoord, met een
+// kortplussief, nooit als losse substring (anders matcht "de" op
+// "cacaopoeder").
+function stemHit(short, word) {
+  if (STOPWORDS.has(short) || short.length < 2 || short === word) return false;
+  return (word.startsWith(short) || word.endsWith(short)) && word.length - short.length <= 6;
+}
 
 function nameWords(name) {
   return norm(name)
@@ -420,24 +433,32 @@ export function buildTable(cook) {
         best = i;
       }
     }
-    // Geen exacte vangst: losse klank — "roomboter" naast "boter", "eieren"
-    // naast "ei". Woordbeginsel blijft woordgrens, dus geen toevalsdrukte.
+    // Geen exacte vangst: stam- en meervoudherkenning. "uien" bij "ui",
+    // "eieren" bij "ei", "olijfolie" bij "olie". Nooit willekeurige
+    // substrings: dat gaf "cacaopoeder" op een "de" en "havermout" op "af".
     if (best === undefined) {
-      const long = words.filter((w) => w.length >= 4);
-      if (long.length) {
-        for (let i = 0; i < entries.length; i++) {
-          const ws = [...proseWords[i]];
-          let score = 0;
-          for (const w of long) if (ws.some((sw) => sw.includes(w) || w.includes(sw))) score += 1;
-          if (score > bestScore) {
-            bestScore = score;
-            best = i;
+      for (let i = 0; i < entries.length; i++) {
+        const ws = [...proseWords[i]];
+        let score = 0;
+        for (const w of words) {
+          if (
+            ws.some(
+              (sw) =>
+                stemHit(sw, w) ||
+                stemHit(w, sw) ||
+                (w.length >= 5 && sw.length >= 4 && !STOPWORDS.has(sw) && w.includes(sw))
+            )
+          ) {
+            score += 1;
           }
+        }
+        if (score > bestScore) {
+          bestScore = score;
+          best = i;
         }
       }
     }
     firstMention.set(ingIdx, best);
-    if (best === undefined) notes.push(`"${ing.name}" in geen enkele stap gevonden`);
   });
 
   const attributed = new Map(); // stepIdx -> Set(ingIdx)
@@ -469,7 +490,87 @@ export function buildTable(cook) {
   const hasRefs = hasBadRef || refs.some((r) => r.length);
   const refsOk = hasRefs && !hasBadRef;
 
-  // 4. Welke stappen worden cellen? Alles wat ingrediënten of verwijzingen
+  // 4. Ingrediënten die in geen enkele stap terugkeren. Een benoemde
+  //    declaratiesectie ("= Browniebeslag =", lijst zonder eigen stappen)
+  //    schaart zich onder de handeling die al de meeste van haar ingrediënten
+  //    verbruikt — de "Doe alle ingrediënten in de keukenmachine"-stijl.
+  //    Geen enkele noeming: dan de stap waarin de sectienaam zelf voorkomt
+  //    ("Maak het deeg …"), en anders de eerste handeling. Opsmuk ("om te
+  //    serveren", garnering) en lijsten zonder sectienaam blijven onder de
+  //    laatste stap.
+  const GARNISH_NOTE = /garner|serveren|topping|bestrooi|doorheen|opscheppen/i;
+  const declOnly = new Map();
+  for (const s of cook.sections) {
+    if (s.name != null) declOnly.set(s.name, !(s.steps || []).length);
+  }
+
+  const knownOps = new Set();
+  attributed.forEach((_set, i) => knownOps.add(i));
+  refs.forEach((targets, i) => {
+    if (targets.length) knownOps.add(i);
+  });
+  const firstKnownOp = knownOps.size ? Math.min(...knownOps) : null;
+  const lastKnownOp = knownOps.size ? Math.max(...knownOps) : null;
+
+  const mentionsPerSection = new Map(); // sectie -> Map(op -> aantal)
+  attributed.forEach((set, op) => {
+    for (const idx of set) {
+      const sec = cook.ingredients[idx]?.section;
+      if (sec == null || !declOnly.get(sec)) continue;
+      if (!mentionsPerSection.has(sec)) mentionsPerSection.set(sec, new Map());
+      const m = mentionsPerSection.get(sec);
+      m.set(op, (m.get(op) || 0) + 1);
+    }
+  });
+  const sectionTarget = new Map();
+  mentionsPerSection.forEach((m, sec) => {
+    let bestOp;
+    let bestN = 0;
+    for (const op of [...m.keys()].sort((a, b) => a - b)) {
+      if (m.get(op) > bestN) {
+        bestN = m.get(op);
+        bestOp = op;
+      }
+    }
+    if (bestOp !== undefined) sectionTarget.set(sec, bestOp);
+  });
+  const sectionAnchor = new Map();
+  for (const sec of declOnly.keys()) {
+    const words = norm(sec).split(' ').filter((w) => w.length >= 3);
+    if (!words.length) continue;
+    for (let i = 0; i < entries.length; i++) {
+      if (words.every((w) => proseWords[i].has(w))) {
+        sectionAnchor.set(sec, i);
+        break;
+      }
+    }
+  }
+
+  // In tree-modus schrijft de auteur de randen zelf; losse invoegingen erbij
+  // zouden de boom breken. Daar blijven ongenoemde ingrediënten buiten de tabel.
+  if (!hasRefs) {
+    cook.ingredients.forEach((ing, ingIdx) => {
+      if (firstMention.get(ingIdx) !== undefined) return;
+      const named = ing.section != null && declOnly.get(ing.section);
+      let target = lastKnownOp;
+      if (named && !GARNISH_NOTE.test(ing.note || '')) {
+        // De sectienaam in een stap ("alle ingrediënten voor de dressing") is
+        // een expliciet signaal van de auteur en wint van verspreide
+        // led-noemingen: "zout" en "olie" duiken toevallig overal op.
+        target = sectionAnchor.get(ing.section) ?? sectionTarget.get(ing.section) ?? firstKnownOp;
+      }
+      if (target === null || target === undefined) target = entries.length - 1; // alles ongenoemd: alles in de laatste stap
+      // Eerlijk melden wat gegokt is: Garnering hoort klaar, een ingredient in
+      // een naamloze lijst die nergens terugkomt is een blinde plek.
+      if (!named && !GARNISH_NOTE.test(ing.note || '')) {
+        notes.push(`"${ing.name}" niet genoemd in de stappen — onder de laatste stap geplaatst`);
+      }
+      if (!attributed.has(target)) attributed.set(target, new Set());
+      attributed.get(target).add(ingIdx);
+    });
+  }
+
+  // 5. Welke stappen worden cellen? Alles wat ingrediënten of verwijzingen
   //    binnenkrijgt.
   const opStepIdxs = new Set();
   attributed.forEach((_set, i) => opStepIdxs.add(i));
@@ -480,13 +581,6 @@ export function buildTable(cook) {
 
   let lastOp = -1;
   for (const i of opStepIdxs) lastOp = Math.max(lastOp, i);
-
-  // Nooit genoemde ingrediënten (garnering, "om te serveren") onder de laatste stap.
-  cook.ingredients.forEach((ing, ingIdx) => {
-    if (firstMention.get(ingIdx) !== undefined) return;
-    if (!attributed.has(lastOp)) attributed.set(lastOp, new Set());
-    attributed.get(lastOp).add(ingIdx);
-  });
 
   const grid = refsOk
     ? buildTree(entries, opStepIdxs, attributed, refs)
@@ -600,7 +694,17 @@ export function buildTable(cook) {
   return {
     ok: true,
     notes,
-    grid: { mode, colCount: root.col, rowCount: leaves.length, rows },
+    grid: {
+      mode,
+      colCount: root.col,
+      rowCount: leaves.length,
+      rows,
+      // per ingrediënt-index de stap waar het blad aan hangt (audit-hulp)
+      attribution: cook.ingredients.map((_, i) => {
+        for (const [op, set] of attributed) if (set.has(i)) return op;
+        return null;
+      }),
+    },
   };
 }
 

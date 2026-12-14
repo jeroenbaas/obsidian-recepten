@@ -155,6 +155,46 @@ Voeg @zout{1%tl} toe en bak het af.
   assert.equal(opPieces.filter((c) => c.text).length, 1);
 });
 
+test('declaratiesecties scharen onder de verbruikende stap ("alle ingrediënten")', () => {
+  const res = buildTable(parseCook(`
+= Deeg =
+
+@Bloem{200%g}
+@Zout{snufje}
+
+= Vulling =
+
+@Appel{2}
+
+= Bereiding =
+
+Week de rozijnen in hete rum.
+
+Maak het deeg door alle ingrediënten voor het deeg door elkaar te kneden.
+
+Schep de rozijnen door de appel.
+`));
+  assert.equal(res.ok, true, res.error);
+  const { attribution } = res.grid;
+  assert.equal(attribution[0], 1); // bloem → kneden
+  assert.equal(attribution[1], 1); // zout → kneden
+  assert.equal(attribution[2], 2); // appel → schep... (noeming vulling? "appel" staat in stap 3)
+});
+
+test('substrings van korte lidwoorden matchen geen ingrediënten', () => {
+  const res = buildTable(parseCook(`
+@Cacaopoeder{2%el}
+
+Roer het door de hitte.
+
+Bak het 10 minuten.
+`));
+  // "cacaopoeder" bevat "de" en "hitte" is geen ingredient — maar mag alsnog
+  // niet aan stap 1 hangen via 'de'. Het blijft ongenoemd → onder de laatste stap.
+  assert.equal(res.ok, true, res.error);
+  assert.equal(res.grid.attribution[0], 1);
+});
+
 test('geen stappen of geen ingrediënten → ok:false', () => {
   assert.equal(buildTable(parseCook('> alleen een notitie')).ok, false);
   assert.equal(buildTable(parseCook('Roer goed door.')).ok, false);
