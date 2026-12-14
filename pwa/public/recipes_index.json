@@ -13143,22 +13143,6 @@
           "unit": null,
           "note": "uit de molen",
           "value": null
-        },
-        {
-          "name": "rijpe",
-          "section": null,
-          "amount": null,
-          "unit": null,
-          "note": null,
-          "value": null
-        },
-        {
-          "name": "zout",
-          "section": null,
-          "amount": null,
-          "unit": null,
-          "note": null,
-          "value": null
         }
       ],
       "cookware": [
@@ -13277,11 +13261,11 @@
                 },
                 {
                   "type": "ingredient",
-                  "index": 11
+                  "index": 1
                 },
                 {
                   "type": "text",
-                  "value": " tomaten helemaal tot dikkig sap in de "
+                  "value": " helemaal tot dikkig sap in de "
                 },
                 {
                   "type": "cookware",
@@ -13343,11 +13327,11 @@
                 },
                 {
                   "type": "ingredient",
-                  "index": 12
+                  "index": 10
                 },
                 {
                   "type": "text",
-                  "value": " en peper toe. Roer goed door elkaar. Wacht tot het begint te pruttelen, zet dan de pan met deksel erop 15 minuten in de oven."
+                  "value": " toe. Roer goed door elkaar. Wacht tot het begint te pruttelen, zet dan de pan met deksel erop 15 minuten in de oven."
                 }
               ]
             },
@@ -13392,11 +13376,9 @@
       "tomatenpuree",
       "olijfolie",
       "peperoncino",
-      "zout en peper",
-      "rijpe",
-      "zout"
+      "zout en peper"
     ],
-    "content": "orzo\nrijpe tomaten\nburrata of buffelmozzarella\nbasilicum\nui\nknoflook\nkappertjes\ntomatenpuree\nolijfolie\npeperoncino\nzout en peper\nrijpe\nzout\nOrzo uit de oven met tomaat, burrata en basilicum (Karin Luiten, LC 1 okt 2022).\nBereiding\nOven voorverwarmen op 200°C. Haal de burrata/mozzarella alvast uit de koelkast, dan smelt hij straks beter door de pasta en geeft van die lakkere kaasdraden.\nSnipper de  ui . Fruit in een ferme scheut  olijfolie  heel zachtjes 8 minuten in een ovenbestendige  pan . Hak de  knoflook  en de  peperoncino  fijn en doe bij de ui.\nHaksel de  rijpe  tomaten helemaal tot dikkig sap in de  keukenmachine  of  blender  (je moet een halve liter vocht hebben, vul anders aan met water).\nVoeg na die 8 minuten uienstooftijd eerst de  tomatenpuree  toe aan de pan en bak 2 minuten al omscheppend mee.\nVoeg dan tomatensap,  orzo , uitgelekte  kappertjes ,  zout  en peper toe. Roer goed door elkaar. Wacht tot het begint te pruttelen, zet dan de pan met deksel erop 15 minuten in de oven.\nSnij/scheur intussen de burrata/mozzarella in stukken. Schep de  orzo  in diepe borden, verdeel de kaas en het  basilicum  erover. Geef nog een zwiebel met de lekkerste olijfolie die je hebt en een haal met de pepermolen."
+    "content": "orzo\nrijpe tomaten\nburrata of buffelmozzarella\nbasilicum\nui\nknoflook\nkappertjes\ntomatenpuree\nolijfolie\npeperoncino\nzout en peper\nOrzo uit de oven met tomaat, burrata en basilicum (Karin Luiten, LC 1 okt 2022).\nBereiding\nOven voorverwarmen op 200°C. Haal de burrata/mozzarella alvast uit de koelkast, dan smelt hij straks beter door de pasta en geeft van die lakkere kaasdraden.\nSnipper de  ui . Fruit in een ferme scheut  olijfolie  heel zachtjes 8 minuten in een ovenbestendige  pan . Hak de  knoflook  en de  peperoncino  fijn en doe bij de ui.\nHaksel de  rijpe tomaten  helemaal tot dikkig sap in de  keukenmachine  of  blender  (je moet een halve liter vocht hebben, vul anders aan met water).\nVoeg na die 8 minuten uienstooftijd eerst de  tomatenpuree  toe aan de pan en bak 2 minuten al omscheppend mee.\nVoeg dan tomatensap,  orzo , uitgelekte  kappertjes ,  zout en peper  toe. Roer goed door elkaar. Wacht tot het begint te pruttelen, zet dan de pan met deksel erop 15 minuten in de oven.\nSnij/scheur intussen de burrata/mozzarella in stukken. Schep de  orzo  in diepe borden, verdeel de kaas en het  basilicum  erover. Geef nog een zwiebel met de lekkerste olijfolie die je hebt en een haal met de pepermolen."
   },
   {
     "id": "Hoofdgerechten/Parelgort met Gegrilde Avocado",
@@ -22968,8 +22950,8 @@
     "category": "Overig",
     "cuisine": "Nederlands",
     "difficulty": "Makkelijk",
-    "time": "15 minuten",
-    "portions": "1 pot",
+    "time": "20 minuten",
+    "portions": "4 potjes van ca. 200 ml",
     "dietary": [
       "vegan",
       "vegetarisch"
@@ -22981,62 +22963,92 @@
       "#dieet/vegetarisch",
       "#categorie/broodbeleg"
     ],
-    "source": "Receptenkaart (WhatsApp)",
+    "source": "Kookboek, januari (foto via WhatsApp)",
     "url": "/recipes/Overig/pindakaas-met-pit.cook",
     "format": "cook",
     "cook": {
       "ingredients": [
         {
-          "name": "Zonnebloempitten",
+          "name": "zonnebloempitjes",
           "section": null,
+          "amount": "75",
+          "unit": "g",
+          "note": null,
+          "value": 75
+        },
+        {
+          "name": "agavesiroop",
+          "section": null,
+          "amount": "20",
+          "unit": "ml",
+          "note": "of vloeibare honing",
+          "value": 20
+        },
+        {
+          "name": "zonnebloemolie",
+          "section": null,
+          "amount": "110",
+          "unit": "ml",
+          "note": null,
+          "value": 110
+        },
+        {
+          "name": "jumbopinda's",
+          "section": null,
+          "amount": "500",
+          "unit": "g",
+          "note": "gebrand en ongezouten",
+          "value": 500
+        },
+        {
+          "name": "zout",
+          "section": null,
+          "amount": null,
+          "unit": null,
+          "note": "snuf",
+          "value": null
+        },
+        {
+          "name": "zwart sesamzaad",
+          "section": null,
+          "amount": "10",
+          "unit": "g",
+          "note": null,
+          "value": 10
+        }
+      ],
+      "cookware": [
+        {
+          "name": "oven",
           "amount": null,
           "unit": null,
           "note": null,
           "value": null
         },
         {
-          "name": "Agavesiroop",
-          "section": null,
+          "name": "bakplaat",
           "amount": null,
           "unit": null,
           "note": null,
           "value": null
         },
         {
-          "name": "Zonnebloemolie",
-          "section": null,
-          "amount": null,
-          "unit": null,
-          "note": null,
-          "value": null
-        },
-        {
-          "name": "Ongezouten jumbo pinda's",
-          "section": null,
-          "amount": null,
-          "unit": null,
-          "note": null,
-          "value": null
-        },
-        {
-          "name": "Zout",
-          "section": null,
-          "amount": null,
-          "unit": null,
-          "note": null,
-          "value": null
-        },
-        {
-          "name": "Zwart sesamzaad",
-          "section": null,
+          "name": "keukenmachine",
           "amount": null,
           "unit": null,
           "note": null,
           "value": null
         }
       ],
-      "cookware": [],
-      "timers": [],
+      "timers": [
+        {
+          "name": null,
+          "amount": "6",
+          "unit": "min",
+          "note": null,
+          "value": 6
+        }
+      ],
       "sections": [
         {
           "name": null,
@@ -23050,7 +23062,8 @@
           ],
           "steps": [],
           "notes": [
-            "Zelfgemaakte pindakaas met zonnebloempitten en zwart sesamzaad. Lekker vega broodbeleg!"
+            "Zelfgemaakte pindakaas met geroosterde zonnebloempitjes en zwart sesamzaad. Pinda's zijn geen noten maar peulvruchten — zelfgemaakte pindakaas is zóveel lekkerder!",
+            "Nodig: 4 glazen potjes van ca. 200 ml, 10 minuten uitgekookt."
           ]
         },
         {
@@ -23062,7 +23075,131 @@
               "tokens": [
                 {
                   "type": "text",
-                  "value": "5 stappen (zie originele afbeelding)"
+                  "value": "Verwarm de "
+                },
+                {
+                  "type": "cookware",
+                  "index": 0
+                },
+                {
+                  "type": "text",
+                  "value": " voor op 180 °C."
+                }
+              ]
+            },
+            {
+              "number": 2,
+              "tokens": [
+                {
+                  "type": "text",
+                  "value": "Schep de "
+                },
+                {
+                  "type": "ingredient",
+                  "index": 0
+                },
+                {
+                  "type": "text",
+                  "value": " om met de "
+                },
+                {
+                  "type": "ingredient",
+                  "index": 1
+                },
+                {
+                  "type": "text",
+                  "value": " en 10 ml van de "
+                },
+                {
+                  "type": "ingredient",
+                  "index": 2
+                },
+                {
+                  "type": "text",
+                  "value": "."
+                }
+              ]
+            },
+            {
+              "number": 3,
+              "tokens": [
+                {
+                  "type": "text",
+                  "value": "Bekleed een "
+                },
+                {
+                  "type": "cookware",
+                  "index": 1
+                },
+                {
+                  "type": "text",
+                  "value": " met bakpapier en verdeel de pitjes in een enkele laag over het bakpapier. Zet de bakplaat in het midden van de oven en rooster de pitjes in 5-8 minuten bruin en krokant ("
+                },
+                {
+                  "type": "timer",
+                  "index": 0
+                },
+                {
+                  "type": "text",
+                  "value": "). Kijk tussendoor even of het niet te hard gaat — iedere oven is anders. Laat de pitjes buiten de oven afkoelen."
+                }
+              ]
+            },
+            {
+              "number": 4,
+              "tokens": [
+                {
+                  "type": "text",
+                  "value": "Maal de "
+                },
+                {
+                  "type": "ingredient",
+                  "index": 3
+                },
+                {
+                  "type": "text",
+                  "value": " met een snuf "
+                },
+                {
+                  "type": "ingredient",
+                  "index": 4
+                },
+                {
+                  "type": "text",
+                  "value": " in de "
+                },
+                {
+                  "type": "cookware",
+                  "index": 2
+                },
+                {
+                  "type": "text",
+                  "value": " fijn. Voeg dan in een straal, terwijl de machine blijft draaien, de rest van de "
+                },
+                {
+                  "type": "ingredient",
+                  "index": 2
+                },
+                {
+                  "type": "text",
+                  "value": " toe. Haal het mes uit de machine en schep de pitjes (die je mogelijk eerst met je handen los moet maken) samen met het "
+                },
+                {
+                  "type": "ingredient",
+                  "index": 5
+                },
+                {
+                  "type": "text",
+                  "value": " er luchtig doorheen."
+                }
+              ]
+            },
+            {
+              "number": 5,
+              "tokens": [
+                {
+                  "type": "text",
+                  "value": "Vul de potjes en schroef het deksel er stevig op."
                 }
               ]
             }
@@ -23074,8 +23211,8 @@
           "ingredients": [],
           "steps": [],
           "notes": [
-            "Lekker als broodbeleg",
-            "Houdbaar in afgesloten pot"
+            "Op een koele en donkere plek kun je deze pindakaas lange tijd bewaren.",
+            "Vervang de agavesiroop door vloeibare honing voor een niet-vegan variant."
           ]
         },
         {
@@ -23089,14 +23226,14 @@
       ]
     },
     "ingredients": [
-      "Zonnebloempitten",
-      "Agavesiroop",
-      "Zonnebloemolie",
-      "Ongezouten jumbo pinda's",
-      "Zout",
-      "Zwart sesamzaad"
+      "zonnebloempitjes",
+      "agavesiroop",
+      "zonnebloemolie",
+      "jumbopinda's",
+      "zout",
+      "zwart sesamzaad"
     ],
-    "content": "Zonnebloempitten\nAgavesiroop\nZonnebloemolie\nOngezouten jumbo pinda's\nZout\nZwart sesamzaad\nZelfgemaakte pindakaas met zonnebloempitten en zwart sesamzaad. Lekker vega broodbeleg!\nBereiding\n5 stappen (zie originele afbeelding)\nTips & Variaties\nLekker als broodbeleg\nHoudbaar in afgesloten pot\nMaaltijdlog\nToegevoegd: 2026-02-08"
+    "content": "zonnebloempitjes\nagavesiroop\nzonnebloemolie\njumbopinda's\nzout\nzwart sesamzaad\nZelfgemaakte pindakaas met geroosterde zonnebloempitjes en zwart sesamzaad. Pinda's zijn geen noten maar peulvruchten — zelfgemaakte pindakaas is zóveel lekkerder!\nNodig: 4 glazen potjes van ca. 200 ml, 10 minuten uitgekookt.\nBereiding\nVerwarm de  oven  voor op 180 °C.\nSchep de  zonnebloempitjes  om met de  agavesiroop  en 10 ml van de  zonnebloemolie .\nBekleed een  bakplaat  met bakpapier en verdeel de pitjes in een enkele laag over het bakpapier. Zet de bakplaat in het midden van de oven en rooster de pitjes in 5-8 minuten bruin en krokant ( 6%min ). Kijk tussendoor even of het niet te hard gaat — iedere oven is anders. Laat de pitjes buiten de oven afkoelen.\nMaal de  jumbopinda's  met een snuf  zout  in de  keukenmachine  fijn. Voeg dan in een straal, terwijl de machine blijft draaien, de rest van de  zonnebloemolie  toe. Haal het mes uit de machine en schep de pitjes (die je mogelijk eerst met je handen los moet maken) samen met het  zwart sesamzaad  er luchtig doorheen.\nVul de potjes en schroef het deksel er stevig op.\nTips & Variaties\nOp een koele en donkere plek kun je deze pindakaas lange tijd bewaren.\nVervang de agavesiroop door vloeibare honing voor een niet-vegan variant.\nMaaltijdlog\nToegevoegd: 2026-02-08"
   },
   {
     "id": "Soepen/Kikkererwtensoep met Wortel",

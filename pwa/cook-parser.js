@@ -33,7 +33,7 @@ function parseMetaQuantity(meta) {
   return { amount: amount || null, unit, note, value: Number.isFinite(num) ? num : null };
 }
 
-function tokenize(text, store) {
+function tokenize(text, store, resolveMultiWord) {
   const tokens = [];
   let buf = '';
   let i = 0;
@@ -67,10 +67,19 @@ function tokenize(text, store) {
     // Bare single word: @zout (no quantity)
     const bare = rest.match(/^[^\s{}@#~.,;:!?)\]]+/);
     if (bare && bare[0].length <= MAX_NAME_LEN) {
-      const name = bare[0].trim();
+      let name = bare[0].trim();
+      let consumed = bare[0].length;
+      // Extend to a full declared multi-word name: "@zwart sesamzaad" without braces
+      if (ch === '@' && resolveMultiWord) {
+        const full = resolveMultiWord(rest);
+        if (full > consumed) {
+          name = rest.slice(0, full).trim();
+          consumed = full;
+        }
+      }
       flushText();
       tokens.push(store(ch, name, parseMetaQuantity(null)));
-      i += 1 + bare[0].length;
+      i += 1 + consumed;
       continue;
     }
 
@@ -121,6 +130,21 @@ export function parseCook(source) {
     return registerTimer(name, meta);
   };
 
+  // If `rest` starts with an already-declared multi-word ingredient name
+  // (followed by a word boundary), return its length so the bare token spans
+  // the whole name instead of only the first word. 0 = no match.
+  const resolveMultiWord = (rest) => {
+    let best = 0;
+    for (const key of ingByName.keys()) {
+      if (key.length <= best || !key.includes(' ')) continue;
+      if (rest.length >= key.length && rest.slice(0, key.length).toLowerCase() === key) {
+        const next = rest[key.length];
+        if (next === undefined || /[\s,.;:!?)\]]/.test(next)) best = key.length;
+      }
+    }
+    return best;
+  };
+
   const sections = [];
   let current = { name: null, ingredients: [], steps: [], notes: [] };
 
@@ -132,7 +156,7 @@ export function parseCook(source) {
     const text = para.join(' ').trim();
     para = [];
     if (!text) return;
-    const step = tokenize(text, store);
+    const step = tokenize(text, store, resolveMultiWord);
     // Ingredient declaration: paragraph consists only of ingredients/text-with-no-words
     const isDeclaration =
       step.some((t) => t.type === 'ingredient') &&
