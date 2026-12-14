@@ -647,3 +647,304 @@ h3 { font-size: 1.25rem; margin-top: 1.25rem; margin-bottom: 0.5rem; }
 }
 
 
+
+/* ---- Stapverwijzingen in de stappenweergave ---- */
+.cook-ref-ref {
+  font-style: italic;
+  color: var(--accent-primary);
+  font-weight: 600;
+}
+
+/* ---- Tabular-receptweergave (zie RecipeTable.jsx / cook-table.js) ---- */
+/* Opbouw en meet-gedrag overgenomen uit johnhkchen/tabular-recipes. */
+
+.visually-hidden {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  margin: -1px;
+  padding: 0;
+  overflow: hidden;
+  clip: rect(0 0 0 0);
+  white-space: nowrap;
+  border: 0;
+}
+
+.recipe-toolbar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.75rem;
+  margin-top: 1.25rem;
+}
+
+.view-switch {
+  display: inline-flex;
+  border: 1px solid var(--border-color);
+  border-radius: 999px;
+  overflow: hidden;
+  background: var(--bg-secondary);
+}
+
+.view-switch button {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+  padding: 0.45rem 0.95rem;
+  font-size: 0.9rem;
+  color: var(--text-secondary);
+  transition: background-color 120ms ease, color 120ms ease;
+}
+
+.view-switch button.active {
+  background: var(--accent-primary);
+  color: #fff;
+}
+
+.kit-chips {
+  flex: 1;
+  min-width: 14rem;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.35rem;
+  font-size: 0.9rem;
+  color: var(--text-secondary);
+}
+
+.kit-chips-label {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.3rem;
+  font-weight: 600;
+  color: var(--text-tertiary);
+}
+
+.chip {
+  background: var(--bg-tertiary);
+  border-radius: 999px;
+  padding: 0.15rem 0.6rem;
+  font-size: 0.85rem;
+}
+
+.table-well {
+  margin: 0.25rem 0 1.5rem;
+  padding: clamp(0.6rem, 1.5vw, 1rem);
+  background: var(--bg-secondary);
+  border: 1px solid var(--border-color);
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow-md);
+}
+
+/*
+ * table-view is er alleen voor de loop-rand aan de rechterkant: een scroller
+ * kan die niet dragen (gepositioneerde kinderen schuiven mee, en een inset
+ * schaduw verdwijnt onder de cellen).
+ */
+.table-view {
+  position: relative;
+}
+
+/* Het kader leeft hier, niet op de tabel: collapsed celranden vechten anders. */
+.table-scroll {
+  overflow-x: auto;
+  border: 1.5px solid var(--border-color);
+  border-radius: var(--radius-md);
+  background: var(--bg-secondary);
+}
+
+.recipe-table {
+  width: 100%;
+  min-width: 30rem;
+  border-collapse: collapse;
+}
+
+.cell {
+  border: 1px solid var(--border-color);
+  padding: 0.6rem 0.8rem;
+  vertical-align: middle;
+  cursor: pointer;
+  transition: background-color 120ms ease, opacity 120ms ease;
+}
+
+.cell:focus-visible {
+  outline: 3px solid color-mix(in srgb, var(--accent-primary) 45%, transparent);
+  outline-offset: -3px;
+}
+
+.cell:not(.cell--blank):hover {
+  background: color-mix(in srgb, var(--accent-primary) 8%, var(--bg-secondary));
+}
+
+/* Ingrediënten: linkserand, één per rij; deze kolom slikt alle overmaat op. */
+.cell--ingredient {
+  width: 100%;
+  border-right: 1.5px solid var(--border-color);
+}
+
+.cell--ingredient .qty {
+  display: inline-block;
+  min-width: 4.4rem;
+  font-weight: 600;
+  font-variant-numeric: tabular-nums;
+  color: var(--accent-primary);
+}
+
+.cell--ingredient .note {
+  margin-left: 0.3em;
+  color: var(--text-tertiary);
+  font-size: 0.9em;
+}
+
+.cell--ingredient .name {
+  margin-left: 0.35em;
+}
+
+/* Handelingen: een werkwoord, gecentreerd in het blok eronder. */
+.cell--op {
+  min-width: 4.75rem;
+  max-width: 8.5rem;
+  font-size: 0.95rem;
+  text-align: center;
+  text-wrap: balance;
+  background: color-mix(in srgb, var(--accent-primary) 7%, var(--bg-secondary));
+}
+
+/* Prep-stappen zonder ingrediënt, over de volle breedte. */
+.cell--prep {
+  text-align: center;
+  font-size: 0.92rem;
+  color: var(--text-secondary);
+  background: color-mix(in srgb, var(--accent-primary) 12%, var(--bg-secondary));
+}
+
+/* Sectiekoppen (bron: `= … =`) ook over de volle breedte, iets zwaarder. */
+.cell--section {
+  text-align: left;
+  font-weight: 700;
+  letter-spacing: 0.01em;
+  background: var(--bg-tertiary);
+  border-bottom-color: var(--border-color);
+}
+
+/* De kolommen die een later instappend ingrediënt overslaat. Lekker leeg. */
+.cell--blank {
+  cursor: default;
+}
+
+.cell[data-done] {
+  opacity: 0.4;
+  text-decoration: line-through;
+  text-decoration-thickness: 1px;
+}
+
+.table-foot {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  padding: 0.75rem 0.3rem 0.15rem;
+}
+
+.table-foot .hint {
+  color: var(--text-tertiary);
+  font-size: 0.82rem;
+}
+
+/* Binnen .hint, niet ernaast: op een telefoon moet de voet blijven passen. */
+.table-more {
+  display: block;
+  color: var(--accent-primary);
+}
+
+.table-reset {
+  font-size: 0.82rem;
+  padding: 0.35em 0.9em;
+}
+
+.table-tips {
+  margin-top: 1.25rem;
+  color: var(--text-secondary);
+}
+
+.table-tips-group {
+  margin-bottom: 1rem;
+}
+
+.table-tips-group p {
+  margin: 0.3rem 0;
+}
+
+/*
+ * snug — de ingrediënten blijven staan terwijl de handelingen schuiven.
+ * Onder 44rem passen de breedste tabellen niet meer. Plakken kost iets:
+ * randen op een verplaatste cel schuiven onder border-collapse mee achteruit,
+ * dus tekent de geplakte cel zijn eigen randen als schaduwen die wél meelopen.
+ */
+@media (max-width: 44rem) {
+  .cell {
+    height: 2.75rem; /* duim-tikvlak */
+  }
+
+  .cell--ingredient {
+    position: sticky;
+    left: 0;
+    z-index: 1;
+    border: 0;
+    background: var(--bg-secondary);
+    box-shadow:
+      inset 0 1px 0 var(--border-color),
+      inset 1px 0 0 var(--border-color),
+      inset -1.5px 0 0 var(--border-color);
+  }
+
+  /* Loop-rand rechts, alleen als er echt meer tabel is om te schuiven. */
+  .table-well[data-more] .table-view::after {
+    content: '';
+    position: absolute;
+    top: 1.5px;
+    right: 1.5px;
+    bottom: 1.5px;
+    width: 2.5rem;
+    border-radius: 0 calc(var(--radius-md) - 1.5px) calc(var(--radius-md) - 1.5px) 0;
+    background: linear-gradient(
+      to left,
+      color-mix(in srgb, var(--text-primary) 17%, transparent),
+      transparent
+    );
+    pointer-events: none;
+  }
+
+  /* Een afgestreept ingrediënt verduistert alleen de tekst: de cel zelf
+     moet dekkend blijven, want er schuiven handelingen onderdoor. */
+  .cell--ingredient[data-done] {
+    opacity: 1;
+  }
+
+  .cell--ingredient[data-done] > span {
+    opacity: 0.4;
+  }
+}
+
+/*
+ * phone — de tabel mag zo smal worden als zijn inhoud. Een min-width hier
+ * dwingt élke recipe op een telefoon tot zijdschuiven; verticaal schuiven is
+ * gratis, achter een rand verborgen dingen zoeken niet.
+ */
+@media (max-width: 34rem) {
+  .recipe-table {
+    min-width: 0;
+  }
+
+  .cell {
+    padding: 0.6rem 0.45rem;
+  }
+
+  .cell--ingredient .qty {
+    min-width: 3.4rem;
+  }
+
+  .cell--op {
+    min-width: 4rem;
+  }
+}

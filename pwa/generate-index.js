@@ -3,6 +3,7 @@ import path from 'path';
 import matter from 'gray-matter';
 import { fileURLToPath } from 'url';
 import { parseCook, cookToText, readEntryFields } from './cook-parser.js';
+import { buildTable } from './cook-table.js';
 
 const __filename = fileURLToPath(import.meta.url);
 const __dirname = path.dirname(__filename);
@@ -58,6 +59,7 @@ function generateIndex() {
   const recipesIndex = [];
   let cookCount = 0;
   let mdCount = 0;
+  let tableCount = 0;
 
   for (const filePath of recipeFiles) {
     const fileName = path.basename(filePath);
@@ -105,6 +107,19 @@ function generateIndex() {
         entry.cook = cook;
         entry.ingredients = cook.ingredients.map(i => i.name);
         entry.content = cookToText(cook); // Including content for full-text search
+
+        // Tabular view ( zie cook-table.js ): rooster voor de PWA-tabel.
+        const built = buildTable(cook);
+        if (built.ok) {
+          entry.table = built.grid;
+          tableCount += 1;
+        } else {
+          entry.table = null;
+          console.warn(`  no table for "${fields.title}": ${built.error}`);
+        }
+        for (const note of built.notes || []) {
+          console.warn(`  note "${fields.title}": ${note}`);
+        }
         cookCount += 1;
       } else {
         entry.format = 'markdown';
@@ -128,10 +143,11 @@ function generateIndex() {
     recipeCount: recipesIndex.length,
     cookCount,
     markdownCount: mdCount,
+    tableCount,
   };
   fs.writeFileSync(BUILD_INFO_FILE, JSON.stringify(buildInfo, null, 2));
 
-  console.log(`Successfully generated index with ${recipesIndex.length} recipes (${cookCount} .cook, ${mdCount} .md).`);
+  console.log(`Successfully generated index with ${recipesIndex.length} recipes (${cookCount} .cook, ${mdCount} .md, ${tableCount} with tabular view).`);
 }
 
 generateIndex();

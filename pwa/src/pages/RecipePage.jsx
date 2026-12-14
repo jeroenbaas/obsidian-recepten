@@ -1,15 +1,34 @@
 import React, { useState, useMemo } from 'react';
 import { useParams, useNavigate } from 'react-router-dom';
-import { ChevronLeft, Moon, Sun, Share, ChefHat, Clock, Users, RotateCw } from 'lucide-react';
+import { ChevronLeft, Moon, Sun, Share, ChefHat, Clock, Users, RotateCw, Utensils, Table2, ListOrdered } from 'lucide-react';
 import MarkdownRenderer from '../components/MarkdownRenderer';
 import CookRenderer from '../components/CookRenderer';
+import RecipeTable from '../components/RecipeTable';
 import { formatBuildTime } from '../utils/pwa';
+
+const VIEW_KEY = 'recepten:table-view';
 
 export default function RecipePage({ recipes, onRefresh, isRefreshing, buildTime }) {
   const params = useParams();
   const navigate = useNavigate();
   const [wakeLock, setWakeLock] = useState(null);
   const [isAwake, setIsAwake] = useState(false);
+  const [view, setView] = useState(() => {
+    try {
+      return localStorage.getItem(VIEW_KEY) || 'table';
+    } catch {
+      return 'table';
+    }
+  });
+
+  const chooseView = (next) => {
+    setView(next);
+    try {
+      localStorage.setItem(VIEW_KEY, next);
+    } catch {
+      // private modus: keus geldt alleen voor deze pagina
+    }
+  };
 
   const pathParam = params["*"] || "";
 
@@ -107,6 +126,22 @@ export default function RecipePage({ recipes, onRefresh, isRefreshing, buildTime
     return `${str} personen`;
   };
 
+  const isCook = recipe.format === 'cook' && recipe.cook;
+  const useTable = isCook && Boolean(recipe.table) && view === 'table';
+
+  // Beschrijving boven de tabel: de notities vóór de eerste sectie.
+  const introSection = isCook
+    ? recipe.cook.sections.find(
+        (s) => s.name == null && !s.ingredients.length && !s.steps.length && s.notes.length
+      ) || null
+    : null;
+  // Tips onder de tabel: secties met notities, maaltijdlog buiten houden.
+  const tipSections = isCook
+    ? recipe.cook.sections.filter(
+        (s) => s !== introSection && s.notes.length && !/maaltijdlog/i.test(s.name || '')
+      )
+    : [];
+
   return (
     <div className="recipe-detail open">
       <div className="recipe-detail-content">
@@ -167,7 +202,65 @@ export default function RecipePage({ recipes, onRefresh, isRefreshing, buildTime
           </div>
         </div>
 
-        {recipe.format === 'cook' && recipe.cook ? (
+        {isCook && (
+          <div className="recipe-toolbar">
+            {recipe.table && (
+              <div className="view-switch" role="group" aria-label="Weergave">
+                <button
+                  type="button"
+                  className={useTable ? 'active' : ''}
+                  onClick={() => chooseView('table')}
+                >
+                  <Table2 size={15} /> Tabel
+                </button>
+                <button
+                  type="button"
+                  className={useTable ? '' : 'active'}
+                  onClick={() => chooseView('steps')}
+                >
+                  <ListOrdered size={15} /> Stappen
+                </button>
+              </div>
+            )}
+            {useTable && recipe.cook.cookware.length > 0 && (
+              <p className="kit-chips">
+                <span className="kit-chips-label">
+                  <Utensils size={14} /> Benodigd:
+                </span>{' '}
+                {recipe.cook.cookware.map((cw) => (
+                  <span key={cw.name} className="chip">
+                    {cw.name}
+                  </span>
+                ))}
+              </p>
+            )}
+          </div>
+        )}
+
+        {useTable ? (
+          <div className="recipe-table-view">
+            {introSection && (
+              <div className="cook-description">
+                {introSection.notes.map((note, i) => (
+                  <p key={i}>{note}</p>
+                ))}
+              </div>
+            )}
+            <RecipeTable key={recipe.id} grid={recipe.table} slug={recipe.id} title={recipe.title} />
+            {tipSections.length > 0 && (
+              <div className="table-tips">
+                {tipSections.map((s) => (
+                  <div key={s.name || 'notities'} className="table-tips-group">
+                    <h2 className="cook-section-name">{s.name || 'Notities'}</h2>
+                    {s.notes.map((note, i) => (
+                      <p key={i}>{note}</p>
+                    ))}
+                  </div>
+                ))}
+              </div>
+            )}
+          </div>
+        ) : recipe.format === 'cook' && recipe.cook ? (
           <CookRenderer cook={recipe.cook} />
         ) : (
           <MarkdownRenderer content={recipe.content} />

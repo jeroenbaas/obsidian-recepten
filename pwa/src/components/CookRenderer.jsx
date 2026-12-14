@@ -27,6 +27,14 @@ function StepTokens({ tokens, cook }) {
       const cw = cook.cookware[token.index];
       return cw ? <span key={i} className="cook-cookware-ref">{cw.name}</span> : null;
     }
+    if (token.type === 'ref') {
+      // @&(…) stapverwijzing: lees de naam van het tussenresultaat.
+      return (
+        <span key={i} className="cook-ref-ref" title={`verwijst naar stap ${token.ref}`}>
+          {token.name || 'het voorgaande'}
+        </span>
+      );
+    }
     if (token.type === 'timer') {
       const timer = cook.timers[token.index];
       if (!timer) return null;

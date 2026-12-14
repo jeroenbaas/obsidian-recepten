@@ -3,10 +3,17 @@
 // Supported subset (enough for our vault; kept deliberately simple, a more
 // complete parser may replace this later):
 //   @ingrediënt{hoeveelheid%eenheid -- notitie}   ingredients
+//   @&(3)beslag{} / @&(~1)ui{}                     stap-referenties (cooklang
+//                                                  intermediate preparations;
+//                                                  de tabularweergave bouwt hier
+//                                                  de samenvoegboom op, zie
+//                                                  cook-table.js)
 //   #keukenhulpmiddel{}                            cookware
 //   ~{15%min} / ~weken{2%uur}                      timers
 //   = Sectie =                                     section headers
 //   > notitie                                      notes / comments
+//   >> step: label                                 overschrijft de cel-label van
+//                                                  de volgende stap (tabelweergave)
 //
 // A paragraph consisting only of ingredient declarations (plus punctuation)
 // is treated as an ingredient list entry, not a step.
@@ -53,8 +60,25 @@ function tokenize(text, store, resolveMultiWord) {
 
     const rest = text.slice(i + 1);
 
+    // Stap-referentie: @&(3)beslag{} of @&(~1)ui{} — eerst, want hieronder zou
+    // "&(3)beslag" als gewone ingrediëntnaam door de braces-match lopen.
+    if (ch === '@') {
+      // cooklang-eis: een verwijzing heeft accolades, @&(1)naam{}. De naam is
+      // het luie stuk tussen de haak en de accolade.
+      const ref = rest.match(/^&\((~?\d+)\)([^{}\n]{0,58}?)\{([^{}]*)\}/);
+      if (ref) {
+        flushText();
+        const meta = parseMetaQuantity(ref[3]);
+        tokens.push({ type: 'ref', ref: ref[1], name: ref[2].trim() || null, meta });
+        i += 1 + ref[0].length;
+        continue;
+      }
+    }
+
     // Prefer a braced form: symbol + name (may contain spaces) + {...}
-    const braced = rest.match(/^([^{}@#\n]{0,60}?)\{([^{}]*)\}/);
+    // '~' staat niet in de naam-klasse: anders slikt "#pan ~{10%min}" de
+    // kookwekker in als deel van de hulpmiddelnaam.
+    const braced = rest.match(/^([^{}@#~\n]{0,60}?)\{([^{}]*)\}/);
     if (braced && braced[1].length <= MAX_NAME_LEN && !/[.!?]/.test(braced[1])) {
       const name = braced[1].trim();
       const meta = parseMetaQuantity(braced[2]);
@@ -147,6 +171,7 @@ export function parseCook(source) {
 
   const sections = [];
   let current = { name: null, ingredients: [], steps: [], notes: [] };
+  let pendingLabel = null; // -- van een ">> step:"-regel, geldt voor de volgende stap
 
   const lines = String(source).replace(/\r\n/g, '\n').split('\n');
   let para = [];
@@ -168,7 +193,8 @@ export function parseCook(source) {
         if (ingredients[idx].section == null) ingredients[idx].section = current.name;
       }
     } else {
-      current.steps.push({ number: (stepCounter += 1), tokens: step });
+      current.steps.push({ number: (stepCounter += 1), tokens: step, label: pendingLabel });
+      pendingLabel = null;
     }
   };
 
@@ -183,6 +209,12 @@ export function parseCook(source) {
       flushPara();
       sections.push(current);
       current = { name: section[1].trim(), ingredients: [], steps: [], notes: [] };
+      continue;
+    }
+    const stepLabel = line.match(/^>>\s*step\s*:\s*(.+)$/i);
+    if (stepLabel) {
+      flushPara();
+      pendingLabel = stepLabel[1].trim();
       continue;
     }
     if (/^>+/.test(line)) {
@@ -235,6 +267,7 @@ export function cookToText(cook) {
           .map((t) => {
             if (t.type === 'text') return t.value;
             if (t.type === 'ingredient') return cook.ingredients[t.index]?.name || '';
+            if (t.type === 'ref') return t.name || '';
             if (t.type === 'cookware') return cook.cookware[t.index]?.name || '';
             if (t.type === 'timer') return `${cook.timers[t.index]?.amount || ''}%${cook.timers[t.index]?.unit || ''}`;
             return '';
