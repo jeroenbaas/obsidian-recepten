@@ -39,6 +39,8 @@ const EMOJI_RE = /[\u200d\uFE0F\u2600-\u27BF\u{1F000}-\u{1FAFF}]/gu;
 
 function normalizeAmount(raw) {
   let s = String(raw || '').trim();
+  // Mixed fraction directly after a digit ("1½" -> "1.5"), then standalone ones.
+  s = s.replace(/(\d)\s*([⅛¼⅓½⅔¾⅕⅖])/g, (_, whole, frac) => String(parseFloat(whole) + parseFloat(FRACTIONS[frac])));
   for (const [frac, dec] of Object.entries(FRACTIONS)) s = s.split(frac).join(dec);
   return s;
 }
@@ -174,13 +176,14 @@ function convertFile(filePath) {
       flushPara();
       if (isSeparatorRow(cells)) continue;
       if (!cells.some(Boolean)) continue;
+      const cleanCells = cells.map((c) => cleanInline(c));
       const head = cells.join(' ').toLowerCase();
       if (head.includes('ingrediënt') || head.includes('hoeveelheid')) continue;
       if (head.includes('datum') || head.includes('gelegenheid')) continue;
-      if (mode === 'ing' && cells.length >= 2 && cells[0] && !cells[0].toLowerCase().includes('opmerking')) {
-        emitDeclaration(declaration(cells[0], cells[1], cells[2] || ''));
+      if (mode === 'ing' && cleanCells.length >= 2 && cleanCells[0] && !cleanCells[0].toLowerCase().includes('opmerking')) {
+        emitDeclaration(declaration(cleanCells[0], cleanCells[1], cleanCells[2] || ''));
       } else {
-        out.push(`> ${cells.filter(Boolean).join(' — ')}`, '');
+        out.push(`> ${cleanCells.filter(Boolean).join(' — ')}`, '');
       }
       continue;
     }
@@ -206,6 +209,12 @@ function convertFile(filePath) {
       flushPara();
       if (!stepsHeaderWritten) { out.push('', '= Bereiding =', ''); stepsHeaderWritten = true; }
       out.push(cleanInline(t.replace(/^\d+[.)]\s+/, '')), '');
+      continue;
+    }
+
+    if (mode === 'steps' && /^[-*]\s+/.test(t)) {
+      flushPara(); // every bullet is its own step, never joined into one paragraph
+      out.push(cleanInline(t.replace(/^[-*]\s+/, '')), '');
       continue;
     }
 
