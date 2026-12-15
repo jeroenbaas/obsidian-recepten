@@ -28,11 +28,15 @@ rating: null
 [Stap 1. Ingrediënten worden bij eerste gebruik genoteerd als @naam{aantal%eenheid},
 verdere verwijzingen zijn gewoon @naam. Voor een kookwekker: bak ~{20%min}.]
 
-[Stap 2 (optioneel, voor de tabelweergave). Verwijzig een tussenresultaat van een
-eerdere stap als @&(1)beslag{} of @&(~1)beslag{} — tellen vanaf de bovenkant van het
-recept, of terug vanaf deze stap. Met zulke verwijzingen bouwt de PWA een echte
-samenvoegboom in plaats van de standaard-trap. Een >> step:-regel direct boven een
-stap geeft die cel een eigen label (">> step: 20 min rusten").]
+[Stap 2 (optioneel, voor de tabelweergave). Een pan die apart gaat herkent de
+tabel vanzelf als de stap precies EÉN ingrediënt noemt dat later terugkomt
+("Kook de pasta …" en later "Voeg de pasta toe"). Een subpan met méér
+ingrediënten (marinade, saus) moet je expliciet maken: verwijzig hem als
+@&(1)beslag{} of @&(~1)beslag{} op de plek waar hij terugkeert — getallen
+tellen vanaf de bovenkant van het recept, of met een ~ terug vanaf deze stap.
+Met zulke verwijzingen bouwt de PWA een echte samenvoegboom in plaats van de
+standaard-trap. Een >> step:-regel direct boven een stap geeft die cel een
+eigen label (">> step: 20 min rusten").]
 
 Verwarm de #oven voor op 180 °C.
 

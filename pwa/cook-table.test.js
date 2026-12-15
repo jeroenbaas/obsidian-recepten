@@ -195,6 +195,64 @@ Bak het 10 minuten.
   assert.equal(res.grid.attribution[0], 1);
 });
 
+test('parallelle pan: aparte tak die later terugkeert', () => {
+  const res = buildTable(parseCook(`
+@Aardperen{300%g}
+@Pasta{400%g}
+@Walnoten{50%g}
+
+= Bereiding =
+
+Was de aardperen goed.
+
+Kook de pasta in ruim water gaar.
+
+Fruit de aardperen 10 minuten in boter.
+
+Giet de pasta af en schep door de aardperen.
+
+Bestrooi met de walnoten.
+`));
+  assert.equal(res.ok, true, res.error);
+  const grid = res.grid;
+  const opCells = grid.rows.filter((r) => r.type === 'row').flatMap((r) => r.cells).filter((c) => c.kind === 'op');
+  // "Kook de pasta" beslaát maar één rij: de pasta-pan raakt de hoofdstroom
+  // pas bij "Giet de pasta af".
+  const kook = opCells.find((c) => /kook/i.test(c.text || ''));
+  assert.ok(kook, 'kook-cel bestaat');
+  assert.equal(kook.rowSpan, 1);
+  // De af-giet-cel is een knooppunt: die wel breed.
+  const giet = opCells.find((c) => /giet/i.test(c.text || ''));
+  assert.ok(giet.rowSpan > 1);
+  // De rijen: aardperen boven, pasta apart, walnoten onder.
+  const orden = grid.rows
+    .filter((r) => r.type === 'row')
+    .map((r) => r.cells.find((c) => c.kind === 'ingredient')?.parts?.name);
+  assert.deepEqual(orden, ['Aardperen', 'Pasta', 'Walnoten']);
+});
+
+test('meer-ingredienten pan springt niet: beslag blijft de hoofdlijn', () => {
+  const res = buildTable(parseCook(`
+@Boter{150%g}
+@Suiker{150%g}
+@Eieren{3}
+
+= Bereiding =
+
+Maak een cakebeslag door de boter met de suiker te mixen.
+
+Voeg de eieren één voor één toe terwijl je blijft mixen.
+
+Leg het beslag in de vorm en bestrooi met de amandelen.
+`));
+  assert.equal(res.ok, true, res.error);
+  const rows = res.grid.rows.filter((r) => r.type === 'row');
+  // boter+suiker is één stap met twee bladen: geen sprong, de rootcel
+  // beslaat alle rijen van de trap.
+  const root = rows[0].cells.filter((c) => c.kind === 'op').at(-1);
+  assert.equal(root.rowSpan, res.grid.rowCount);
+});
+
 test('geen stappen of geen ingrediënten → ok:false', () => {
   assert.equal(buildTable(parseCook('> alleen een notitie')).ok, false);
   assert.equal(buildTable(parseCook('Roer goed door.')).ok, false);

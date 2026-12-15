@@ -10,10 +10,15 @@
 // Twee modi:
 //   'tree'  — het recept schrijft cooklang-stapverwijzingen (@&(3)beslag{} of
 //             @&(~1)ui{}); die verwijzingen zijn de randen van de boom.
-//   'chain' — geen (of geen geldige) verwijzingen: de stappen worden als één
-//             keten gelezen. Elk ingrediënt krijgt een rij bij de eerste stap
-//             waarin het genoemd wordt — via een @-token of via naamherkenning
-//             in de prosa. De tabel wordt dan de klassische aflopende trap.
+//   'chain' — geen (of geen geldige) verwijzingen: de stappen vormen de
+//             hoofdlijn en elk ingrediënt krijgt een rij bij de eerste stap
+//             waarin het genoemd wordt — via een @-token of via
+//             naamherkenning in de prosa. Een stap die precies één eigen
+//             ingrediënt later weer noemt ("Kook de pasta … Voeg de pasta
+//             toe") wordt als parallelle pan gedetecteerd: de tak slaat dan
+//             over de hoofdstroom heen naar de her-noeming. Subpannen met
+//             méér ingrediënten (saas, marinade) zijn uit kaal proza niet
+//             betrouwbaar te halen — daarvoor zijn de @&-verwijzingen.
 //
 // Puur (geen fs, geen DOM), draait bij de build in Node en is er direct
 // mee te testen: node --test pwa/cook-table.test.js
@@ -283,7 +288,7 @@ function assignRows(node, leaves) {
 // De cellen: per blad één ingrediëntcel, per operatie één cel met
 // rowspan, en de kolommen die een later instappend ingrediënt overslaat
 // worden samengevoegde lege cellen.
-function layoutCells(root, leaves, cook, attributed) {
+function layoutCells(root, leaves, cook, attributed, contents) {
   const cells = [];
 
   for (const leaf of leaves) {
@@ -305,9 +310,12 @@ function layoutCells(root, leaves, cook, attributed) {
 
   (function walk(node) {
     if (node.kind !== 'op') return;
-    const ingNames = [...(attributed.get(node.stepIndex) || [])].map(
-      (idx) => cook.ingredients[idx]?.name
-    );
+    // Label: eigen bladeren always uit de zin geschrapt (de rij noemt ze al).
+    // Een knooppunt zonder eigen bladeren is een terugkeer-moment — daar is de
+    // naam juist het bewijs wáár de tak instroomt, die houden we.
+    const own = attributed.get(node.stepIndex);
+    const pool = own && own.size ? contents?.get(node.stepIndex) ?? own : own;
+    const ingNames = [...(pool || [])].map((idx) => cook.ingredients[idx]?.name);
     cells.push({
       row: node.row,
       col: node.col,
@@ -399,66 +407,80 @@ export function buildTable(cook) {
   }
   if (!entries.length) return { ok: false, error: 'geen stappen', notes };
 
-  // 2. Ingrediënt → eerste noeming. Eerst de @-tokens in de stappen, daarna
+  // 2. Ingrediënt → noemingen. Eerst de @-tokens in de stappen, daarna
   //    naamherkenning in de prosa (onze bereidingen noemen de ingrediënten
-  //    vaak in gewoon tekst zonder @).
-  const inlineFirst = new Map(); // ingIdx -> stepIdx
+  //    vaak in gewoon tekst zonder @). Van elke grondstof worden ALLE stappen
+  //    onthouden waarin hij genoemd wordt, niet alleen de eerste: een
+  //    herhaling ("Voeg de gekookte pasta toe") verraadt een parallelle pan.
+  const inlineSteps = new Map(); // ingIdx -> [stapIdx, …]
   entries.forEach(({ step }, i) => {
     for (const t of step.tokens) {
-      if (t.type === 'ingredient' && !inlineFirst.has(t.index)) inlineFirst.set(t.index, i);
+      if (t.type !== 'ingredient') continue;
+      if (!inlineSteps.has(t.index)) inlineSteps.set(t.index, []);
+      inlineSteps.get(t.index).push(i);
     }
   });
 
   const proseWords = entries.map((e) => new Set(norm(stepProse(e.step, cook)).split(' ').filter(Boolean)));
 
   const firstMention = new Map(); // ingIdx -> stepIdx | undefined (nooit genoemd)
+  const mentionSteps = new Map(); // ingIdx -> [stapIdx, …] gesorteerd
   cook.ingredients.forEach((ing, ingIdx) => {
-    if (inlineFirst.has(ingIdx)) {
-      firstMention.set(ingIdx, inlineFirst.get(ingIdx));
-      return;
-    }
     const words = nameWords(ing.name);
-    if (!words.length) {
-      firstMention.set(ingIdx, undefined);
-      return;
-    }
+    const proseHits = [];
     let best;
     let bestScore = 0;
-    for (let i = 0; i < entries.length; i++) {
-      const set = proseWords[i];
-      let score = 0;
-      for (const w of words) if (set.has(w)) score += 1;
-      if (score > bestScore) {
-        bestScore = score;
-        best = i;
-      }
-    }
-    // Geen exacte vangst: stam- en meervoudherkenning. "uien" bij "ui",
-    // "eieren" bij "ei", "olijfolie" bij "olie". Nooit willekeurige
-    // substrings: dat gaf "cacaopoeder" op een "de" en "havermout" op "af".
-    if (best === undefined) {
+    if (words.length) {
       for (let i = 0; i < entries.length; i++) {
-        const ws = [...proseWords[i]];
+        const set = proseWords[i];
         let score = 0;
-        for (const w of words) {
-          if (
-            ws.some(
-              (sw) =>
-                stemHit(sw, w) ||
-                stemHit(w, sw) ||
-                (w.length >= 5 && sw.length >= 4 && !STOPWORDS.has(sw) && w.includes(sw))
-            )
-          ) {
-            score += 1;
-          }
-        }
+        for (const w of words) if (set.has(w)) score += 1;
+        if (score > 0) proseHits.push(i);
         if (score > bestScore) {
           bestScore = score;
           best = i;
         }
       }
+      // Geen exacte vangst: stam- en meervoudherkenning. "uien" bij "ui",
+      // "eieren" bij "ei", "olijfolie" bij "olie". Nooit willekeurige
+      // substrings: dat gaf "cacaopoeder" op een "de" en "havermout" op "af".
+      if (best === undefined) {
+        for (let i = 0; i < entries.length; i++) {
+          const ws = [...proseWords[i]];
+          let score = 0;
+          for (const w of words) {
+            if (
+              ws.some(
+                (sw) =>
+                  stemHit(sw, w) ||
+                  stemHit(w, sw) ||
+                  (w.length >= 5 && sw.length >= 4 && !STOPWORDS.has(sw) && w.includes(sw))
+              )
+            ) {
+              score += 1;
+            }
+          }
+          if (score > 0) proseHits.push(i);
+          if (score > bestScore) {
+            bestScore = score;
+            best = i;
+          }
+        }
+      }
     }
-    firstMention.set(ingIdx, best);
+    const inline = inlineSteps.get(ingIdx) || [];
+    if (inline.length) {
+      const all = [...new Set([...inline, ...proseHits])].sort((a, b) => a - b);
+      firstMention.set(ingIdx, all[0]);
+      mentionSteps.set(ingIdx, all);
+      return;
+    }
+    if (best !== undefined) {
+      firstMention.set(ingIdx, best);
+      mentionSteps.set(ingIdx, proseHits);
+    } else {
+      firstMention.set(ingIdx, undefined);
+    }
   });
 
   const attributed = new Map(); // stepIdx -> Set(ingIdx)
@@ -589,14 +611,24 @@ export function buildTable(cook) {
   if (!grid.ok) {
     if (refsOk) notes.push('boom uit verwijzingen niet geldig — terugval op keten');
     mode = 'chain';
-    Object.assign(grid, buildChain(entries, opStepIdxs, attributed));
+    // Eerder genoemde ingredienten die later terugkeren ("Voeg de gekookte
+    // pasta toe") verraden een parallelle pan: die stappen worden knooppunt.
+    const branchOps = new Set(opStepIdxs);
+    mentionSteps.forEach((steps, ingIdx) => {
+      const owner = firstMention.get(ingIdx);
+      if (owner === undefined) return;
+      for (const s of steps) if (s > owner) branchOps.add(s);
+    });
+    Object.assign(grid, buildBranchChain(entries, branchOps, attributed, mentionSteps));
+    if (!grid.ok) Object.assign(grid, buildChain(entries, opStepIdxs, attributed));
   }
   if (!grid.ok) return { ok: false, error: grid.error, notes };
 
   const { root, leaves } = grid;
+  const realOps = grid.opSteps ?? opStepIdxs;
   assignColumns(root);
   assignRows(root, leaves);
-  const cells = layoutCells(root, leaves, cook, attributed);
+  const cells = layoutCells(root, leaves, cook, attributed, grid.contents);
 
   const errors = findTilingErrors(leaves.length, root.col, cells);
   if (errors.length) return { ok: false, error: `rooster dekt zich niet: ${errors[0]}`, notes };
@@ -617,18 +649,28 @@ export function buildTable(cook) {
     pending = [];
   };
 
+  // Rijstart per operatiecel, voor knooppunten zonder eigen ingrediënten.
+  const opRow = new Map();
+  for (const c of cells) {
+    if (c.kind === 'op') {
+      const stepIdx = Number(c.id.slice(1));
+      if (!opRow.has(stepIdx)) opRow.set(stepIdx, c.row);
+    }
+  }
+
   entries.forEach(({ step, section }, i) => {
     if (section && section !== prevSection) {
       pending.push({ kind: 'section', text: section });
       prevSection = section;
     }
-    if (opStepIdxs.has(i)) {
+    if (realOps.has(i)) {
       const own = attributed.get(i);
-      let at = leaves.length;
-      if (own && own.size) {
-        const rows = [...own].map((idx) => rowOfIngredient.get(idx)).filter((r) => r !== undefined);
-        if (rows.length) at = Math.min(...rows);
-      }
+      const ownRows = own && own.size
+        ? [...own].map((idx) => rowOfIngredient.get(idx)).filter((r) => r !== undefined)
+        : [];
+      // Eigen rijen: de prep-rij schuift vóór de eerste davon. Knooppunt zonder
+      // eigen rijen (alleen her-noeming): vóór de cel zelf.
+      const at = ownRows.length ? Math.min(...ownRows) : opRow.get(i) ?? leaves.length;
       flushPending(at);
     } else {
       const text = stepLabel(step, cook, [], { asCell: false });
@@ -736,24 +778,123 @@ function buildTree(entries, opStepIdxs, attributed, refs) {
   if (roots.length !== 1) {
     return { ok: false, error: `${roots.length} eindstappen in plaats van één — voeg @&(…) verwijzingen toe` };
   }
-  return { ok: true, root: roots[0], leaves: [] };
+  return { ok: true, root: roots[0], leaves: [], opSteps: opStepIdxs };
 }
 
 // --- modus B: de keten, elke stap bouwt voort op de vorige -------------------
 
-function buildChain(entries, opStepIdxs, attributed) {
-  let prev = null;
-  let root = null;
-  for (const i of [...opStepIdxs].sort((a, b) => a - b)) {
+// --- modus B: de keten, met parallelle pannen als takken ---------------------
+
+/*
+ * Twee soorten stappen, afgeleid uit de noemingen:
+ *
+ *   BRANCHKOP — een stap met precies één eigen ingrediënt dat LATER opnieuw
+ *   wordt genoemd ("Kook de pasta", "Rooster de hazelnoten", "Week de dadels").
+ *   Dat is een pan die apart gaar; de tak springt naar de her-noeming en laat
+ *   de stappen ertussen — de hoofdstroom — aan zijn eigen gang.
+ *
+ *   HOOFDSLIP — al de rest. De hoofdlijn kett van hoofdslip naar hoofdslip;
+ *   branchkoppen worden daarin overgeslagen (die bakken in hun eigen pan),
+ *   her-noemstappen (knooppunten zonder eigen grondstof) zijn gewoon
+ *   hoofdvaart: dáár komt een tak terug en wandert de pan verder.
+ *
+ * Waarom alleen single-ingredient stappen als branchkop tellen: een stap met
+ * méér ingrediënten is vrijwel altijd de pan zelf die doorgaat, en Nederlandse
+ * bereidingen vervolgen die pronominaal ("spatel het erdoor", "blijft mixen")
+ * zonder iets te noemen. Die als parallel lezen gaf een rabarbertaart waarvan
+ * het beslag "versprong". Een schrijver die wél een meer-ingredienten-pan
+ * aside zet, schrijft @&(…)-verwijzingen — dan bouwt buildTree de boom uit de
+ * tekst, zonder raden. Een tak die nooit meer terugkomt, ketent als gewone
+ * traptrede mee.
+ */
+function buildBranchChain(entries, opSteps, attributed, mentionSteps) {
+  const ops = [...opSteps].sort((a, b) => a - b);
+  if (ops.length < 2) return { ok: false, error: 'te weinig handelingen om te vertakken' };
+
+  const contents = new Map(ops.map((i) => [i, new Set(attributed.get(i) || [])]));
+
+  const isBranch = new Map();
+  const jumpTo = new Map();
+  for (const a of ops) {
+    const own = attributed.get(a);
+    if (!own || own.size !== 1) {
+      isBranch.set(a, false);
+      continue;
+    }
+    const [ingIdx] = own;
+    let m;
+    for (const s of mentionSteps.get(ingIdx) || []) {
+      if (s <= a) continue;
+      if (m === undefined || s < m) m = s;
+    }
+    const cand = m === undefined ? undefined : ops.find((o) => o > a && o >= m);
+    if (cand === undefined) {
+      isBranch.set(a, false); // keert nooit meer terug: gewone traptrede
+    } else {
+      isBranch.set(a, true);
+      jumpTo.set(a, cand);
+    }
+  }
+
+  const mainOps = ops.filter((i) => !isBranch.get(i));
+  const dest = new Map();
+  for (let k = 0; k < mainOps.length; k++) dest.set(mainOps[k], mainOps[k + 1] ?? null);
+  for (const a of ops) if (isBranch.get(a)) dest.set(a, jumpTo.get(a));
+
+  const inflow = new Map(ops.map((i) => [i, 0]));
+  for (const a of ops) {
+    const d = dest.get(a);
+    if (d === null || d === undefined) continue;
+    for (const ing of contents.get(a)) contents.get(d).add(ing);
+    inflow.set(d, inflow.get(d) + 1);
+  }
+
+  // Knooppunten zonder eigen inbreng én zonder inkomende draad zijn schijncellen.
+  const kept = ops.filter((i) => (attributed.get(i)?.size || 0) > 0 || inflow.get(i) > 0);
+  const nodes = new Map();
+  for (const i of kept) {
     const node = makeOp(i);
     node.__step = entries[i].step;
+    nodes.set(i, node);
+  }
+  for (const a of kept) {
+    let d = dest.get(a);
+    while (d !== null && d !== undefined && !nodes.has(d)) d = dest.get(d) ?? null;
+    if (d === null || d === undefined || !nodes.has(d)) continue;
+    const child = nodes.get(a);
+    const parent = nodes.get(d);
+    if (parent === child) continue;
+    child.parent = parent;
+    parent.children.push(child);
+  }
+  for (const i of kept) {
+    for (const ingIdx of attributed.get(i) || []) nodes.get(i).children.push(makeLeaf(ingIdx));
+  }
+  const roots = kept.filter((i) => !nodes.get(i).parent);
+  if (roots.length !== 1) return { ok: false, error: `vertakte keten eindigt in ${roots.length} wortels` };
+
+  const keptContents = new Map();
+  for (const i of kept) keptContents.set(i, contents.get(i));
+  return { ok: true, root: nodes.get(roots[0]), leaves: [], contents: keptContents, opSteps: new Set(kept) };
+}
+
+function buildChain(entries, opStepIdxs, attributed) {
+  const stepIdxs = [...opStepIdxs].sort((a, b) => a - b);
+  let prev = null;
+  let root = null;
+  const contents = new Map();
+  for (const i of stepIdxs) {
+    const node = makeOp(i);
+    node.__step = entries[i].step;
+    contents.set(i, new Set(attributed.get(i) || []));
     if (prev) {
       prev.parent = node;
       node.children.push(prev);
+      for (const ing of contents.get(prev.stepIndex)) contents.get(i).add(ing);
     }
     for (const ingIdx of attributed.get(i) || []) node.children.push(makeLeaf(ingIdx));
     prev = node;
     root = node;
   }
-  return { ok: true, root, leaves: [] };
+  return { ok: true, root, leaves: [], contents, opSteps: new Set(stepIdxs) };
 }
