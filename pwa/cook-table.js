@@ -185,6 +185,7 @@ function ingredientlessText(step, cook, namesToRemove) {
     if (t.type === 'text') text += t.value;
     else if (t.type === 'cookware') text += ` ${cook.cookware[t.index]?.name || ''} `;
     else if (t.type === 'timer') text += ` ${timerText(cook.timers[t.index])} `;
+    else if (t.type === 'ref') text += ` ${t.name || ''} `;
     // ingrediënten en verwijzingen zijn de randen van de boom, niet de celtekst
   }
   for (const name of namesToRemove) {
@@ -619,7 +620,7 @@ export function buildTable(cook) {
       if (owner === undefined) return;
       for (const s of steps) if (s > owner) branchOps.add(s);
     });
-    Object.assign(grid, buildBranchChain(entries, branchOps, attributed, mentionSteps));
+    Object.assign(grid, buildBranchChain(entries, branchOps, attributed, mentionSteps, refs));
     if (!grid.ok) Object.assign(grid, buildChain(entries, opStepIdxs, attributed));
   }
   if (!grid.ok) return { ok: false, error: grid.error, notes };
@@ -807,16 +808,37 @@ function buildTree(entries, opStepIdxs, attributed, refs) {
  * tekst, zonder raden. Een tak die nooit meer terugkomt, ketent als gewone
  * traptrede mee.
  */
-function buildBranchChain(entries, opSteps, attributed, mentionSteps) {
+function buildBranchChain(entries, opSteps, attributed, mentionSteps, refs = []) {
   const ops = [...opSteps].sort((a, b) => a - b);
   if (ops.length < 2) return { ok: false, error: 'te weinig handelingen om te vertakken' };
 
   const contents = new Map(ops.map((i) => [i, new Set(attributed.get(i) || [])]));
 
+  // Een geschreven verwijzing is de verklaring van de auteur: deze pan gaat
+  // apart en keert bij de verwijzende stap terug. Eén @&()-hint in een otherwise
+  // kale tekst maakt dus al een tak; tree-modus is alleen voor recepten die
+  // véél meer randen expliciet schrijven.
+  const hint = new Map(); // opIdx -> vroegste terugkeer-stap
+  refs.forEach((targets, t) => {
+    for (const g of targets) {
+      if (!opSteps.has(g) || t <= g) continue;
+      if (!hint.has(g) || t < hint.get(g)) hint.set(g, t);
+    }
+  });
+
   const isBranch = new Map();
   const jumpTo = new Map();
   for (const a of ops) {
     const own = attributed.get(a);
+    const hinted = hint.get(a);
+    if (hinted !== undefined) {
+      const cand = ops.find((o) => o > a && o >= hinted);
+      if (cand !== undefined) {
+        isBranch.set(a, true);
+        jumpTo.set(a, cand);
+        continue;
+      }
+    }
     if (!own || own.size !== 1) {
       isBranch.set(a, false);
       continue;

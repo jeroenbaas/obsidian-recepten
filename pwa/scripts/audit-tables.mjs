@@ -15,7 +15,7 @@ import path from 'path';
 import { fileURLToPath } from 'url';
 import matter from 'gray-matter';
 import { parseCook } from '../cook-parser.js';
-import { buildTable } from '../cook-table.js';
+import { buildTable, resolveRef } from '../cook-table.js';
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const RECEPTEN = path.resolve(__dirname, '../../Recepten');
@@ -57,6 +57,13 @@ for (const file of files) {
   const unmatched = res.notes.filter((n) => n.includes('niet genoemd'));
   if (unmatched.length) problems++;
 
+  // Zijpan-detectie: een benoemde declaratiesectie die in één stap wordt
+  // gemaakt en later met eigen naam terugkeert, is een pan die apart ging —
+  // maar de builder raadt dat nooit uit kale tekst (meerdere ingredienten).
+  // De audit wijst de schrijver op de ene verwijzing die het recht zet.
+  const subpans = res.grid.mode === 'tree' ? [] : findSubpans(cook, attrib);
+  if (subpans.length) problems++;
+
   // Inversie: ingrediënt A staat vóór B in dezelfde sectie, maar wordt later
   // gebruikt dan B (alleen tellen als beide een atributie hebben).
   const bySection = new Map();
@@ -75,17 +82,75 @@ for (const file of files) {
     }
   });
 
-  if (unmatched.length || inversions.length) {
+  if (unmatched.length || inversions.length || subpans.length) {
     console.log(`\n${rel}`);
     for (const n of unmatched) console.log(`  los:  ${n}`);
     for (const v of inversions.slice(0, 6)) console.log(`  volgorde: ${v}`);
     if (inversions.length > 6) console.log(`  ... en ${inversions.length - 6} inversies meer`);
+    for (const sp of subpans) console.log(`  zijpan: ${sp}`);
     if (fix && inversions.length) rewriteOrder(file, raw, cook, attrib);
   }
 }
 
 if (fix) console.log('\n(herordenen staat aan)');
 console.log(`\n${files.length} bestanden, ${problems} met een punt.`);
+
+// --- zijpan-detectie ---------------------------------------------------------
+
+function findSubpans(cook, attrib) {
+  const norm = (x) =>
+    String(x || '')
+      .toLowerCase()
+      .normalize('NFD')
+      .replace(/[\u0300-\u036f]/g, '')
+      .replace(/[^a-z0-9]+/g, ' ')
+      .trim();
+  const steps = [];
+  const stepRefs = []; // per stap: de oplosbare verwijzing-doelen
+  for (const s of cook.sections) {
+    for (const st of s.steps || []) {
+      const i = steps.length;
+      steps.push(
+        norm(
+          st.tokens
+            .map((t) => (t.type === 'text' ? t.value : t.type === 'ingredient' ? cook.ingredients[t.index]?.name : t.type === 'ref' ? t.name : ''))
+            .join(' ')
+        )
+      );
+      stepRefs.push(
+        st.tokens.filter((t) => t.type === 'ref').map((t) => resolveRef(t.ref, i)).filter((x) => x !== null)
+      );
+    }
+  }
+  const out = [];
+  for (const s of cook.sections) {
+    if (!s.name || (s.steps || []).length) continue; // alleen zuivere declaratielijsten
+    const memberIdx = cook.ingredients
+      .map((ing, i) => [ing, i])
+      .filter(([ing]) => ing.section === s.name)
+      .map(([, i]) => i);
+    if (memberIdx.length < 2) continue; // single-ingredient panden raden we zelf
+    const homes = new Set(memberIdx.map((i) => attrib[i]).filter((x) => x !== null && x !== undefined));
+    if (homes.size !== 1) continue; // verdeeld: de tabel volgt ze al apart
+    const making = [...homes][0];
+    const words = norm(s.name).split(' ').filter((w) => w.length >= 3);
+    if (!words.length) continue;
+    for (let r = making + 1; r < steps.length; r++) {
+      if (!words.every((w) => steps[r].includes(w))) continue;
+      if (stepRefs[r].includes(making)) break; // de schrijver heeft de tak al gezet
+      const echteTussen = attrib.some((a) => a > making && a < r);
+      if (echteTussen) {
+        const refName = s.name.toLowerCase().replace(/[{}@#~]/g, '').trim();
+        out.push(
+          `sectie "${s.name}" wordt in stap ${making + 1} gemaakt en keert in stap ${r + 1} terug — ` +
+            `zet op stap ${r + 1} de verwijzing \`@&(${making + 1})${refName}{}\` zodat de pan een eigen tak wordt`
+        );
+      }
+      break;
+    }
+  }
+  return out;
+}
 
 // --- herordenen --------------------------------------------------------------
 

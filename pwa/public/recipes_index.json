@@ -8606,7 +8606,22 @@
               "tokens": [
                 {
                   "type": "text",
-                  "value": "Bekleed de springvorm (26 cm) met deeg, vul met het appelmengsel."
+                  "value": "Bekleed de springvorm (26 cm) met "
+                },
+                {
+                  "type": "ref",
+                  "ref": "1",
+                  "name": "deeg",
+                  "meta": {
+                    "amount": null,
+                    "unit": null,
+                    "note": null,
+                    "value": null
+                  }
+                },
+                {
+                  "type": "text",
+                  "value": ", vul met het appelmengsel."
                 }
               ],
               "label": null
@@ -8664,7 +8679,7 @@
       "Rozijnen of krenten",
       "Custardpoeder"
     ],
-    "content": "Bloem\nBoter of margarine\nSuiker\nVanillesuiker\nEi\nAppels\nKaneel\nRozijnen of krenten\nCustardpoeder\nDe klassieker! Met custardpoeder in de vulling, dat maakt 'm extra romig.\nDeeg\nVulling\nBereiding\nBereid het deeg met bloem, boter, suiker, vanillesuiker en ei.\nSchil en snijd de appels, meng met kaneel, rozijnen/krenten en custardpoeder.\nBekleed de springvorm (26 cm) met deeg, vul met het appelmengsel.\nDek af met de rest van het deeg (strips of geheel).\nBak op 175°C (boven- en onderwarmte) in 60-70 minuten goudbruin.\nTips & Variaties\nHet custardpoeder bindt het vocht van de appels, waardoor de vulling romiger wordt\nDe volgende dag smaakt de taart vaak nog lekkerder\nMaaltijdlog\nToegevoegd: 2026-02-08 Notities: Boven- en onderwarmte (geen hetelucht)",
+    "content": "Bloem\nBoter of margarine\nSuiker\nVanillesuiker\nEi\nAppels\nKaneel\nRozijnen of krenten\nCustardpoeder\nDe klassieker! Met custardpoeder in de vulling, dat maakt 'm extra romig.\nDeeg\nVulling\nBereiding\nBereid het deeg met bloem, boter, suiker, vanillesuiker en ei.\nSchil en snijd de appels, meng met kaneel, rozijnen/krenten en custardpoeder.\nBekleed de springvorm (26 cm) met  deeg , vul met het appelmengsel.\nDek af met de rest van het deeg (strips of geheel).\nBak op 175°C (boven- en onderwarmte) in 60-70 minuten goudbruin.\nTips & Variaties\nHet custardpoeder bindt het vocht van de appels, waardoor de vulling romiger wordt\nDe volgende dag smaakt de taart vaak nog lekkerder\nMaaltijdlog\nToegevoegd: 2026-02-08 Notities: Boven- en onderwarmte (geen hetelucht)",
     "table": {
       "mode": "chain",
       "colCount": 3,
@@ -8710,8 +8725,8 @@
               "rowSpan": 9,
               "colSpan": 1,
               "kind": "op",
-              "id": "s1",
-              "text": "Schil en snijd meng met rozijnen/krenten"
+              "id": "s2",
+              "text": "Bekleed de springvorm (26 cm) met deeg vul met het appelmengsel"
             }
           ]
         },
@@ -8808,9 +8823,9 @@
               "col": 2,
               "rowSpan": 4,
               "colSpan": 1,
-              "kind": "blank",
-              "id": "b5-2",
-              "text": ""
+              "kind": "op",
+              "id": "s1",
+              "text": "Schil en snijd meng met rozijnen/krenten"
             }
           ]
         },
@@ -8873,7 +8888,7 @@
           "prep": {
             "at": 9,
             "kind": "prep",
-            "text": "Bekleed de springvorm (26 cm) met deeg vul met het appelmengsel",
+            "text": "Dek af met de rest van het deeg (strips of geheel)",
             "id": "x1"
           }
         },
@@ -8882,17 +8897,8 @@
           "prep": {
             "at": 9,
             "kind": "prep",
-            "text": "Dek af met de rest van het deeg (strips of geheel)",
-            "id": "x2"
-          }
-        },
-        {
-          "type": "prep",
-          "prep": {
-            "at": 9,
-            "kind": "prep",
             "text": "Bak op 175°C (boven- en onderwarmte) in 60-70 minuten goudbruin",
-            "id": "x3"
+            "id": "x2"
           }
         }
       ],
@@ -29608,7 +29614,22 @@
               "tokens": [
                 {
                   "type": "text",
-                  "value": "Voeg de gekookte rijst en de tofu toe aan de groente."
+                  "value": "Voeg de gekookte rijst en "
+                },
+                {
+                  "type": "ref",
+                  "ref": "3",
+                  "name": "tofu",
+                  "meta": {
+                    "amount": null,
+                    "unit": null,
+                    "note": null,
+                    "value": null
+                  }
+                },
+                {
+                  "type": "text",
+                  "value": " toe aan de groente."
                 }
               ],
               "label": null
@@ -29653,11 +29674,11 @@
       "Champignons",
       "Broccoli"
     ],
-    "content": "Knoflook\nRode peper\nSojasaus\nKokosbloesemsuiker\nCurrypasta\nGemberwortel\nSesamolie\nTofu\nRijst\nUien\nRode ui\nRode paprika\nGroene paprika\nChampignons\nBroccoli\nEen heerlijke en voedzame vegan variant op de bekende nasi goreng. Met gekruide tofu, saté door een kruidige dressing en extra veel groente. Je gasten zullen niet doorhebben dat ze vegan eten!\nSaus\nTofu\nNasi goreng\nBereiding\nPel de knoflook. Doe de knoflook samen met de andere ingrediënten voor de saus in een keukenmachine of blender en mix.\nTofu\nVerwarm je oven voor tot 220°C en bekleed een bakplaat met bakpapier.\nPers de gember en roer het gembersap door de sesamolie. Marineer de tofu hiermee en bak in de oven.\nNasi goreng\nKook de rijst volgens de aanwijzingen op de verpakking.\nSnijd de uien, paprika's, champignons en broccoli in stukken.\nRoerbak de groente in een wok of grote pan.\nVoeg de gekookte rijst en de tofu toe aan de groente.\nGiet de saus erover en roer goed door.\nMaaltijdlog\nToegevoegd: 2026-02-09",
+    "content": "Knoflook\nRode peper\nSojasaus\nKokosbloesemsuiker\nCurrypasta\nGemberwortel\nSesamolie\nTofu\nRijst\nUien\nRode ui\nRode paprika\nGroene paprika\nChampignons\nBroccoli\nEen heerlijke en voedzame vegan variant op de bekende nasi goreng. Met gekruide tofu, saté door een kruidige dressing en extra veel groente. Je gasten zullen niet doorhebben dat ze vegan eten!\nSaus\nTofu\nNasi goreng\nBereiding\nPel de knoflook. Doe de knoflook samen met de andere ingrediënten voor de saus in een keukenmachine of blender en mix.\nTofu\nVerwarm je oven voor tot 220°C en bekleed een bakplaat met bakpapier.\nPers de gember en roer het gembersap door de sesamolie. Marineer de tofu hiermee en bak in de oven.\nNasi goreng\nKook de rijst volgens de aanwijzingen op de verpakking.\nSnijd de uien, paprika's, champignons en broccoli in stukken.\nRoerbak de groente in een wok of grote pan.\nVoeg de gekookte rijst en  tofu  toe aan de groente.\nGiet de saus erover en roer goed door.\nMaaltijdlog\nToegevoegd: 2026-02-09",
     "table": {
       "mode": "chain",
-      "colCount": 6,
-      "rowCount": 15,
+      "colCount": 5,
+      "rowCount": 12,
       "rows": [
         {
           "type": "prep",
@@ -29696,7 +29717,7 @@
             {
               "row": 0,
               "col": 2,
-              "rowSpan": 5,
+              "rowSpan": 2,
               "colSpan": 1,
               "kind": "op",
               "id": "s0",
@@ -29705,38 +29726,29 @@
             {
               "row": 0,
               "col": 3,
-              "rowSpan": 5,
+              "rowSpan": 8,
               "colSpan": 1,
               "kind": "op",
-              "id": "s2",
-              "text": "Pers de gember en roer het gembersap door . Marineer hiermee en bak in…"
+              "id": "s4",
+              "text": "Snijd paprika's in stukken"
             },
             {
               "row": 0,
               "col": 4,
-              "rowSpan": 5,
+              "rowSpan": 8,
               "colSpan": 1,
               "kind": "op",
-              "id": "s4",
-              "text": ""
+              "id": "s6",
+              "text": "Voeg de gekookte rijst en tofu aan de groente"
             },
             {
               "row": 0,
               "col": 5,
-              "rowSpan": 5,
-              "colSpan": 1,
-              "kind": "op",
-              "id": "s6",
-              "text": ""
-            },
-            {
-              "row": 0,
-              "col": 6,
-              "rowSpan": 5,
+              "rowSpan": 8,
               "colSpan": 1,
               "kind": "op",
               "id": "s7",
-              "text": ""
+              "text": "Giet de saus erover en roer goed"
             }
           ]
         },
@@ -29769,10 +29781,19 @@
               "kind": "ingredient",
               "id": "i2",
               "parts": {
-                "quantity": "1 stuk",
+                "quantity": "3 stuks",
                 "note": null,
-                "name": "Rode peper"
+                "name": "Uien"
               }
+            },
+            {
+              "row": 2,
+              "col": 2,
+              "rowSpan": 6,
+              "colSpan": 1,
+              "kind": "blank",
+              "id": "b2-2",
+              "text": ""
             }
           ]
         },
@@ -29787,9 +29808,9 @@
               "kind": "ingredient",
               "id": "i3",
               "parts": {
-                "quantity": "2 el",
+                "quantity": "50 gr",
                 "note": null,
-                "name": "Kokosbloesemsuiker"
+                "name": "Rode ui"
               }
             }
           ]
@@ -29805,30 +29826,12 @@
               "kind": "ingredient",
               "id": "i4",
               "parts": {
-                "quantity": "0.5 tl",
+                "quantity": "1 stuk",
                 "note": null,
-                "name": "Currypasta"
+                "name": "Rode paprika"
               }
             }
           ]
-        },
-        {
-          "type": "prep",
-          "prep": {
-            "at": 5,
-            "kind": "section",
-            "text": "Tofu",
-            "id": "x1"
-          }
-        },
-        {
-          "type": "prep",
-          "prep": {
-            "at": 5,
-            "kind": "prep",
-            "text": "Verwarm je oven tot 220°C en bekleed een bakplaat met bakpapier",
-            "id": "x2"
-          }
         },
         {
           "type": "row",
@@ -29841,55 +29844,10 @@
               "kind": "ingredient",
               "id": "i5",
               "parts": {
-                "quantity": "2x2 cm",
+                "quantity": "1 stuk",
                 "note": null,
-                "name": "Gemberwortel"
+                "name": "Groene paprika"
               }
-            },
-            {
-              "row": 5,
-              "col": 2,
-              "rowSpan": 3,
-              "colSpan": 1,
-              "kind": "blank",
-              "id": "b5-2",
-              "text": ""
-            },
-            {
-              "row": 5,
-              "col": 3,
-              "rowSpan": 3,
-              "colSpan": 1,
-              "kind": "op",
-              "id": "s2",
-              "text": ""
-            },
-            {
-              "row": 5,
-              "col": 4,
-              "rowSpan": 9,
-              "colSpan": 1,
-              "kind": "op",
-              "id": "s4",
-              "text": "Snijd paprika's in stukken"
-            },
-            {
-              "row": 5,
-              "col": 5,
-              "rowSpan": 9,
-              "colSpan": 1,
-              "kind": "op",
-              "id": "s6",
-              "text": "Voeg de gekookte rijst en de tofu aan de groente"
-            },
-            {
-              "row": 5,
-              "col": 6,
-              "rowSpan": 9,
-              "colSpan": 1,
-              "kind": "op",
-              "id": "s7",
-              "text": "Giet de saus erover en roer goed"
             }
           ]
         },
@@ -29904,9 +29862,9 @@
               "kind": "ingredient",
               "id": "i6",
               "parts": {
-                "quantity": "1 tl",
+                "quantity": "100 gr",
                 "note": null,
-                "name": "Sesamolie"
+                "name": "Champignons"
               }
             }
           ]
@@ -29922,12 +29880,30 @@
               "kind": "ingredient",
               "id": "i7",
               "parts": {
-                "quantity": "400 gr",
+                "quantity": "100 gr",
                 "note": null,
-                "name": "Tofu"
+                "name": "Broccoli"
               }
             }
           ]
+        },
+        {
+          "type": "prep",
+          "prep": {
+            "at": 8,
+            "kind": "section",
+            "text": "Tofu",
+            "id": "x1"
+          }
+        },
+        {
+          "type": "prep",
+          "prep": {
+            "at": 8,
+            "kind": "prep",
+            "text": "Verwarm je oven tot 220°C en bekleed een bakplaat met bakpapier",
+            "id": "x2"
+          }
         },
         {
           "type": "row",
@@ -29940,18 +29916,45 @@
               "kind": "ingredient",
               "id": "i8",
               "parts": {
-                "quantity": "3 stuks",
+                "quantity": "2x2 cm",
                 "note": null,
-                "name": "Uien"
+                "name": "Gemberwortel"
               }
             },
             {
               "row": 8,
               "col": 2,
-              "rowSpan": 6,
-              "colSpan": 2,
+              "rowSpan": 3,
+              "colSpan": 1,
+              "kind": "op",
+              "id": "s2",
+              "text": "Pers de gember en roer het gembersap door . Marineer hiermee en bak in…"
+            },
+            {
+              "row": 8,
+              "col": 3,
+              "rowSpan": 3,
+              "colSpan": 1,
               "kind": "blank",
-              "id": "b8-2",
+              "id": "b8-3",
+              "text": ""
+            },
+            {
+              "row": 8,
+              "col": 4,
+              "rowSpan": 3,
+              "colSpan": 1,
+              "kind": "op",
+              "id": "s6",
+              "text": ""
+            },
+            {
+              "row": 8,
+              "col": 5,
+              "rowSpan": 3,
+              "colSpan": 1,
+              "kind": "op",
+              "id": "s7",
               "text": ""
             }
           ]
@@ -29967,9 +29970,9 @@
               "kind": "ingredient",
               "id": "i9",
               "parts": {
-                "quantity": "50 gr",
+                "quantity": "1 tl",
                 "note": null,
-                "name": "Rode ui"
+                "name": "Sesamolie"
               }
             }
           ]
@@ -29985,12 +29988,21 @@
               "kind": "ingredient",
               "id": "i10",
               "parts": {
-                "quantity": "1 stuk",
+                "quantity": "400 gr",
                 "note": null,
-                "name": "Rode paprika"
+                "name": "Tofu"
               }
             }
           ]
+        },
+        {
+          "type": "prep",
+          "prep": {
+            "at": 11,
+            "kind": "section",
+            "text": "Nasi goreng",
+            "id": "x3"
+          }
         },
         {
           "type": "row",
@@ -30003,76 +30015,13 @@
               "kind": "ingredient",
               "id": "i11",
               "parts": {
-                "quantity": "1 stuk",
-                "note": null,
-                "name": "Groene paprika"
-              }
-            }
-          ]
-        },
-        {
-          "type": "row",
-          "cells": [
-            {
-              "row": 12,
-              "col": 1,
-              "rowSpan": 1,
-              "colSpan": 1,
-              "kind": "ingredient",
-              "id": "i12",
-              "parts": {
-                "quantity": "100 gr",
-                "note": null,
-                "name": "Champignons"
-              }
-            }
-          ]
-        },
-        {
-          "type": "row",
-          "cells": [
-            {
-              "row": 13,
-              "col": 1,
-              "rowSpan": 1,
-              "colSpan": 1,
-              "kind": "ingredient",
-              "id": "i13",
-              "parts": {
-                "quantity": "100 gr",
-                "note": null,
-                "name": "Broccoli"
-              }
-            }
-          ]
-        },
-        {
-          "type": "prep",
-          "prep": {
-            "at": 14,
-            "kind": "section",
-            "text": "Nasi goreng",
-            "id": "x3"
-          }
-        },
-        {
-          "type": "row",
-          "cells": [
-            {
-              "row": 14,
-              "col": 1,
-              "rowSpan": 1,
-              "colSpan": 1,
-              "kind": "ingredient",
-              "id": "i14",
-              "parts": {
                 "quantity": "150 gr",
                 "note": null,
                 "name": "Rijst"
               }
             },
             {
-              "row": 14,
+              "row": 11,
               "col": 2,
               "rowSpan": 1,
               "colSpan": 1,
@@ -30081,16 +30030,17 @@
               "text": "Kook volgens de aanwijzingen op de verpakking"
             },
             {
-              "row": 14,
+              "row": 11,
               "col": 3,
               "rowSpan": 1,
-              "colSpan": 2,
+              "colSpan": 1,
               "kind": "blank",
-              "id": "b14-3"
+              "id": "b8-3",
+              "text": ""
             },
             {
-              "row": 14,
-              "col": 5,
+              "row": 11,
+              "col": 4,
               "rowSpan": 1,
               "colSpan": 1,
               "kind": "op",
@@ -30098,8 +30048,8 @@
               "text": ""
             },
             {
-              "row": 14,
-              "col": 6,
+              "row": 11,
+              "col": 5,
               "rowSpan": 1,
               "colSpan": 1,
               "kind": "op",
@@ -30111,10 +30061,10 @@
       ],
       "attribution": [
         0,
+        null,
         0,
-        0,
-        0,
-        0,
+        null,
+        null,
         2,
         2,
         2,
@@ -30406,7 +30356,22 @@
               "tokens": [
                 {
                   "type": "text",
-                  "value": "Voeg de gekookte rijst en tofu toe samen met de saus en bak nog even mee."
+                  "value": "Voeg de gekookte rijst en "
+                },
+                {
+                  "type": "ref",
+                  "ref": "3",
+                  "name": "tofu",
+                  "meta": {
+                    "amount": null,
+                    "unit": null,
+                    "note": null,
+                    "value": null
+                  }
+                },
+                {
+                  "type": "text",
+                  "value": " toe samen met de saus en bak nog even mee."
                 }
               ],
               "label": null
@@ -30450,11 +30415,11 @@
       "Champignons",
       "Broccoli"
     ],
-    "content": "Knoflook\nRode peper\nSojasaus\nKokosbloesemsuiker\nCurrypasta\nGemberwortel\nSesamolie\nTofu\nRijst\nUien\nRode ui\nRode paprika\nGroene paprika\nChampignons\nBroccoli\nEen heerlijke en voedzame vegan variant op de bekende nasi goreng. Met gekruide tofu, extra veel groente en een kruidige saus.\nSaus\nTofu\nNasi goreng\nBereiding\nPel de knoflook. Doe de knoflook samen met de andere ingrediënten voor de saus in een keukenmachine of blender en mix tot een gladde saus.\nTofu\nVerwarm de oven voor tot 220°C en bekleed een bakplaat met bakpapier.\nPers de gember en roer het gembersap door de sesamolie. Marineer de tofu hiermee en bak in de oven.\nNasi goreng\nKook de rijst volgens de aanwijzingen op de verpakking.\nSnijd de ui, paprika's en champignons in stukken en de broccoli in roosjes.\nRoerbak alle groenten in een wok of grote pan.\nVoeg de gekookte rijst en tofu toe samen met de saus en bak nog even mee.\nTips & Variaties\nServeer met satésaus voor een traditionele touch\nLekker met gebakken uitjes als garnering\nMaaltijdlog\nToegevoegd: 2026-02-09",
+    "content": "Knoflook\nRode peper\nSojasaus\nKokosbloesemsuiker\nCurrypasta\nGemberwortel\nSesamolie\nTofu\nRijst\nUien\nRode ui\nRode paprika\nGroene paprika\nChampignons\nBroccoli\nEen heerlijke en voedzame vegan variant op de bekende nasi goreng. Met gekruide tofu, extra veel groente en een kruidige saus.\nSaus\nTofu\nNasi goreng\nBereiding\nPel de knoflook. Doe de knoflook samen met de andere ingrediënten voor de saus in een keukenmachine of blender en mix tot een gladde saus.\nTofu\nVerwarm de oven voor tot 220°C en bekleed een bakplaat met bakpapier.\nPers de gember en roer het gembersap door de sesamolie. Marineer de tofu hiermee en bak in de oven.\nNasi goreng\nKook de rijst volgens de aanwijzingen op de verpakking.\nSnijd de ui, paprika's en champignons in stukken en de broccoli in roosjes.\nRoerbak alle groenten in een wok of grote pan.\nVoeg de gekookte rijst en  tofu  toe samen met de saus en bak nog even mee.\nTips & Variaties\nServeer met satésaus voor een traditionele touch\nLekker met gebakken uitjes als garnering\nMaaltijdlog\nToegevoegd: 2026-02-09",
     "table": {
       "mode": "chain",
-      "colCount": 5,
-      "rowCount": 15,
+      "colCount": 4,
+      "rowCount": 12,
       "rows": [
         {
           "type": "prep",
@@ -30493,7 +30458,7 @@
             {
               "row": 0,
               "col": 2,
-              "rowSpan": 5,
+              "rowSpan": 2,
               "colSpan": 1,
               "kind": "op",
               "id": "s0",
@@ -30502,29 +30467,20 @@
             {
               "row": 0,
               "col": 3,
-              "rowSpan": 5,
+              "rowSpan": 8,
               "colSpan": 1,
               "kind": "op",
-              "id": "s2",
-              "text": "Pers de gember en roer het gembersap door . Marineer hiermee en bak in…"
+              "id": "s4",
+              "text": "Snijd de ui paprika's in stukken in roosjes"
             },
             {
               "row": 0,
               "col": 4,
-              "rowSpan": 5,
-              "colSpan": 1,
-              "kind": "op",
-              "id": "s4",
-              "text": ""
-            },
-            {
-              "row": 0,
-              "col": 5,
-              "rowSpan": 5,
+              "rowSpan": 8,
               "colSpan": 1,
               "kind": "op",
               "id": "s6",
-              "text": ""
+              "text": "Voeg de gekookte rijst en tofu met de saus en bak nog even mee"
             }
           ]
         },
@@ -30557,10 +30513,19 @@
               "kind": "ingredient",
               "id": "i2",
               "parts": {
-                "quantity": "1 stuk",
+                "quantity": "3 stuks",
                 "note": null,
-                "name": "Rode peper"
+                "name": "Uien"
               }
+            },
+            {
+              "row": 2,
+              "col": 2,
+              "rowSpan": 6,
+              "colSpan": 1,
+              "kind": "blank",
+              "id": "b2-2",
+              "text": ""
             }
           ]
         },
@@ -30575,9 +30540,9 @@
               "kind": "ingredient",
               "id": "i3",
               "parts": {
-                "quantity": "2 el",
+                "quantity": "50 gr",
                 "note": null,
-                "name": "Kokosbloesemsuiker"
+                "name": "Rode ui"
               }
             }
           ]
@@ -30593,30 +30558,12 @@
               "kind": "ingredient",
               "id": "i4",
               "parts": {
-                "quantity": "0.5 tl",
+                "quantity": "1 stuk",
                 "note": null,
-                "name": "Currypasta"
+                "name": "Rode paprika"
               }
             }
           ]
-        },
-        {
-          "type": "prep",
-          "prep": {
-            "at": 5,
-            "kind": "section",
-            "text": "Tofu",
-            "id": "x1"
-          }
-        },
-        {
-          "type": "prep",
-          "prep": {
-            "at": 5,
-            "kind": "prep",
-            "text": "Verwarm de oven tot 220°C en bekleed een bakplaat met bakpapier",
-            "id": "x2"
-          }
         },
         {
           "type": "row",
@@ -30629,46 +30576,10 @@
               "kind": "ingredient",
               "id": "i5",
               "parts": {
-                "quantity": "2x2 cm",
+                "quantity": "1 stuk",
                 "note": null,
-                "name": "Gemberwortel"
+                "name": "Groene paprika"
               }
-            },
-            {
-              "row": 5,
-              "col": 2,
-              "rowSpan": 3,
-              "colSpan": 1,
-              "kind": "blank",
-              "id": "b5-2",
-              "text": ""
-            },
-            {
-              "row": 5,
-              "col": 3,
-              "rowSpan": 3,
-              "colSpan": 1,
-              "kind": "op",
-              "id": "s2",
-              "text": ""
-            },
-            {
-              "row": 5,
-              "col": 4,
-              "rowSpan": 9,
-              "colSpan": 1,
-              "kind": "op",
-              "id": "s4",
-              "text": "Snijd de ui paprika's in stukken in roosjes"
-            },
-            {
-              "row": 5,
-              "col": 5,
-              "rowSpan": 9,
-              "colSpan": 1,
-              "kind": "op",
-              "id": "s6",
-              "text": "Voeg de gekookte rijst en tofu met de saus en bak nog even mee"
             }
           ]
         },
@@ -30683,9 +30594,9 @@
               "kind": "ingredient",
               "id": "i6",
               "parts": {
-                "quantity": "1 tl",
+                "quantity": "100 gr",
                 "note": null,
-                "name": "Sesamolie"
+                "name": "Champignons"
               }
             }
           ]
@@ -30701,12 +30612,30 @@
               "kind": "ingredient",
               "id": "i7",
               "parts": {
-                "quantity": "400 gr",
+                "quantity": "100 gr",
                 "note": null,
-                "name": "Tofu"
+                "name": "Broccoli"
               }
             }
           ]
+        },
+        {
+          "type": "prep",
+          "prep": {
+            "at": 8,
+            "kind": "section",
+            "text": "Tofu",
+            "id": "x1"
+          }
+        },
+        {
+          "type": "prep",
+          "prep": {
+            "at": 8,
+            "kind": "prep",
+            "text": "Verwarm de oven tot 220°C en bekleed een bakplaat met bakpapier",
+            "id": "x2"
+          }
         },
         {
           "type": "row",
@@ -30719,18 +30648,36 @@
               "kind": "ingredient",
               "id": "i8",
               "parts": {
-                "quantity": "3 stuks",
+                "quantity": "2x2 cm",
                 "note": null,
-                "name": "Uien"
+                "name": "Gemberwortel"
               }
             },
             {
               "row": 8,
               "col": 2,
-              "rowSpan": 6,
-              "colSpan": 2,
+              "rowSpan": 3,
+              "colSpan": 1,
+              "kind": "op",
+              "id": "s2",
+              "text": "Pers de gember en roer het gembersap door . Marineer hiermee en bak in…"
+            },
+            {
+              "row": 8,
+              "col": 3,
+              "rowSpan": 3,
+              "colSpan": 1,
               "kind": "blank",
-              "id": "b8-2",
+              "id": "b8-3",
+              "text": ""
+            },
+            {
+              "row": 8,
+              "col": 4,
+              "rowSpan": 3,
+              "colSpan": 1,
+              "kind": "op",
+              "id": "s6",
               "text": ""
             }
           ]
@@ -30746,9 +30693,9 @@
               "kind": "ingredient",
               "id": "i9",
               "parts": {
-                "quantity": "50 gr",
+                "quantity": "1 tl",
                 "note": null,
-                "name": "Rode ui"
+                "name": "Sesamolie"
               }
             }
           ]
@@ -30764,12 +30711,21 @@
               "kind": "ingredient",
               "id": "i10",
               "parts": {
-                "quantity": "1 stuk",
+                "quantity": "400 gr",
                 "note": null,
-                "name": "Rode paprika"
+                "name": "Tofu"
               }
             }
           ]
+        },
+        {
+          "type": "prep",
+          "prep": {
+            "at": 11,
+            "kind": "section",
+            "text": "Nasi goreng",
+            "id": "x3"
+          }
         },
         {
           "type": "row",
@@ -30782,76 +30738,13 @@
               "kind": "ingredient",
               "id": "i11",
               "parts": {
-                "quantity": "1 stuk",
-                "note": null,
-                "name": "Groene paprika"
-              }
-            }
-          ]
-        },
-        {
-          "type": "row",
-          "cells": [
-            {
-              "row": 12,
-              "col": 1,
-              "rowSpan": 1,
-              "colSpan": 1,
-              "kind": "ingredient",
-              "id": "i12",
-              "parts": {
-                "quantity": "100 gr",
-                "note": null,
-                "name": "Champignons"
-              }
-            }
-          ]
-        },
-        {
-          "type": "row",
-          "cells": [
-            {
-              "row": 13,
-              "col": 1,
-              "rowSpan": 1,
-              "colSpan": 1,
-              "kind": "ingredient",
-              "id": "i13",
-              "parts": {
-                "quantity": "100 gr",
-                "note": null,
-                "name": "Broccoli"
-              }
-            }
-          ]
-        },
-        {
-          "type": "prep",
-          "prep": {
-            "at": 14,
-            "kind": "section",
-            "text": "Nasi goreng",
-            "id": "x3"
-          }
-        },
-        {
-          "type": "row",
-          "cells": [
-            {
-              "row": 14,
-              "col": 1,
-              "rowSpan": 1,
-              "colSpan": 1,
-              "kind": "ingredient",
-              "id": "i14",
-              "parts": {
                 "quantity": "150 gr",
                 "note": null,
                 "name": "Rijst"
               }
             },
             {
-              "row": 14,
+              "row": 11,
               "col": 2,
               "rowSpan": 1,
               "colSpan": 1,
@@ -30860,16 +30753,17 @@
               "text": "Kook volgens de aanwijzingen op de verpakking"
             },
             {
-              "row": 14,
+              "row": 11,
               "col": 3,
               "rowSpan": 1,
-              "colSpan": 2,
+              "colSpan": 1,
               "kind": "blank",
-              "id": "b14-3"
+              "id": "b8-3",
+              "text": ""
             },
             {
-              "row": 14,
-              "col": 5,
+              "row": 11,
+              "col": 4,
               "rowSpan": 1,
               "colSpan": 1,
               "kind": "op",
@@ -30881,10 +30775,10 @@
       ],
       "attribution": [
         0,
+        null,
         0,
-        0,
-        0,
-        0,
+        null,
+        null,
         2,
         2,
         2,
@@ -33430,7 +33324,22 @@
               "tokens": [
                 {
                   "type": "text",
-                  "value": "Verdeel over de borden en bestrooi met de vegan parmezaan."
+                  "value": "Verdeel over de borden en bestrooi met "
+                },
+                {
+                  "type": "ref",
+                  "ref": "6",
+                  "name": "vegan parmezaan",
+                  "meta": {
+                    "amount": null,
+                    "unit": null,
+                    "note": null,
+                    "value": null
+                  }
+                },
+                {
+                  "type": "text",
+                  "value": "."
                 }
               ],
               "label": null
@@ -33476,7 +33385,7 @@
       "Cashewnoten",
       "Edelgistvlokken"
     ],
-    "content": "Puntpaprika's\nUien\nKnoflook\nKappertjes\nZwarte olijven\nZout\nRigatoni (of andere pasta)\nSoya cuisine\nOlijfolie\nPeper\nRozemarijn\nCashewnoten\nEdelgistvlokken\nPersonen: 4\nBereidingstijd: 45 minuten\nType: Hoofdgerecht\nEen romige, geroosterde paprikasaus over pasta. Dit recept is volledig vegan, maar je kunt ook niet-vegan alternatieven gebruiken.\nGroenten\nPasta & Saus\nVegan Parmezaan\nBereiding\nVerwarm de oven voor op 250°C.\nHaal de zaadlijsten uit de puntpaprika's en schil de uien. Snijd de uien in kwarten. Pel de knoflook.\nWrijf de groenten in met olie en zout en verdeel ze over een met bakpapier bekleedde bakplaat.\nRooster de groenten mooi donker en gaar in 30 minuten.\nKook in de laatste 10 minuten de pasta gaar volgens de aanwijzingen op de verpakking.\nMaak de vegan parmezaan door de cashewnoten, de edelgistvlokken en het zout fijn te malen in een keukenmachine. Bewaar in een afsluitbare pot.\nDoe de geroosterde groenten in de blender met een scheut olijfolie, de kappertjes, de soya cuisine (of zure room) en versgemalen peper. Blend tot een mooie, gladde saus.\nDoe de saus in een pan en breng aan de kook. Voeg de gekookte pasta, de olijven en de rozemarijn toe. Verwarm het geheel kort door.\nVerdeel over de borden en bestrooi met de vegan parmezaan.\nTips & Variaties\nLekker met een frisse salade on the side\nGeen vegan? Gebruik gewone zure room en parmezaan\nRigatoni quinoa pasta is favoriet bij de familie\nJe kunt de vegan parmezaan bewaren in een pot voor later gebruik\nMaaltijdlog\n2026-06-03 — 4\n2026-06-04 — 4\nBron: Hofweb / Wauw Factory Toegevoegd: 2026-06-02",
+    "content": "Puntpaprika's\nUien\nKnoflook\nKappertjes\nZwarte olijven\nZout\nRigatoni (of andere pasta)\nSoya cuisine\nOlijfolie\nPeper\nRozemarijn\nCashewnoten\nEdelgistvlokken\nPersonen: 4\nBereidingstijd: 45 minuten\nType: Hoofdgerecht\nEen romige, geroosterde paprikasaus over pasta. Dit recept is volledig vegan, maar je kunt ook niet-vegan alternatieven gebruiken.\nGroenten\nPasta & Saus\nVegan Parmezaan\nBereiding\nVerwarm de oven voor op 250°C.\nHaal de zaadlijsten uit de puntpaprika's en schil de uien. Snijd de uien in kwarten. Pel de knoflook.\nWrijf de groenten in met olie en zout en verdeel ze over een met bakpapier bekleedde bakplaat.\nRooster de groenten mooi donker en gaar in 30 minuten.\nKook in de laatste 10 minuten de pasta gaar volgens de aanwijzingen op de verpakking.\nMaak de vegan parmezaan door de cashewnoten, de edelgistvlokken en het zout fijn te malen in een keukenmachine. Bewaar in een afsluitbare pot.\nDoe de geroosterde groenten in de blender met een scheut olijfolie, de kappertjes, de soya cuisine (of zure room) en versgemalen peper. Blend tot een mooie, gladde saus.\nDoe de saus in een pan en breng aan de kook. Voeg de gekookte pasta, de olijven en de rozemarijn toe. Verwarm het geheel kort door.\nVerdeel over de borden en bestrooi met  vegan parmezaan .\nTips & Variaties\nLekker met een frisse salade on the side\nGeen vegan? Gebruik gewone zure room en parmezaan\nRigatoni quinoa pasta is favoriet bij de familie\nJe kunt de vegan parmezaan bewaren in een pot voor later gebruik\nMaaltijdlog\n2026-06-03 — 4\n2026-06-04 — 4\nBron: Hofweb / Wauw Factory Toegevoegd: 2026-06-02",
     "table": {
       "mode": "chain",
       "colCount": 5,
@@ -33528,16 +33437,7 @@
             {
               "row": 0,
               "col": 3,
-              "rowSpan": 6,
-              "colSpan": 1,
-              "kind": "op",
-              "id": "s5",
-              "text": "Maak de vegan parmezaan door fijn te malen in een keukenmachine. Bewaar…"
-            },
-            {
-              "row": 0,
-              "col": 4,
-              "rowSpan": 10,
+              "rowSpan": 7,
               "colSpan": 1,
               "kind": "op",
               "id": "s6",
@@ -33545,12 +33445,21 @@
             },
             {
               "row": 0,
-              "col": 5,
-              "rowSpan": 10,
+              "col": 4,
+              "rowSpan": 7,
               "colSpan": 1,
               "kind": "op",
               "id": "s7",
               "text": "Doe de saus in een pan en breng aan de kook. Voeg de gekookte pasta de…"
+            },
+            {
+              "row": 0,
+              "col": 5,
+              "rowSpan": 7,
+              "colSpan": 1,
+              "kind": "op",
+              "id": "s8",
+              "text": "Verdeel over de borden en bestrooi met vegan parmezaan"
             }
           ]
         },
@@ -33601,19 +33510,19 @@
               "kind": "ingredient",
               "id": "i3",
               "parts": {
-                "quantity": "naar smaak",
+                "quantity": "1 el",
                 "note": null,
-                "name": "Zout"
+                "name": "Kappertjes"
               }
             },
             {
               "row": 3,
               "col": 2,
-              "rowSpan": 1,
+              "rowSpan": 4,
               "colSpan": 1,
-              "kind": "op",
-              "id": "s2",
-              "text": "Wrijf de groenten met olie en verdeel ze met bakpapier bekleedde…"
+              "kind": "blank",
+              "id": "b3-2",
+              "text": ""
             }
           ]
         },
@@ -33628,19 +33537,10 @@
               "kind": "ingredient",
               "id": "i4",
               "parts": {
-                "quantity": "50 g",
-                "note": "Ongezouten",
-                "name": "Cashewnoten"
+                "quantity": "100 ml",
+                "note": "Of zure room voor niet-vegan",
+                "name": "Soya cuisine"
               }
-            },
-            {
-              "row": 4,
-              "col": 2,
-              "rowSpan": 2,
-              "colSpan": 1,
-              "kind": "blank",
-              "id": "b4-2",
-              "text": ""
             }
           ]
         },
@@ -33655,9 +33555,9 @@
               "kind": "ingredient",
               "id": "i5",
               "parts": {
-                "quantity": "2 el",
-                "note": "Voor kaassmaak",
-                "name": "Edelgistvlokken"
+                "quantity": "scheut",
+                "note": "Voor de saus + om in te wrijven",
+                "name": "Olijfolie"
               }
             }
           ]
@@ -33673,21 +33573,21 @@
               "kind": "ingredient",
               "id": "i6",
               "parts": {
-                "quantity": "1 el",
-                "note": null,
-                "name": "Kappertjes"
+                "quantity": "naar smaak",
+                "note": "Versgemalen",
+                "name": "Peper"
               }
-            },
-            {
-              "row": 6,
-              "col": 2,
-              "rowSpan": 4,
-              "colSpan": 2,
-              "kind": "blank",
-              "id": "b6-2",
-              "text": ""
             }
           ]
+        },
+        {
+          "type": "prep",
+          "prep": {
+            "at": 7,
+            "kind": "prep",
+            "text": "Rooster de groenten mooi donker en gaar in 30 minuten",
+            "id": "x2"
+          }
         },
         {
           "type": "row",
@@ -33700,10 +33600,45 @@
               "kind": "ingredient",
               "id": "i7",
               "parts": {
-                "quantity": "100 ml",
-                "note": "Of zure room voor niet-vegan",
-                "name": "Soya cuisine"
+                "quantity": "300 g",
+                "note": "Quinoa pasta is aan te raden",
+                "name": "Rigatoni (of andere pasta)"
               }
+            },
+            {
+              "row": 7,
+              "col": 2,
+              "rowSpan": 1,
+              "colSpan": 1,
+              "kind": "op",
+              "id": "s4",
+              "text": "Kook in de laatste 10 minuten de pasta gaar volgens de aanwijzingen op…"
+            },
+            {
+              "row": 7,
+              "col": 3,
+              "rowSpan": 1,
+              "colSpan": 1,
+              "kind": "blank",
+              "id": "b7-3"
+            },
+            {
+              "row": 7,
+              "col": 4,
+              "rowSpan": 3,
+              "colSpan": 1,
+              "kind": "op",
+              "id": "s7",
+              "text": ""
+            },
+            {
+              "row": 7,
+              "col": 5,
+              "rowSpan": 6,
+              "colSpan": 1,
+              "kind": "op",
+              "id": "s8",
+              "text": ""
             }
           ]
         },
@@ -33718,10 +33653,19 @@
               "kind": "ingredient",
               "id": "i8",
               "parts": {
-                "quantity": "scheut",
-                "note": "Voor de saus + om in te wrijven",
-                "name": "Olijfolie"
+                "quantity": "handje",
+                "note": "Zonder pit",
+                "name": "Zwarte olijven"
               }
+            },
+            {
+              "row": 8,
+              "col": 2,
+              "rowSpan": 2,
+              "colSpan": 2,
+              "kind": "blank",
+              "id": "b8-2",
+              "text": ""
             }
           ]
         },
@@ -33736,21 +33680,12 @@
               "kind": "ingredient",
               "id": "i9",
               "parts": {
-                "quantity": "naar smaak",
-                "note": "Versgemalen",
-                "name": "Peper"
+                "quantity": "1 takje",
+                "note": "Vers",
+                "name": "Rozemarijn"
               }
             }
           ]
-        },
-        {
-          "type": "prep",
-          "prep": {
-            "at": 10,
-            "kind": "prep",
-            "text": "Rooster de groenten mooi donker en gaar in 30 minuten",
-            "id": "x2"
-          }
         },
         {
           "type": "row",
@@ -33763,9 +33698,9 @@
               "kind": "ingredient",
               "id": "i10",
               "parts": {
-                "quantity": "300 g",
-                "note": "Quinoa pasta is aan te raden",
-                "name": "Rigatoni (of andere pasta)"
+                "quantity": "naar smaak",
+                "note": null,
+                "name": "Zout"
               }
             },
             {
@@ -33774,24 +33709,25 @@
               "rowSpan": 1,
               "colSpan": 1,
               "kind": "op",
-              "id": "s4",
-              "text": "Kook in de laatste 10 minuten de pasta gaar volgens de aanwijzingen op…"
+              "id": "s2",
+              "text": "Wrijf de groenten met olie en verdeel ze met bakpapier bekleedde…"
             },
             {
               "row": 10,
               "col": 3,
-              "rowSpan": 1,
-              "colSpan": 2,
-              "kind": "blank",
-              "id": "b10-3"
-            },
-            {
-              "row": 10,
-              "col": 5,
               "rowSpan": 3,
               "colSpan": 1,
               "kind": "op",
-              "id": "s7",
+              "id": "s5",
+              "text": "Maak de vegan parmezaan door fijn te malen in een keukenmachine. Bewaar…"
+            },
+            {
+              "row": 10,
+              "col": 4,
+              "rowSpan": 3,
+              "colSpan": 1,
+              "kind": "blank",
+              "id": "b10-4",
               "text": ""
             }
           ]
@@ -33807,16 +33743,16 @@
               "kind": "ingredient",
               "id": "i11",
               "parts": {
-                "quantity": "handje",
-                "note": "Zonder pit",
-                "name": "Zwarte olijven"
+                "quantity": "50 g",
+                "note": "Ongezouten",
+                "name": "Cashewnoten"
               }
             },
             {
               "row": 11,
               "col": 2,
               "rowSpan": 2,
-              "colSpan": 3,
+              "colSpan": 1,
               "kind": "blank",
               "id": "b11-2",
               "text": ""
@@ -33834,21 +33770,12 @@
               "kind": "ingredient",
               "id": "i12",
               "parts": {
-                "quantity": "1 takje",
-                "note": "Vers",
-                "name": "Rozemarijn"
+                "quantity": "2 el",
+                "note": "Voor kaassmaak",
+                "name": "Edelgistvlokken"
               }
             }
           ]
-        },
-        {
-          "type": "prep",
-          "prep": {
-            "at": 13,
-            "kind": "prep",
-            "text": "Verdeel over de borden en bestrooi met de vegan parmezaan",
-            "id": "x3"
-          }
         }
       ],
       "attribution": [

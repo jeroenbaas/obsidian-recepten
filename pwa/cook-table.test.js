@@ -253,6 +253,36 @@ Leg het beslag in de vorm en bestrooi met de amandelen.
   assert.equal(root.rowSpan, res.grid.rowCount);
 });
 
+test('één verwijzing in ketenmodus hint een parallelle pan aan', () => {
+  const res = buildTable(parseCook(`
+@Wortels{2%st}
+@Ui{1%stuk}
+@Pindakaas{2%el}
+@Limoensap{1%el}
+
+= Bereiding =
+
+Meng @pindakaas{} met @limoen{} tot een gladde saus.
+
+Bak de @worstels{} en de @ui{} 10 minuten in de pan.
+
+Schep de @&(1)saus{} door de worstels.
+`));
+  assert.equal(res.ok, true, res.error);
+  assert.equal(res.grid.mode, 'chain'); // niet alles verwezen → keten met hints
+  const cells = res.grid.rows.filter((r) => r.type === 'row').flatMap((r) => r.cells);
+  // De saus-pan (pindakaas, limoen) raakt de bakstappen niet: haar cellen
+  // spannen geen rijen van wortels/ui, en andersom.
+  const sausIng = cells.filter((c) => c.kind === 'ingredient').find((c) => c.parts.name.toLowerCase() === 'pindakaas');
+  const rijSaus = sausIng.row;
+  const opOpDieRij = cells.filter((c) => c.kind === 'op' && c.row <= rijSaus && c.row + c.rowSpan > rijSaus);
+  // Alleen 'meng', 'schep de saus' en de finale cel raken de saus-rij; de
+  // bak-cel moet de saus-rij MEDE nemen? Nee: bak begint na meng — de sprong
+  // maakt dat meng-cel (own 2) klein blijft en bak niet over saus rijt.
+  const bak = opOpDieRij.find((c) => /bak/i.test(c.text || ''));
+  assert.ok(!bak, 'bak-cel raakt de sausrij niet');
+});
+
 test('geen stappen of geen ingrediënten → ok:false', () => {
   assert.equal(buildTable(parseCook('> alleen een notitie')).ok, false);
   assert.equal(buildTable(parseCook('Roer goed door.')).ok, false);
