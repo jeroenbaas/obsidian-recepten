@@ -29337,6 +29337,571 @@
     }
   },
   {
+    "id": "Hoofdgerechten/Loempia's",
+    "slug": "Hoofdgerechten/Loempia's",
+    "title": "Loempia's",
+    "category": "Hoofdgerechten",
+    "cuisine": "Aziatisch",
+    "difficulty": "Makkelijk",
+    "time": "45 min",
+    "portions": 10,
+    "dietary": [
+      "vegetarisch"
+    ],
+    "tags": [
+      "#recept/hoofdgerechten",
+      "#recept/loempia",
+      "#recept/oven"
+    ],
+    "source": "Kookboek pagina 79 (foto)",
+    "url": "/recipes/Hoofdgerechten/Loempia's.cook",
+    "format": "cook",
+    "cook": {
+      "ingredients": [
+        {
+          "name": "Loempiavellen",
+          "section": null,
+          "amount": "10",
+          "unit": "st",
+          "note": "ca. 20 x 20 cm",
+          "value": 10
+        },
+        {
+          "name": "Mihoen",
+          "section": null,
+          "amount": "40",
+          "unit": "g",
+          "note": null,
+          "value": 40
+        },
+        {
+          "name": "Peen julienne",
+          "section": null,
+          "amount": "125",
+          "unit": "g",
+          "note": null,
+          "value": 125
+        },
+        {
+          "name": "Fijngesneden prei",
+          "section": null,
+          "amount": "125",
+          "unit": "g",
+          "note": null,
+          "value": 125
+        },
+        {
+          "name": "Fijngesneden witte kool",
+          "section": null,
+          "amount": "125",
+          "unit": "g",
+          "note": null,
+          "value": 125
+        },
+        {
+          "name": "Sojasaus",
+          "section": null,
+          "amount": "2",
+          "unit": "el",
+          "note": null,
+          "value": 2
+        },
+        {
+          "name": "Zoete chilisaus",
+          "section": null,
+          "amount": "1",
+          "unit": "el",
+          "note": null,
+          "value": 1
+        },
+        {
+          "name": "Water",
+          "section": null,
+          "amount": "1",
+          "unit": "liter",
+          "note": "voor de groente",
+          "value": 1
+        },
+        {
+          "name": "Zonnebloemolie",
+          "section": null,
+          "amount": "3",
+          "unit": "el",
+          "note": "voor het bestrijken",
+          "value": 3
+        }
+      ],
+      "cookware": [],
+      "timers": [],
+      "sections": [
+        {
+          "name": null,
+          "ingredients": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8
+          ],
+          "steps": [],
+          "notes": [
+            "Zelfgerolde loempia's uit de oven, met mihoen, peen, prei en witte kool. Voor 10 stuks."
+          ]
+        },
+        {
+          "name": "Bereiding",
+          "ingredients": [],
+          "steps": [
+            {
+              "number": 1,
+              "tokens": [
+                {
+                  "type": "text",
+                  "value": "Laat de loempiavellen ontdooien in de dichte verpakking, zo drogen de vellen niet uit. Haal de bakplaat uit de oven en leg er bakpapier op. Verwarm de oven voor op 200 °C."
+                }
+              ],
+              "label": null
+            },
+            {
+              "number": 2,
+              "tokens": [
+                {
+                  "type": "text",
+                  "value": "Breek de mihoen in stukjes en kook zoals op de verpakking staat."
+                }
+              ],
+              "label": null
+            },
+            {
+              "number": 3,
+              "tokens": [
+                {
+                  "type": "text",
+                  "value": "Breng een liter water aan de kook in een pan. Doe de peen, de prei en de witte kool in het kokende water. Kook de groente exact 1 minuut."
+                }
+              ],
+              "label": null
+            },
+            {
+              "number": 4,
+              "tokens": [
+                {
+                  "type": "text",
+                  "value": "Giet de groente af in een zeef en duw met de bolle kant van een lepel zo veel mogelijk vocht uit de groente."
+                }
+              ],
+              "label": null
+            },
+            {
+              "number": 5,
+              "tokens": [
+                {
+                  "type": "text",
+                  "value": "Schep de groente in een grote kom, doe de mihoen erbij en schenk de sojasaus en de zoete chilisaus eroverheen. Schep alles goed door elkaar."
+                }
+              ],
+              "label": null
+            },
+            {
+              "number": 6,
+              "tokens": [
+                {
+                  "type": "text",
+                  "value": "Leg een ontdooid loempiavel als een ruit voor je, met de punt naar je toe. Schep 3 eetlepels groente op het deeg, net iets onder het midden. Vouw de onderste punt over de vulling heen. Vouw daarna de linker- en de rechterpunt naar binnen alsof je een envelop maakt. Maak de bovenste punt van het deeg een beetje nat met water. Rol de loempia verder op naar boven. Door het vocht plakt hij mooi dicht."
+                }
+              ],
+              "label": null
+            },
+            {
+              "number": 7,
+              "tokens": [
+                {
+                  "type": "text",
+                  "value": "Leg de loempia met het naadje naar beneden op de bakplaat. Rol zo nog 9 loempia's en leg ze naast elkaar op de bakplaat. Doe wat zonnebloemolie in een kommetje en gebruik een kwastje om de loempia's met olie te bestrijken."
+                }
+              ],
+              "label": null
+            },
+            {
+              "number": 8,
+              "tokens": [
+                {
+                  "type": "text",
+                  "value": "Bak de loempia's in het midden van de oven in ongeveer 25 minuten goudbruin (in de airfryer in 10 minuten op 180 °C). Serveer de loempia's met ketchup, zoete chilisaus of met pittige sirachasaus."
+                }
+              ],
+              "label": null
+            }
+          ],
+          "notes": []
+        },
+        {
+          "name": "Tips & Variaties",
+          "ingredients": [],
+          "steps": [],
+          "notes": [
+            "In de airfryer zijn ze in 10 minuten op 180 °C klaar."
+          ]
+        },
+        {
+          "name": "Maaltijdlog",
+          "ingredients": [],
+          "steps": [],
+          "notes": [
+            "Bron: Kookboek pagina 79 (foto gedeeld door Dieuwke) Toegevoegd: 2026-12-24"
+          ]
+        }
+      ]
+    },
+    "ingredients": [
+      "Loempiavellen",
+      "Mihoen",
+      "Peen julienne",
+      "Fijngesneden prei",
+      "Fijngesneden witte kool",
+      "Sojasaus",
+      "Zoete chilisaus",
+      "Water",
+      "Zonnebloemolie"
+    ],
+    "content": "Loempiavellen\nMihoen\nPeen julienne\nFijngesneden prei\nFijngesneden witte kool\nSojasaus\nZoete chilisaus\nWater\nZonnebloemolie\nZelfgerolde loempia's uit de oven, met mihoen, peen, prei en witte kool. Voor 10 stuks.\nBereiding\nLaat de loempiavellen ontdooien in de dichte verpakking, zo drogen de vellen niet uit. Haal de bakplaat uit de oven en leg er bakpapier op. Verwarm de oven voor op 200 °C.\nBreek de mihoen in stukjes en kook zoals op de verpakking staat.\nBreng een liter water aan de kook in een pan. Doe de peen, de prei en de witte kool in het kokende water. Kook de groente exact 1 minuut.\nGiet de groente af in een zeef en duw met de bolle kant van een lepel zo veel mogelijk vocht uit de groente.\nSchep de groente in een grote kom, doe de mihoen erbij en schenk de sojasaus en de zoete chilisaus eroverheen. Schep alles goed door elkaar.\nLeg een ontdooid loempiavel als een ruit voor je, met de punt naar je toe. Schep 3 eetlepels groente op het deeg, net iets onder het midden. Vouw de onderste punt over de vulling heen. Vouw daarna de linker- en de rechterpunt naar binnen alsof je een envelop maakt. Maak de bovenste punt van het deeg een beetje nat met water. Rol de loempia verder op naar boven. Door het vocht plakt hij mooi dicht.\nLeg de loempia met het naadje naar beneden op de bakplaat. Rol zo nog 9 loempia's en leg ze naast elkaar op de bakplaat. Doe wat zonnebloemolie in een kommetje en gebruik een kwastje om de loempia's met olie te bestrijken.\nBak de loempia's in het midden van de oven in ongeveer 25 minuten goudbruin (in de airfryer in 10 minuten op 180 °C). Serveer de loempia's met ketchup, zoete chilisaus of met pittige sirachasaus.\nTips & Variaties\nIn de airfryer zijn ze in 10 minuten op 180 °C klaar.\nMaaltijdlog\nBron: Kookboek pagina 79 (foto gedeeld door Dieuwke) Toegevoegd: 2026-12-24",
+    "table": {
+      "mode": "chain",
+      "colCount": 7,
+      "rowCount": 9,
+      "rows": [
+        {
+          "type": "prep",
+          "prep": {
+            "at": 0,
+            "kind": "section",
+            "text": "Bereiding",
+            "id": "x0"
+          }
+        },
+        {
+          "type": "row",
+          "cells": [
+            {
+              "row": 0,
+              "col": 1,
+              "rowSpan": 1,
+              "colSpan": 1,
+              "kind": "ingredient",
+              "id": "i0",
+              "parts": {
+                "quantity": "10 st",
+                "note": "ca. 20 x 20 cm",
+                "name": "Loempiavellen"
+              }
+            },
+            {
+              "row": 0,
+              "col": 2,
+              "rowSpan": 1,
+              "colSpan": 1,
+              "kind": "op",
+              "id": "s0",
+              "text": "Laat ontdooien in de dichte verpakking zo drogen de vellen niet uit.…"
+            },
+            {
+              "row": 0,
+              "col": 3,
+              "rowSpan": 5,
+              "colSpan": 1,
+              "kind": "op",
+              "id": "s2",
+              "text": "Breng een liter aan de kook in een pan. Doe de peen de prei en de witte…"
+            },
+            {
+              "row": 0,
+              "col": 4,
+              "rowSpan": 6,
+              "colSpan": 1,
+              "kind": "op",
+              "id": "s4",
+              "text": "Schep de groente in een grote kom doe erbij en schenk en eroverheen.…"
+            },
+            {
+              "row": 0,
+              "col": 5,
+              "rowSpan": 6,
+              "colSpan": 1,
+              "kind": "op",
+              "id": "s5",
+              "text": "Leg een ontdooid loempiavel als een ruit voor je met de punt naar je…"
+            },
+            {
+              "row": 0,
+              "col": 6,
+              "rowSpan": 6,
+              "colSpan": 1,
+              "kind": "op",
+              "id": "s6",
+              "text": "Leg de loempia met het naadje naar beneden op de bakplaat. Rol zo nog 9…"
+            },
+            {
+              "row": 0,
+              "col": 7,
+              "rowSpan": 6,
+              "colSpan": 1,
+              "kind": "op",
+              "id": "s7",
+              "text": "Bak de loempia's in het midden van de oven in ongeveer 25 minuten…"
+            }
+          ]
+        },
+        {
+          "type": "row",
+          "cells": [
+            {
+              "row": 1,
+              "col": 1,
+              "rowSpan": 1,
+              "colSpan": 1,
+              "kind": "ingredient",
+              "id": "i1",
+              "parts": {
+                "quantity": "125 g",
+                "note": null,
+                "name": "Peen julienne"
+              }
+            },
+            {
+              "row": 1,
+              "col": 2,
+              "rowSpan": 4,
+              "colSpan": 1,
+              "kind": "blank",
+              "id": "b1-2",
+              "text": ""
+            }
+          ]
+        },
+        {
+          "type": "row",
+          "cells": [
+            {
+              "row": 2,
+              "col": 1,
+              "rowSpan": 1,
+              "colSpan": 1,
+              "kind": "ingredient",
+              "id": "i2",
+              "parts": {
+                "quantity": "125 g",
+                "note": null,
+                "name": "Fijngesneden prei"
+              }
+            }
+          ]
+        },
+        {
+          "type": "row",
+          "cells": [
+            {
+              "row": 3,
+              "col": 1,
+              "rowSpan": 1,
+              "colSpan": 1,
+              "kind": "ingredient",
+              "id": "i3",
+              "parts": {
+                "quantity": "125 g",
+                "note": null,
+                "name": "Fijngesneden witte kool"
+              }
+            }
+          ]
+        },
+        {
+          "type": "row",
+          "cells": [
+            {
+              "row": 4,
+              "col": 1,
+              "rowSpan": 1,
+              "colSpan": 1,
+              "kind": "ingredient",
+              "id": "i4",
+              "parts": {
+                "quantity": "1 liter",
+                "note": "voor de groente",
+                "name": "Water"
+              }
+            }
+          ]
+        },
+        {
+          "type": "row",
+          "cells": [
+            {
+              "row": 5,
+              "col": 1,
+              "rowSpan": 1,
+              "colSpan": 1,
+              "kind": "ingredient",
+              "id": "i5",
+              "parts": {
+                "quantity": "40 g",
+                "note": null,
+                "name": "Mihoen"
+              }
+            },
+            {
+              "row": 5,
+              "col": 2,
+              "rowSpan": 1,
+              "colSpan": 1,
+              "kind": "op",
+              "id": "s1",
+              "text": "Breek in stukjes en kook zoals op de verpakking staat"
+            },
+            {
+              "row": 5,
+              "col": 3,
+              "rowSpan": 1,
+              "colSpan": 1,
+              "kind": "blank",
+              "id": "b5-3"
+            }
+          ]
+        },
+        {
+          "type": "prep",
+          "prep": {
+            "at": 6,
+            "kind": "prep",
+            "text": "Giet de groente af in een zeef en duw met de bolle kant van een lepel zo veel mogelijk vocht uit de groente",
+            "id": "x1"
+          }
+        },
+        {
+          "type": "row",
+          "cells": [
+            {
+              "row": 6,
+              "col": 1,
+              "rowSpan": 1,
+              "colSpan": 1,
+              "kind": "ingredient",
+              "id": "i6",
+              "parts": {
+                "quantity": "2 el",
+                "note": null,
+                "name": "Sojasaus"
+              }
+            },
+            {
+              "row": 6,
+              "col": 2,
+              "rowSpan": 2,
+              "colSpan": 2,
+              "kind": "blank",
+              "id": "b6-2",
+              "text": ""
+            },
+            {
+              "row": 6,
+              "col": 4,
+              "rowSpan": 2,
+              "colSpan": 1,
+              "kind": "op",
+              "id": "s4",
+              "text": ""
+            },
+            {
+              "row": 6,
+              "col": 5,
+              "rowSpan": 2,
+              "colSpan": 1,
+              "kind": "op",
+              "id": "s5",
+              "text": ""
+            },
+            {
+              "row": 6,
+              "col": 6,
+              "rowSpan": 3,
+              "colSpan": 1,
+              "kind": "op",
+              "id": "s6",
+              "text": ""
+            },
+            {
+              "row": 6,
+              "col": 7,
+              "rowSpan": 3,
+              "colSpan": 1,
+              "kind": "op",
+              "id": "s7",
+              "text": ""
+            }
+          ]
+        },
+        {
+          "type": "row",
+          "cells": [
+            {
+              "row": 7,
+              "col": 1,
+              "rowSpan": 1,
+              "colSpan": 1,
+              "kind": "ingredient",
+              "id": "i7",
+              "parts": {
+                "quantity": "1 el",
+                "note": null,
+                "name": "Zoete chilisaus"
+              }
+            }
+          ]
+        },
+        {
+          "type": "row",
+          "cells": [
+            {
+              "row": 8,
+              "col": 1,
+              "rowSpan": 1,
+              "colSpan": 1,
+              "kind": "ingredient",
+              "id": "i8",
+              "parts": {
+                "quantity": "3 el",
+                "note": "voor het bestrijken",
+                "name": "Zonnebloemolie"
+              }
+            },
+            {
+              "row": 8,
+              "col": 2,
+              "rowSpan": 1,
+              "colSpan": 4,
+              "kind": "blank",
+              "id": "b8-2"
+            }
+          ]
+        }
+      ],
+      "attribution": [
+        0,
+        1,
+        2,
+        2,
+        2,
+        4,
+        4,
+        2,
+        6
+      ]
+    }
+  },
+  {
     "id": "Hoofdgerechten/Nasi Goreng (Easy Vegan)",
     "slug": "Hoofdgerechten/Nasi Goreng (Easy Vegan)",
     "title": "Nasi Goreng (Easy Vegan)",
