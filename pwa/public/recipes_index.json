@@ -9013,6 +9013,569 @@
     }
   },
   {
+    "id": "Desserts/Appelkruimel toetje",
+    "slug": "Desserts/Appelkruimel toetje",
+    "title": "Appelkruimel toetje",
+    "category": "Desserts",
+    "cuisine": "Nederlands",
+    "difficulty": "Makkelijk",
+    "time": "50 min",
+    "portions": 4,
+    "dietary": [
+      "vegetarisch"
+    ],
+    "tags": [
+      "#recept/desserts",
+      "#recept/appel",
+      "#recept/oven"
+    ],
+    "source": "https://rutgerbakt.nl/dessert-recepten/appelkruimel-toetje-recept/",
+    "url": "/recipes/Desserts/Appelkruimel toetje.cook",
+    "format": "cook",
+    "cook": {
+      "ingredients": [
+        {
+          "name": "Appels",
+          "section": "Vulling",
+          "amount": "3",
+          "unit": "st",
+          "note": "geschild en in blokjes",
+          "value": 3
+        },
+        {
+          "name": "Suiker",
+          "section": "Vulling",
+          "amount": "2.5",
+          "unit": "el",
+          "note": "2-3 el",
+          "value": 2.5
+        },
+        {
+          "name": "Kaneel",
+          "section": "Vulling",
+          "amount": "0.5",
+          "unit": "tl",
+          "note": null,
+          "value": 0.5
+        },
+        {
+          "name": "Custardpoeder",
+          "section": "Vulling",
+          "amount": "1",
+          "unit": "el",
+          "note": null,
+          "value": 1
+        },
+        {
+          "name": "Witte basterdsuiker",
+          "section": "Kruimels",
+          "amount": "70",
+          "unit": "g",
+          "note": null,
+          "value": 70
+        },
+        {
+          "name": "Bloem",
+          "section": "Kruimels",
+          "amount": "50",
+          "unit": "g",
+          "note": null,
+          "value": 50
+        },
+        {
+          "name": "Fijne havervlokken",
+          "section": "Kruimels",
+          "amount": "25",
+          "unit": "g",
+          "note": null,
+          "value": 25
+        },
+        {
+          "name": "Zout",
+          "section": "Kruimels",
+          "amount": "snufje",
+          "unit": null,
+          "note": null,
+          "value": null
+        },
+        {
+          "name": "Boter",
+          "section": "Kruimels",
+          "amount": "55",
+          "unit": "g",
+          "note": "koud",
+          "value": 55
+        },
+        {
+          "name": "Amandelschaafsel",
+          "section": "Kruimels",
+          "amount": "10",
+          "unit": "g",
+          "note": null,
+          "value": 10
+        },
+        {
+          "name": "Poedersuiker",
+          "section": "Garnering",
+          "amount": "naar smaak",
+          "unit": null,
+          "note": "om te bestuiven",
+          "value": null
+        }
+      ],
+      "cookware": [],
+      "timers": [],
+      "sections": [
+        {
+          "name": null,
+          "ingredients": [],
+          "steps": [],
+          "notes": [
+            "Warm appelkruimeltoetje uit de oven, in kleine ovenvaste potjes. Met havermout en amandelschaafsel in de kruimels voor extra knapperigheid."
+          ]
+        },
+        {
+          "name": "Vulling",
+          "ingredients": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "steps": [],
+          "notes": []
+        },
+        {
+          "name": "Kruimels",
+          "ingredients": [
+            4,
+            5,
+            6,
+            7,
+            8,
+            9
+          ],
+          "steps": [],
+          "notes": []
+        },
+        {
+          "name": "Garnering",
+          "ingredients": [
+            10
+          ],
+          "steps": [],
+          "notes": []
+        },
+        {
+          "name": "Bereiding",
+          "ingredients": [],
+          "steps": [
+            {
+              "number": 1,
+              "tokens": [
+                {
+                  "type": "text",
+                  "value": "Verwarm de oven voor op 180 °C."
+                }
+              ],
+              "label": null
+            },
+            {
+              "number": 2,
+              "tokens": [
+                {
+                  "type": "text",
+                  "value": "Meng de appelstukjes, de suiker, de kaneel en het custardpoeder met elkaar en doe dit in 4 ovenvaste potjes of bakjes."
+                }
+              ],
+              "label": null
+            },
+            {
+              "number": 3,
+              "tokens": [
+                {
+                  "type": "text",
+                  "value": "Doe voor de kruimels alle ingrediënten behalve het amandelschaafsel in een kom en meng dit met je vingers tot deegkruimels."
+                }
+              ],
+              "label": null
+            },
+            {
+              "number": 4,
+              "tokens": [
+                {
+                  "type": "text",
+                  "value": "Voeg het amandelschaafsel toe en verdeel het kruimelmengsel over de potjes."
+                }
+              ],
+              "label": null
+            },
+            {
+              "number": 5,
+              "tokens": [
+                {
+                  "type": "text",
+                  "value": "Bak de appelkruimel-potjes in 30 tot 40 minuten gaar."
+                }
+              ],
+              "label": null
+            },
+            {
+              "number": 6,
+              "tokens": [
+                {
+                  "type": "text",
+                  "value": "Bestuif de appelkruimel toetjes na het bakken licht met poedersuiker en serveer (lauw)warm."
+                }
+              ],
+              "label": null
+            }
+          ],
+          "notes": []
+        },
+        {
+          "name": "Tips & Variaties",
+          "ingredients": [],
+          "steps": [],
+          "notes": [
+            "Serveer met vanillesaus, vanille-ijs of hangop.",
+            "Ook lekker met peren, abrikozen of kersen in plaats van appel.",
+            "Niet een dag van tevoren maken; dan wordt de kruimel te vochtig."
+          ]
+        },
+        {
+          "name": "Maaltijdlog",
+          "ingredients": [],
+          "steps": [],
+          "notes": [
+            "Bron: Rutger bakt - Appelkruimel toetje (https://rutgerbakt.nl/dessert-recepten/appelkruimel-toetje-recept/) Toegevoegd: 2026-12-25"
+          ]
+        }
+      ]
+    },
+    "ingredients": [
+      "Appels",
+      "Suiker",
+      "Kaneel",
+      "Custardpoeder",
+      "Witte basterdsuiker",
+      "Bloem",
+      "Fijne havervlokken",
+      "Zout",
+      "Boter",
+      "Amandelschaafsel",
+      "Poedersuiker"
+    ],
+    "content": "Appels\nSuiker\nKaneel\nCustardpoeder\nWitte basterdsuiker\nBloem\nFijne havervlokken\nZout\nBoter\nAmandelschaafsel\nPoedersuiker\nWarm appelkruimeltoetje uit de oven, in kleine ovenvaste potjes. Met havermout en amandelschaafsel in de kruimels voor extra knapperigheid.\nVulling\nKruimels\nGarnering\nBereiding\nVerwarm de oven voor op 180 °C.\nMeng de appelstukjes, de suiker, de kaneel en het custardpoeder met elkaar en doe dit in 4 ovenvaste potjes of bakjes.\nDoe voor de kruimels alle ingrediënten behalve het amandelschaafsel in een kom en meng dit met je vingers tot deegkruimels.\nVoeg het amandelschaafsel toe en verdeel het kruimelmengsel over de potjes.\nBak de appelkruimel-potjes in 30 tot 40 minuten gaar.\nBestuif de appelkruimel toetjes na het bakken licht met poedersuiker en serveer (lauw)warm.\nTips & Variaties\nServeer met vanillesaus, vanille-ijs of hangop.\nOok lekker met peren, abrikozen of kersen in plaats van appel.\nNiet een dag van tevoren maken; dan wordt de kruimel te vochtig.\nMaaltijdlog\nBron: Rutger bakt - Appelkruimel toetje (https://rutgerbakt.nl/dessert-recepten/appelkruimel-toetje-recept/) Toegevoegd: 2026-12-25",
+    "table": {
+      "mode": "chain",
+      "colCount": 5,
+      "rowCount": 11,
+      "rows": [
+        {
+          "type": "prep",
+          "prep": {
+            "at": 0,
+            "kind": "section",
+            "text": "Bereiding",
+            "id": "x0"
+          }
+        },
+        {
+          "type": "prep",
+          "prep": {
+            "at": 0,
+            "kind": "prep",
+            "text": "Verwarm de oven op 180 °C",
+            "id": "x1"
+          }
+        },
+        {
+          "type": "row",
+          "cells": [
+            {
+              "row": 0,
+              "col": 1,
+              "rowSpan": 1,
+              "colSpan": 1,
+              "kind": "ingredient",
+              "id": "i0",
+              "parts": {
+                "quantity": "3 st",
+                "note": "geschild en in blokjes",
+                "name": "Appels"
+              }
+            },
+            {
+              "row": 0,
+              "col": 2,
+              "rowSpan": 5,
+              "colSpan": 1,
+              "kind": "op",
+              "id": "s1",
+              "text": "Meng de appelstukjes met elkaar en doe dit in 4 ovenvaste potjes of…"
+            },
+            {
+              "row": 0,
+              "col": 3,
+              "rowSpan": 10,
+              "colSpan": 1,
+              "kind": "op",
+              "id": "s2",
+              "text": "Doe voor de kruimels alle ingrediënten behalve in een kom en meng dit…"
+            },
+            {
+              "row": 0,
+              "col": 4,
+              "rowSpan": 10,
+              "colSpan": 1,
+              "kind": "op",
+              "id": "s3",
+              "text": "Voeg het amandelschaafsel en verdeel het kruimelmengsel over de potjes"
+            },
+            {
+              "row": 0,
+              "col": 5,
+              "rowSpan": 10,
+              "colSpan": 1,
+              "kind": "op",
+              "id": "s5",
+              "text": "Bestuif de appelkruimel toetjes na het bakken licht en serveer…"
+            }
+          ]
+        },
+        {
+          "type": "row",
+          "cells": [
+            {
+              "row": 1,
+              "col": 1,
+              "rowSpan": 1,
+              "colSpan": 1,
+              "kind": "ingredient",
+              "id": "i1",
+              "parts": {
+                "quantity": "2.5 el",
+                "note": "2-3 el",
+                "name": "Suiker"
+              }
+            }
+          ]
+        },
+        {
+          "type": "row",
+          "cells": [
+            {
+              "row": 2,
+              "col": 1,
+              "rowSpan": 1,
+              "colSpan": 1,
+              "kind": "ingredient",
+              "id": "i2",
+              "parts": {
+                "quantity": "0.5 tl",
+                "note": null,
+                "name": "Kaneel"
+              }
+            }
+          ]
+        },
+        {
+          "type": "row",
+          "cells": [
+            {
+              "row": 3,
+              "col": 1,
+              "rowSpan": 1,
+              "colSpan": 1,
+              "kind": "ingredient",
+              "id": "i3",
+              "parts": {
+                "quantity": "1 el",
+                "note": null,
+                "name": "Custardpoeder"
+              }
+            }
+          ]
+        },
+        {
+          "type": "row",
+          "cells": [
+            {
+              "row": 4,
+              "col": 1,
+              "rowSpan": 1,
+              "colSpan": 1,
+              "kind": "ingredient",
+              "id": "i4",
+              "parts": {
+                "quantity": "70 g",
+                "note": null,
+                "name": "Witte basterdsuiker"
+              }
+            }
+          ]
+        },
+        {
+          "type": "row",
+          "cells": [
+            {
+              "row": 5,
+              "col": 1,
+              "rowSpan": 1,
+              "colSpan": 1,
+              "kind": "ingredient",
+              "id": "i5",
+              "parts": {
+                "quantity": "10 g",
+                "note": null,
+                "name": "Amandelschaafsel"
+              }
+            },
+            {
+              "row": 5,
+              "col": 2,
+              "rowSpan": 5,
+              "colSpan": 1,
+              "kind": "blank",
+              "id": "b5-2",
+              "text": ""
+            }
+          ]
+        },
+        {
+          "type": "row",
+          "cells": [
+            {
+              "row": 6,
+              "col": 1,
+              "rowSpan": 1,
+              "colSpan": 1,
+              "kind": "ingredient",
+              "id": "i6",
+              "parts": {
+                "quantity": "50 g",
+                "note": null,
+                "name": "Bloem"
+              }
+            }
+          ]
+        },
+        {
+          "type": "row",
+          "cells": [
+            {
+              "row": 7,
+              "col": 1,
+              "rowSpan": 1,
+              "colSpan": 1,
+              "kind": "ingredient",
+              "id": "i7",
+              "parts": {
+                "quantity": "25 g",
+                "note": null,
+                "name": "Fijne havervlokken"
+              }
+            }
+          ]
+        },
+        {
+          "type": "row",
+          "cells": [
+            {
+              "row": 8,
+              "col": 1,
+              "rowSpan": 1,
+              "colSpan": 1,
+              "kind": "ingredient",
+              "id": "i8",
+              "parts": {
+                "quantity": "snufje",
+                "note": null,
+                "name": "Zout"
+              }
+            }
+          ]
+        },
+        {
+          "type": "row",
+          "cells": [
+            {
+              "row": 9,
+              "col": 1,
+              "rowSpan": 1,
+              "colSpan": 1,
+              "kind": "ingredient",
+              "id": "i9",
+              "parts": {
+                "quantity": "55 g",
+                "note": "koud",
+                "name": "Boter"
+              }
+            }
+          ]
+        },
+        {
+          "type": "prep",
+          "prep": {
+            "at": 10,
+            "kind": "prep",
+            "text": "Bak de appelkruimel-potjes in 30 tot 40 minuten gaar",
+            "id": "x2"
+          }
+        },
+        {
+          "type": "row",
+          "cells": [
+            {
+              "row": 10,
+              "col": 1,
+              "rowSpan": 1,
+              "colSpan": 1,
+              "kind": "ingredient",
+              "id": "i10",
+              "parts": {
+                "quantity": "naar smaak",
+                "note": "om te bestuiven",
+                "name": "Poedersuiker"
+              }
+            },
+            {
+              "row": 10,
+              "col": 2,
+              "rowSpan": 1,
+              "colSpan": 3,
+              "kind": "blank",
+              "id": "b10-2"
+            },
+            {
+              "row": 10,
+              "col": 5,
+              "rowSpan": 1,
+              "colSpan": 1,
+              "kind": "op",
+              "id": "s5",
+              "text": ""
+            }
+          ]
+        }
+      ],
+      "attribution": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        2,
+        2,
+        2,
+        2,
+        2,
+        5
+      ]
+    }
+  },
+  {
     "id": "Desserts/Appeltaart",
     "slug": "Desserts/Appeltaart",
     "title": "Appeltaart",
