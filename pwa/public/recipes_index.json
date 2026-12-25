@@ -60830,6 +60830,499 @@
     }
   },
   {
+    "id": "Soepen/Tomatensoep (kookboek)",
+    "slug": "Soepen/Tomatensoep (kookboek)",
+    "title": "Tomatensoep (kookboek)",
+    "category": "Soepen",
+    "cuisine": "Italiaans",
+    "difficulty": "Makkelijk",
+    "time": "25 min",
+    "portions": 4,
+    "dietary": [
+      "vegetarisch"
+    ],
+    "tags": [
+      "#recept/soepen",
+      "#recept/tomaat",
+      "#recept/vegetarisch"
+    ],
+    "source": "Kookboek pagina 13 (foto)",
+    "url": "/recipes/Soepen/Tomatensoep (kookboek).cook",
+    "format": "cook",
+    "cook": {
+      "ingredients": [
+        {
+          "name": "Uien",
+          "section": null,
+          "amount": "2",
+          "unit": null,
+          "note": null,
+          "value": 2
+        },
+        {
+          "name": "Knoflook",
+          "section": null,
+          "amount": "1",
+          "unit": "teen",
+          "note": null,
+          "value": 1
+        },
+        {
+          "name": "Olijfolie",
+          "section": null,
+          "amount": "2",
+          "unit": "el",
+          "note": null,
+          "value": 2
+        },
+        {
+          "name": "Italiaanse kruiden",
+          "section": null,
+          "amount": "1",
+          "unit": "el",
+          "note": null,
+          "value": 1
+        },
+        {
+          "name": "Gepelde tomaten",
+          "section": null,
+          "amount": "2",
+          "unit": "blik",
+          "note": "à 400 g",
+          "value": 2
+        },
+        {
+          "name": "Water",
+          "section": null,
+          "amount": "500",
+          "unit": "ml",
+          "note": null,
+          "value": 500
+        },
+        {
+          "name": "Groentebouillonblokje",
+          "section": null,
+          "amount": "1",
+          "unit": null,
+          "note": null,
+          "value": 1
+        },
+        {
+          "name": "Verse basilicum",
+          "section": null,
+          "amount": "15",
+          "unit": "g",
+          "note": null,
+          "value": 15
+        },
+        {
+          "name": "Crème fraîche",
+          "section": null,
+          "amount": "125",
+          "unit": "g",
+          "note": null,
+          "value": 125
+        },
+        {
+          "name": "Zout en peper",
+          "section": null,
+          "amount": "naar smaak",
+          "unit": null,
+          "note": null,
+          "value": null
+        }
+      ],
+      "cookware": [],
+      "timers": [],
+      "sections": [
+        {
+          "name": null,
+          "ingredients": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8,
+            9
+          ],
+          "steps": [],
+          "notes": [
+            "Romige tomatensoep met Italiaanse kruiden en verse basilicum. Voor 4 kommen."
+          ]
+        },
+        {
+          "name": "Bereiding",
+          "ingredients": [],
+          "steps": [
+            {
+              "number": 1,
+              "tokens": [
+                {
+                  "type": "text",
+                  "value": "Pel de uien en knoflook en snijd ze daarna fijn. Doe de olijfolie in de soeppan en bak de ui en de knoflook 3 minuten op middelhoog vuur tot de ui zacht en glazig is. Roer met een houten lepel. Strooi de Italiaanse kruiden in de pan en bak ze 1 minuut mee."
+                }
+              ],
+              "label": null
+            },
+            {
+              "number": 2,
+              "tokens": [
+                {
+                  "type": "text",
+                  "value": "Doe de tomaten in de pan en druk ze goed fijn met de houten lepel. Doe het water in de pan, verkruimel het bouillonblokje boven de soep en breng het geheel aan de kook. Laat het 15 minuten op een laag vuur pruttelen."
+                }
+              ],
+              "label": null
+            },
+            {
+              "number": 3,
+              "tokens": [
+                {
+                  "type": "text",
+                  "value": "Pluk de blaadjes van de basilicumtakjes en zoek de mooiste eruit — die gebruik je op het laatst als versiering. De rest van de blaadjes snijd je in reepjes. Doe de reepjes basilicum en 2 eetlepels crème fraîche door de soep en roer goed door. Wil je een glad soepje? Pureer de soep met de staafmixer."
+                }
+              ],
+              "label": null
+            },
+            {
+              "number": 4,
+              "tokens": [
+                {
+                  "type": "text",
+                  "value": "Proef van de soep. Smaakt de soep wat flauw? Doe er een beetje zout en peper bij tot de soep de juiste smaak heeft. Is de soep een beetje te dik? Doe er dan wat water bij — pas op, niet te veel, want je kunt de soep niet meer dikker maken."
+                }
+              ],
+              "label": null
+            },
+            {
+              "number": 5,
+              "tokens": [
+                {
+                  "type": "text",
+                  "value": "Verdeel de soep over 4 kommen en versier met een dotje crème fraîche en de bewaarde basilicumblaadjes."
+                }
+              ],
+              "label": null
+            }
+          ],
+          "notes": []
+        },
+        {
+          "name": "Tips & Variaties",
+          "ingredients": [],
+          "steps": [],
+          "notes": [
+            "Voor een lekker glad soepje: pureer de soep met de staafmixer."
+          ]
+        },
+        {
+          "name": "Maaltijdlog",
+          "ingredients": [],
+          "steps": [],
+          "notes": [
+            "Bron: Kookboek pagina 13 (foto gedeeld door Dieuwke) Toegevoegd: 2026-12-25"
+          ]
+        }
+      ]
+    },
+    "ingredients": [
+      "Uien",
+      "Knoflook",
+      "Olijfolie",
+      "Italiaanse kruiden",
+      "Gepelde tomaten",
+      "Water",
+      "Groentebouillonblokje",
+      "Verse basilicum",
+      "Crème fraîche",
+      "Zout en peper"
+    ],
+    "content": "Uien\nKnoflook\nOlijfolie\nItaliaanse kruiden\nGepelde tomaten\nWater\nGroentebouillonblokje\nVerse basilicum\nCrème fraîche\nZout en peper\nRomige tomatensoep met Italiaanse kruiden en verse basilicum. Voor 4 kommen.\nBereiding\nPel de uien en knoflook en snijd ze daarna fijn. Doe de olijfolie in de soeppan en bak de ui en de knoflook 3 minuten op middelhoog vuur tot de ui zacht en glazig is. Roer met een houten lepel. Strooi de Italiaanse kruiden in de pan en bak ze 1 minuut mee.\nDoe de tomaten in de pan en druk ze goed fijn met de houten lepel. Doe het water in de pan, verkruimel het bouillonblokje boven de soep en breng het geheel aan de kook. Laat het 15 minuten op een laag vuur pruttelen.\nPluk de blaadjes van de basilicumtakjes en zoek de mooiste eruit — die gebruik je op het laatst als versiering. De rest van de blaadjes snijd je in reepjes. Doe de reepjes basilicum en 2 eetlepels crème fraîche door de soep en roer goed door. Wil je een glad soepje? Pureer de soep met de staafmixer.\nProef van de soep. Smaakt de soep wat flauw? Doe er een beetje zout en peper bij tot de soep de juiste smaak heeft. Is de soep een beetje te dik? Doe er dan wat water bij — pas op, niet te veel, want je kunt de soep niet meer dikker maken.\nVerdeel de soep over 4 kommen en versier met een dotje crème fraîche en de bewaarde basilicumblaadjes.\nTips & Variaties\nVoor een lekker glad soepje: pureer de soep met de staafmixer.\nMaaltijdlog\nBron: Kookboek pagina 13 (foto gedeeld door Dieuwke) Toegevoegd: 2026-12-25",
+    "table": {
+      "mode": "chain",
+      "colCount": 6,
+      "rowCount": 10,
+      "rows": [
+        {
+          "type": "prep",
+          "prep": {
+            "at": 0,
+            "kind": "section",
+            "text": "Bereiding",
+            "id": "x0"
+          }
+        },
+        {
+          "type": "row",
+          "cells": [
+            {
+              "row": 0,
+              "col": 1,
+              "rowSpan": 1,
+              "colSpan": 1,
+              "kind": "ingredient",
+              "id": "i0",
+              "parts": {
+                "quantity": "2",
+                "note": null,
+                "name": "Uien"
+              }
+            },
+            {
+              "row": 0,
+              "col": 2,
+              "rowSpan": 4,
+              "colSpan": 1,
+              "kind": "op",
+              "id": "s0",
+              "text": "Pel en snijd ze daarna fijn. Doe in de soeppan en bak de ui en 3…"
+            },
+            {
+              "row": 0,
+              "col": 3,
+              "rowSpan": 7,
+              "colSpan": 1,
+              "kind": "op",
+              "id": "s1",
+              "text": "Doe de tomaten in de pan en druk ze goed fijn met de houten lepel. Doe…"
+            },
+            {
+              "row": 0,
+              "col": 4,
+              "rowSpan": 9,
+              "colSpan": 1,
+              "kind": "op",
+              "id": "s2",
+              "text": "Pluk de blaadjes van de basilicumtakjes en zoek de mooiste eruit — die…"
+            },
+            {
+              "row": 0,
+              "col": 5,
+              "rowSpan": 10,
+              "colSpan": 1,
+              "kind": "op",
+              "id": "s3",
+              "text": "Proef van de soep. Smaakt de soep wat flauw? Doe er een beetje tot de…"
+            },
+            {
+              "row": 0,
+              "col": 6,
+              "rowSpan": 10,
+              "colSpan": 1,
+              "kind": "op",
+              "id": "s4",
+              "text": "Verdeel de soep over 4 kommen en versier met een dotje crème fraîche en…"
+            }
+          ]
+        },
+        {
+          "type": "row",
+          "cells": [
+            {
+              "row": 1,
+              "col": 1,
+              "rowSpan": 1,
+              "colSpan": 1,
+              "kind": "ingredient",
+              "id": "i1",
+              "parts": {
+                "quantity": "1 teen",
+                "note": null,
+                "name": "Knoflook"
+              }
+            }
+          ]
+        },
+        {
+          "type": "row",
+          "cells": [
+            {
+              "row": 2,
+              "col": 1,
+              "rowSpan": 1,
+              "colSpan": 1,
+              "kind": "ingredient",
+              "id": "i2",
+              "parts": {
+                "quantity": "2 el",
+                "note": null,
+                "name": "Olijfolie"
+              }
+            }
+          ]
+        },
+        {
+          "type": "row",
+          "cells": [
+            {
+              "row": 3,
+              "col": 1,
+              "rowSpan": 1,
+              "colSpan": 1,
+              "kind": "ingredient",
+              "id": "i3",
+              "parts": {
+                "quantity": "1 el",
+                "note": null,
+                "name": "Italiaanse kruiden"
+              }
+            }
+          ]
+        },
+        {
+          "type": "row",
+          "cells": [
+            {
+              "row": 4,
+              "col": 1,
+              "rowSpan": 1,
+              "colSpan": 1,
+              "kind": "ingredient",
+              "id": "i4",
+              "parts": {
+                "quantity": "2 blik",
+                "note": "à 400 g",
+                "name": "Gepelde tomaten"
+              }
+            },
+            {
+              "row": 4,
+              "col": 2,
+              "rowSpan": 3,
+              "colSpan": 1,
+              "kind": "blank",
+              "id": "b4-2",
+              "text": ""
+            }
+          ]
+        },
+        {
+          "type": "row",
+          "cells": [
+            {
+              "row": 5,
+              "col": 1,
+              "rowSpan": 1,
+              "colSpan": 1,
+              "kind": "ingredient",
+              "id": "i5",
+              "parts": {
+                "quantity": "500 ml",
+                "note": null,
+                "name": "Water"
+              }
+            }
+          ]
+        },
+        {
+          "type": "row",
+          "cells": [
+            {
+              "row": 6,
+              "col": 1,
+              "rowSpan": 1,
+              "colSpan": 1,
+              "kind": "ingredient",
+              "id": "i6",
+              "parts": {
+                "quantity": "1",
+                "note": null,
+                "name": "Groentebouillonblokje"
+              }
+            }
+          ]
+        },
+        {
+          "type": "row",
+          "cells": [
+            {
+              "row": 7,
+              "col": 1,
+              "rowSpan": 1,
+              "colSpan": 1,
+              "kind": "ingredient",
+              "id": "i7",
+              "parts": {
+                "quantity": "15 g",
+                "note": null,
+                "name": "Verse basilicum"
+              }
+            },
+            {
+              "row": 7,
+              "col": 2,
+              "rowSpan": 2,
+              "colSpan": 2,
+              "kind": "blank",
+              "id": "b7-2",
+              "text": ""
+            }
+          ]
+        },
+        {
+          "type": "row",
+          "cells": [
+            {
+              "row": 8,
+              "col": 1,
+              "rowSpan": 1,
+              "colSpan": 1,
+              "kind": "ingredient",
+              "id": "i8",
+              "parts": {
+                "quantity": "125 g",
+                "note": null,
+                "name": "Crème fraîche"
+              }
+            }
+          ]
+        },
+        {
+          "type": "row",
+          "cells": [
+            {
+              "row": 9,
+              "col": 1,
+              "rowSpan": 1,
+              "colSpan": 1,
+              "kind": "ingredient",
+              "id": "i9",
+              "parts": {
+                "quantity": "naar smaak",
+                "note": null,
+                "name": "Zout en peper"
+              }
+            },
+            {
+              "row": 9,
+              "col": 2,
+              "rowSpan": 1,
+              "colSpan": 3,
+              "kind": "blank",
+              "id": "b9-2"
+            }
+          ]
+        }
+      ],
+      "attribution": [
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        1,
+        2,
+        2,
+        3
+      ]
+    }
+  },
+  {
     "id": "Soepen/Tomatensoep van Jamie Oliver",
     "slug": "Soepen/Tomatensoep van Jamie Oliver",
     "title": "Tomatensoep van Jamie Oliver",
